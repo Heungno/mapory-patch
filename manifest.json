@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "updatedAt": "2026-12-22T02:30:00+09:00",
+  "version": 3,
+  "updatedAt": "2026-12-22T02:59:40+09:00",
   "packs": [
     {
       "id": "jp_admin2",
@@ -11,8 +11,24 @@
       "titleEn": "Japan Municipalities",
       "subtitleKo": "도쿄 23구 · 오사카 · 교토 등 약 1,700개 구역",
       "subtitleEn": "~1,700 cities, wards & towns across Japan",
-      "approxSizeLabel": "~0.5 MB",
-      "downloadUrl": null
+      "titles": {
+        "ko": "일본 시·구·정·촌 상세팩",
+        "en": "Japan Municipalities",
+        "ja": "日本 市区町村 詳細パック",
+        "zh": "日本市区町村详细包",
+        "es": "Municipios de Japón",
+        "fr": "Communes du Japon"
+      },
+      "subtitles": {
+        "ko": "도쿄 23구 · 오사카 · 교토 등 약 1,700개 구역",
+        "en": "~1,700 cities, wards & towns across Japan",
+        "ja": "東京23区・大阪・京都など約1,700の自治体",
+        "zh": "东京23区、大阪、京都等约1,700个区域",
+        "es": "Unos 1.700 municipios, barrios y pueblos (Tokio, Osaka, Kioto...)",
+        "fr": "Environ 1 700 villes, arrondissements et villages (Tokyo, Osaka, Kyoto...)"
+      },
+      "approxSizeLabel": "~0.7 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/jp_admin2.geojson.gz"
     },
     {
       "id": "tw_admin2",
@@ -23,8 +39,24 @@
       "titleEn": "Taiwan Districts & Townships",
       "subtitleKo": "타이베이 · 가오슝 · 지우펀 등 약 360개 구역",
       "subtitleEn": "~360 districts & townships in Taiwan",
-      "approxSizeLabel": "~0.3 MB",
-      "downloadUrl": null
+      "titles": {
+        "ko": "대만 향·진·시·구 상세팩",
+        "en": "Taiwan Districts & Townships",
+        "ja": "台湾 郷・鎮・市・区 詳細パック",
+        "zh": "台湾乡镇市区详细包",
+        "es": "Distritos y municipios de Taiwán",
+        "fr": "Districts et cantons de Taïwan"
+      },
+      "subtitles": {
+        "ko": "타이베이 · 가오슝 · 지우펀 등 약 360개 구역",
+        "en": "~360 districts & townships in Taiwan",
+        "ja": "台北・高雄・九份など約360の行政区",
+        "zh": "台北、高雄、九份等约360个区域",
+        "es": "Unos 360 distritos y municipios (Taipéi, Kaohsiung, Jiufen...)",
+        "fr": "Environ 360 districts et cantons (Taipei, Kaohsiung, Jiufen...)"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/tw_admin2.geojson.gz"
     },
     {
       "id": "vn_admin2",
@@ -35,8 +67,24 @@
       "titleEn": "Vietnam Districts",
       "subtitleKo": "다낭 · 하노이 · 호치민 · 푸꾸옥 등 약 700개 구역",
       "subtitleEn": "~700 districts across Vietnam",
+      "titles": {
+        "ko": "베트남 현·군·시 상세팩",
+        "en": "Vietnam Districts",
+        "ja": "ベトナム 県・郡・市 詳細パック",
+        "zh": "越南县、郡、市详细包",
+        "es": "Distritos de Vietnam",
+        "fr": "Districts du Vietnam"
+      },
+      "subtitles": {
+        "ko": "다낭 · 하노이 · 호치민 · 푸꾸옥 등 약 700개 구역",
+        "en": "~700 districts across Vietnam",
+        "ja": "ダナン・ハノイ・ホーチミン・フーコックなど約700の地区",
+        "zh": "岘港、河内、胡志明、富国岛等约700个区域",
+        "es": "Unos 700 distritos (Da Nang, Hanói, Ho Chi Minh, Phú Quốc...)",
+        "fr": "Environ 700 districts (Da Nang, Hanoï, Hô Chi Minh-Ville, Phú Quốc...)"
+      },
       "approxSizeLabel": "~0.5 MB",
-      "downloadUrl": null
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/vn_admin2.geojson.gz"
     },
     {
       "id": "th_admin2",
@@ -47,8 +95,24 @@
       "titleEn": "Thailand Districts (Amphoe)",
       "subtitleKo": "방콕 · 치앙마이 · 푸켓 등 약 900개 구역",
       "subtitleEn": "~900 districts across Thailand",
-      "approxSizeLabel": "~0.6 MB",
-      "downloadUrl": null
+      "titles": {
+        "ko": "태국 암프·구 상세팩",
+        "en": "Thailand Districts (Amphoe)",
+        "ja": "タイ 郡・区 詳細パック",
+        "zh": "泰国县、区详细包",
+        "es": "Distritos de Tailandia (Amphoe)",
+        "fr": "Districts de Thaïlande (Amphoe)"
+      },
+      "subtitles": {
+        "ko": "방콕 · 치앙마이 · 푸켓 등 약 900개 구역",
+        "en": "~900 districts across Thailand",
+        "ja": "バンコク・チェンマイ・プーケットなど約900の行政区",
+        "zh": "曼谷、清迈、普吉等约900个区域",
+        "es": "Unos 900 distritos (Bangkok, Chiang Mai, Phuket...)",
+        "fr": "Environ 900 districts (Bangkok, Chiang Mai, Phuket...)"
+      },
+      "approxSizeLabel": "~0.7 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/th_admin2.geojson.gz"
     },
     {
       "id": "us_admin2",
@@ -59,8 +123,24 @@
       "titleEn": "United States Counties",
       "subtitleKo": "뉴욕 · LA · 하와이 등 약 3,100개 카운티",
       "subtitleEn": "~3,100 US counties nationwide",
-      "approxSizeLabel": "~1.8 MB",
-      "downloadUrl": null
+      "titles": {
+        "ko": "미국 카운티 상세팩",
+        "en": "United States Counties",
+        "ja": "アメリカ 郡 詳細パック",
+        "zh": "美国县详细包",
+        "es": "Condados de Estados Unidos",
+        "fr": "Comtés des États-Unis"
+      },
+      "subtitles": {
+        "ko": "뉴욕 · LA · 하와이 등 약 3,100개 카운티",
+        "en": "~3,100 US counties nationwide",
+        "ja": "ニューヨーク・LA・ハワイなど約3,100の郡",
+        "zh": "纽约、洛杉矶、夏威夷等约3,100个县",
+        "es": "Unos 3.100 condados (Nueva York, Los Ángeles, Hawái...)",
+        "fr": "Environ 3 100 comtés (New York, Los Angeles, Hawaï...)"
+      },
+      "approxSizeLabel": "~1.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/us_admin2.geojson.gz"
     },
     {
       "id": "fr_admin2",
@@ -71,8 +151,24 @@
       "titleEn": "France Departments",
       "subtitleKo": "파리 · 니스 · 프로방스 등 약 100개 구역",
       "subtitleEn": "~100 departments across France",
-      "approxSizeLabel": "~0.3 MB",
-      "downloadUrl": null
+      "titles": {
+        "ko": "프랑스 데파르트망 상세팩",
+        "en": "France Departments",
+        "ja": "フランス 県 詳細パック",
+        "zh": "法国省份详细包",
+        "es": "Departamentos de Francia",
+        "fr": "Départements de France"
+      },
+      "subtitles": {
+        "ko": "파리 · 니스 · 프로방스 등 약 100개 구역",
+        "en": "~100 departments across France",
+        "ja": "パリ・ニース・プロヴァンスなど約100の県",
+        "zh": "巴黎、尼斯、普罗旺斯等约100个省",
+        "es": "Unos 100 departamentos (París, Niza, Provenza...)",
+        "fr": "Environ 100 départements (Paris, Nice, Provence...)"
+      },
+      "approxSizeLabel": "~0.4 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/fr_admin2.geojson.gz"
     },
     {
       "id": "it_admin2",
@@ -83,8 +179,24 @@
       "titleEn": "Italy Provinces",
       "subtitleKo": "로마 · 피렌체 · 베네치아 · 밀라노 등 약 107개 구역",
       "subtitleEn": "~107 provinces across Italy",
-      "approxSizeLabel": "~0.3 MB",
-      "downloadUrl": null
+      "titles": {
+        "ko": "이탈리아 주·광역시 상세팩",
+        "en": "Italy Provinces",
+        "ja": "イタリア 県 詳細パック",
+        "zh": "意大利省份详细包",
+        "es": "Provincias de Italia",
+        "fr": "Provinces d’Italie"
+      },
+      "subtitles": {
+        "ko": "로마 · 피렌체 · 베네치아 · 밀라노 등 약 107개 구역",
+        "en": "~107 provinces across Italy",
+        "ja": "ローマ・フィレンツェ・ベネチア・ミラノなど約107の県",
+        "zh": "罗马、佛罗伦萨、威尼斯、米兰等约107个省",
+        "es": "Unas 107 provincias (Roma, Florencia, Venecia, Milán...)",
+        "fr": "Environ 107 provinces (Rome, Florence, Venise, Milan...)"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/it_admin2.geojson.gz"
     },
     {
       "id": "es_admin2",
@@ -95,8 +207,24 @@
       "titleEn": "Spain Provinces",
       "subtitleKo": "바르셀로나 · 마드리드 · 세비야 등 약 52개 구역",
       "subtitleEn": "~52 provinces across Spain",
-      "approxSizeLabel": "~0.3 MB",
-      "downloadUrl": null
+      "titles": {
+        "ko": "스페인 주 상세팩",
+        "en": "Spain Provinces",
+        "ja": "スペイン 県 詳細パック",
+        "zh": "西班牙省份详细包",
+        "es": "Provincias de España",
+        "fr": "Provinces d’Espagne"
+      },
+      "subtitles": {
+        "ko": "바르셀로나 · 마드리드 · 세비야 등 약 52개 구역",
+        "en": "~52 provinces across Spain",
+        "ja": "バルセロナ・マドリード・セビリアなど約52の県",
+        "zh": "巴塞罗那、马德里、塞维利亚等约52个省",
+        "es": "Unas 52 provincias (Barcelona, Madrid, Sevilla...)",
+        "fr": "Environ 52 provinces (Barcelone, Madrid, Séville...)"
+      },
+      "approxSizeLabel": "~0.2 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/es_admin2.geojson.gz"
     },
     {
       "id": "tr_admin2",
@@ -107,6 +235,22 @@
       "titleEn": "Türkiye Provinces & Districts",
       "subtitleKo": "이스탄불 · 앙카라 · 안탈리아 등 약 1,000개 구역",
       "subtitleEn": "~1,000 provinces & districts across Türkiye",
+      "titles": {
+        "ko": "튀르키예 주·군 상세팩",
+        "en": "Türkiye Provinces & Districts",
+        "ja": "トルコ 県・郡 詳細パック",
+        "zh": "土耳其省县详细包",
+        "es": "Provincias y distritos de Türkiye",
+        "fr": "Provinces et districts de Turquie"
+      },
+      "subtitles": {
+        "ko": "이스탄불 · 앙카라 · 안탈리아 등 약 1,000개 구역",
+        "en": "~1,000 provinces & districts across Türkiye",
+        "ja": "イスタンブール・アンカラ・アンタルヤなど約1,000の行政区",
+        "zh": "伊斯坦布尔、安卡拉、安塔利亚等约1,000个区域",
+        "es": "Unas 1.000 provincias y distritos (Estambul, Ankara, Antalya...)",
+        "fr": "Environ 1 000 provinces et districts (Istanbul, Ankara, Antalya...)"
+      },
       "approxSizeLabel": "~0.6 MB",
       "downloadUrl": "https://heungno.github.io/mapory-patch/packs/tr_admin2.geojson.gz"
     },
@@ -119,6 +263,22 @@
       "titleEn": "Mexico Municipalities",
       "subtitleKo": "멕시코시티 · 칸쿤 · 과달라하라 등 약 2,460개 구역",
       "subtitleEn": "~2,460 municipalities across Mexico",
+      "titles": {
+        "ko": "멕시코 시·군 상세팩",
+        "en": "Mexico Municipalities",
+        "ja": "メキシコ 市・町 詳細パック",
+        "zh": "墨西哥市镇详细包",
+        "es": "Municipios de México",
+        "fr": "Municipalités du Mexique"
+      },
+      "subtitles": {
+        "ko": "멕시코시티 · 칸쿤 · 과달라하라 등 약 2,460개 구역",
+        "en": "~2,460 municipalities across Mexico",
+        "ja": "メキシコシティ・カンクン・グアダラハラなど約2,460の自治体",
+        "zh": "墨西哥城、坎昆、瓜达拉哈拉等约2,460个区域",
+        "es": "Unos 2.460 municipios (Ciudad de México, Cancún, Guadalajara...)",
+        "fr": "Environ 2 460 municipalités (Mexico, Cancún, Guadalajara...)"
+      },
       "approxSizeLabel": "~1.4 MB",
       "downloadUrl": "https://heungno.github.io/mapory-patch/packs/mx_admin2.geojson.gz"
     },
@@ -131,6 +291,22 @@
       "titleEn": "United Kingdom Districts",
       "subtitleKo": "런던 · 맨체스터 · 에든버러 등 216개 구역",
       "subtitleEn": "216 districts across the United Kingdom",
+      "titles": {
+        "ko": "영국 자치구·카운티 상세팩",
+        "en": "United Kingdom Districts",
+        "ja": "イギリス 行政区 詳細パック",
+        "zh": "英国自治市镇与郡详细包",
+        "es": "Distritos del Reino Unido",
+        "fr": "Districts du Royaume-Uni"
+      },
+      "subtitles": {
+        "ko": "런던 · 맨체스터 · 에든버러 등 216개 구역",
+        "en": "216 districts across the United Kingdom",
+        "ja": "ロンドン・マンチェスター・エディンバラなど216の地区",
+        "zh": "伦敦、曼彻斯特、爱丁堡等216个区域",
+        "es": "216 distritos (Londres, Mánchester, Edimburgo...)",
+        "fr": "216 districts (Londres, Manchester, Édimbourg...)"
+      },
       "approxSizeLabel": "~0.1 MB",
       "downloadUrl": "https://heungno.github.io/mapory-patch/packs/gb_admin2.geojson.gz"
     },
@@ -143,6 +319,22 @@
       "titleEn": "Greece Regions",
       "subtitleKo": "아테네 · 테살로니키 · 산토리니 등 14개 광역 구역",
       "subtitleEn": "14 administrative regions across Greece",
+      "titles": {
+        "ko": "그리스 광역 행정구 상세팩",
+        "en": "Greece Regions",
+        "ja": "ギリシャ 広域行政区 詳細パック",
+        "zh": "希腊大区详细包",
+        "es": "Regiones de Grecia",
+        "fr": "Régions de Grèce"
+      },
+      "subtitles": {
+        "ko": "아테네 · 테살로니키 · 산토리니 등 14개 광역 구역",
+        "en": "14 administrative regions across Greece",
+        "ja": "アテネ・テッサロニキ・サントリーニなど14の広域行政区",
+        "zh": "雅典、塞萨洛尼基、圣托里尼等14个大区",
+        "es": "14 regiones administrativas (Atenas, Salónica, Santorini...)",
+        "fr": "14 régions administratives (Athènes, Thessalonique, Santorin...)"
+      },
       "approxSizeLabel": "~0.1 MB",
       "downloadUrl": "https://heungno.github.io/mapory-patch/packs/gr_admin2.geojson.gz"
     },
@@ -155,6 +347,22 @@
       "titleEn": "Germany Districts",
       "subtitleKo": "베를린 · 뮌헨 · 프랑크푸르트 등 38개 구역",
       "subtitleEn": "38 districts across Germany",
+      "titles": {
+        "ko": "독일 주·현급 행정구 상세팩",
+        "en": "Germany Districts",
+        "ja": "ドイツ 郡・市 詳細パック",
+        "zh": "德国县市详细包",
+        "es": "Distritos de Alemania",
+        "fr": "Districts d’Allemagne"
+      },
+      "subtitles": {
+        "ko": "베를린 · 뮌헨 · 프랑크푸르트 등 38개 구역",
+        "en": "38 districts across Germany",
+        "ja": "ベルリン・ミュンヘン・フランクフルトなど38の地区",
+        "zh": "柏林、慕尼黑、法兰克福等38个区域",
+        "es": "38 distritos (Berlín, Múnich, Fráncfort...)",
+        "fr": "38 districts (Berlin, Munich, Francfort...)"
+      },
       "approxSizeLabel": "~0.2 MB",
       "downloadUrl": "https://heungno.github.io/mapory-patch/packs/de_admin2.geojson.gz"
     },
@@ -167,6 +375,22 @@
       "titleEn": "China Prefectures & Counties",
       "subtitleKo": "베이징 · 상하이 · 광저우 등 약 2,390개 구역",
       "subtitleEn": "~2,390 prefectures & counties across China",
+      "titles": {
+        "ko": "중국 시·현급 상세팩",
+        "en": "China Prefectures & Counties",
+        "ja": "中国 地級市・県 詳細パック",
+        "zh": "中国地级市与县级详细包",
+        "es": "Prefecturas y condados de China",
+        "fr": "Préfectures et comtés de Chine"
+      },
+      "subtitles": {
+        "ko": "베이징 · 상하이 · 광저우 등 약 2,390개 구역",
+        "en": "~2,390 prefectures & counties across China",
+        "ja": "北京・上海・広州など約2,390の行政区",
+        "zh": "北京、上海、广州等约2,390个区域",
+        "es": "Unas 2.390 prefecturas y condados (Pekín, Shanghái, Cantón...)",
+        "fr": "Environ 2 390 préfectures et comtés (Pékin, Shanghai, Canton...)"
+      },
       "approxSizeLabel": "~0.9 MB",
       "downloadUrl": "https://heungno.github.io/mapory-patch/packs/cn_admin2.geojson.gz"
     }
