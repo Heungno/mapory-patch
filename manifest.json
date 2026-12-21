@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-22T02:15:00+09:00",
+  "version": 2,
+  "updatedAt": "2026-12-22T02:30:00+09:00",
   "packs": [
     {
       "id": "jp_admin2",
@@ -97,6 +97,78 @@
       "subtitleEn": "~52 provinces across Spain",
       "approxSizeLabel": "~0.3 MB",
       "downloadUrl": null
+    },
+    {
+      "id": "tr_admin2",
+      "iso2": "TR",
+      "iso3": "TUR",
+      "flag": "🇹🇷",
+      "titleKo": "튀르키예 주·군 상세팩",
+      "titleEn": "Türkiye Provinces & Districts",
+      "subtitleKo": "이스탄불 · 앙카라 · 안탈리아 등 약 1,000개 구역",
+      "subtitleEn": "~1,000 provinces & districts across Türkiye",
+      "approxSizeLabel": "~0.6 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/tr_admin2.geojson.gz"
+    },
+    {
+      "id": "mx_admin2",
+      "iso2": "MX",
+      "iso3": "MEX",
+      "flag": "🇲🇽",
+      "titleKo": "멕시코 시·군 상세팩",
+      "titleEn": "Mexico Municipalities",
+      "subtitleKo": "멕시코시티 · 칸쿤 · 과달라하라 등 약 2,460개 구역",
+      "subtitleEn": "~2,460 municipalities across Mexico",
+      "approxSizeLabel": "~1.4 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/mx_admin2.geojson.gz"
+    },
+    {
+      "id": "gb_admin2",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "flag": "🇬🇧",
+      "titleKo": "영국 자치구·카운티 상세팩",
+      "titleEn": "United Kingdom Districts",
+      "subtitleKo": "런던 · 맨체스터 · 에든버러 등 216개 구역",
+      "subtitleEn": "216 districts across the United Kingdom",
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/gb_admin2.geojson.gz"
+    },
+    {
+      "id": "gr_admin2",
+      "iso2": "GR",
+      "iso3": "GRC",
+      "flag": "🇬🇷",
+      "titleKo": "그리스 광역 행정구 상세팩",
+      "titleEn": "Greece Regions",
+      "subtitleKo": "아테네 · 테살로니키 · 산토리니 등 14개 광역 구역",
+      "subtitleEn": "14 administrative regions across Greece",
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/gr_admin2.geojson.gz"
+    },
+    {
+      "id": "de_admin2",
+      "iso2": "DE",
+      "iso3": "DEU",
+      "flag": "🇩🇪",
+      "titleKo": "독일 주·현급 행정구 상세팩",
+      "titleEn": "Germany Districts",
+      "subtitleKo": "베를린 · 뮌헨 · 프랑크푸르트 등 38개 구역",
+      "subtitleEn": "38 districts across Germany",
+      "approxSizeLabel": "~0.2 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/de_admin2.geojson.gz"
+    },
+    {
+      "id": "cn_admin2",
+      "iso2": "CN",
+      "iso3": "CHN",
+      "flag": "🇨🇳",
+      "titleKo": "중국 시·현급 상세팩",
+      "titleEn": "China Prefectures & Counties",
+      "subtitleKo": "베이징 · 상하이 · 광저우 등 약 2,390개 구역",
+      "subtitleEn": "~2,390 prefectures & counties across China",
+      "approxSizeLabel": "~0.9 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/cn_admin2.geojson.gz"
     }
   ]
 }
