@@ -3,7 +3,7 @@
 맵포리(Mapory) 앱이 원격으로 읽는 패치 매니페스트 저장소입니다.
 
 - 매니페스트: https://heungno.github.io/mapory-patch/manifest.json
-- 현재 버전: `version: 3` — 14개국 상세팩 · 6개 언어(`ko`, `en`, `ja`, `zh`, `es`, `fr`)
+- 현재 버전: `version: 4` — 14개국 상세팩 · 6개 언어(`ko`, `en`, `ja`, `zh`, `es`, `fr`) · 대륙 필터
 
 ## 구성
 
@@ -17,7 +17,7 @@
 
 | 필드 | 설명 |
 | --- | --- |
-| `version` | 매니페스트 형식 버전 (현재 `3`) |
+| `version` | 매니페스트 형식 버전 (현재 `4`) |
 | `updatedAt` | 마지막 갱신 시각 (ISO 8601) |
 | `packs` | 해외 상세 지도 팩 목록 (14개국) |
 
@@ -28,6 +28,7 @@
 | `id` | 팩 고유 ID (예: `jp_admin2`) |
 | `iso2` | ISO 3166-1 alpha-2 국가 코드 |
 | `iso3` | ISO 3166-1 alpha-3 국가 코드 |
+| `continent` | 대륙 코드 (`asia`, `europe`, `americas`, `oceania`, `africa`) |
 | `flag` | 국기 이모지 |
 | `titleKo` / `titleEn` | 한국어·영어 제목 (하위 호환용) |
 | `subtitleKo` / `subtitleEn` | 한국어·영어 설명 (하위 호환용) |
