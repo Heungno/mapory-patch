@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-22T02:15:00+09:00",
+  "packs": [
+    {
+      "id": "jp_admin2",
+      "iso2": "JP",
+      "iso3": "JPN",
+      "flag": "🇯🇵",
+      "titleKo": "일본 시·구·정·촌 상세팩",
+      "titleEn": "Japan Municipalities",
+      "subtitleKo": "도쿄 23구 · 오사카 · 교토 등 약 1,700개 구역",
+      "subtitleEn": "~1,700 cities, wards & towns across Japan",
+      "approxSizeLabel": "~0.5 MB",
+      "downloadUrl": null
+    },
+    {
+      "id": "tw_admin2",
+      "iso2": "TW",
+      "iso3": "TWN",
+      "flag": "🇹🇼",
+      "titleKo": "대만 향·진·시·구 상세팩",
+      "titleEn": "Taiwan Districts & Townships",
+      "subtitleKo": "타이베이 · 가오슝 · 지우펀 등 약 360개 구역",
+      "subtitleEn": "~360 districts & townships in Taiwan",
+      "approxSizeLabel": "~0.3 MB",
+      "downloadUrl": null
+    },
+    {
+      "id": "vn_admin2",
+      "iso2": "VN",
+      "iso3": "VNM",
+      "flag": "🇻🇳",
+      "titleKo": "베트남 현·군·시 상세팩",
+      "titleEn": "Vietnam Districts",
+      "subtitleKo": "다낭 · 하노이 · 호치민 · 푸꾸옥 등 약 700개 구역",
+      "subtitleEn": "~700 districts across Vietnam",
+      "approxSizeLabel": "~0.5 MB",
+      "downloadUrl": null
+    },
+    {
+      "id": "th_admin2",
+      "iso2": "TH",
+      "iso3": "THA",
+      "flag": "🇹🇭",
+      "titleKo": "태국 암프·구 상세팩",
+      "titleEn": "Thailand Districts (Amphoe)",
+      "subtitleKo": "방콕 · 치앙마이 · 푸켓 등 약 900개 구역",
+      "subtitleEn": "~900 districts across Thailand",
+      "approxSizeLabel": "~0.6 MB",
+      "downloadUrl": null
+    },
+    {
+      "id": "us_admin2",
+      "iso2": "US",
+      "iso3": "USA",
+      "flag": "🇺🇸",
+      "titleKo": "미국 카운티 상세팩",
+      "titleEn": "United States Counties",
+      "subtitleKo": "뉴욕 · LA · 하와이 등 약 3,100개 카운티",
+      "subtitleEn": "~3,100 US counties nationwide",
+      "approxSizeLabel": "~1.8 MB",
+      "downloadUrl": null
+    },
+    {
+      "id": "fr_admin2",
+      "iso2": "FR",
+      "iso3": "FRA",
+      "flag": "🇫🇷",
+      "titleKo": "프랑스 데파르트망 상세팩",
+      "titleEn": "France Departments",
+      "subtitleKo": "파리 · 니스 · 프로방스 등 약 100개 구역",
+      "subtitleEn": "~100 departments across France",
+      "approxSizeLabel": "~0.3 MB",
+      "downloadUrl": null
+    },
+    {
+      "id": "it_admin2",
+      "iso2": "IT",
+      "iso3": "ITA",
+      "flag": "🇮🇹",
+      "titleKo": "이탈리아 주·광역시 상세팩",
+      "titleEn": "Italy Provinces",
+      "subtitleKo": "로마 · 피렌체 · 베네치아 · 밀라노 등 약 107개 구역",
+      "subtitleEn": "~107 provinces across Italy",
+      "approxSizeLabel": "~0.3 MB",
+      "downloadUrl": null
+    },
+    {
+      "id": "es_admin2",
+      "iso2": "ES",
+      "iso3": "ESP",
+      "flag": "🇪🇸",
+      "titleKo": "스페인 주 상세팩",
+      "titleEn": "Spain Provinces",
+      "subtitleKo": "바르셀로나 · 마드리드 · 세비야 등 약 52개 구역",
+      "subtitleEn": "~52 provinces across Spain",
+      "approxSizeLabel": "~0.3 MB",
+      "downloadUrl": null
+    }
+  ]
+}
