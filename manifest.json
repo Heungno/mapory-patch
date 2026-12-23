@@ -1,6 +1,6 @@
 {
-  "version": 4,
-  "updatedAt": "2026-12-22T03:00:37+09:00",
+  "version": 5,
+  "updatedAt": "2026-12-23T13:55:00+09:00",
   "packs": [
     {
       "id": "jp_admin2",
@@ -407,6 +407,5400 @@
       },
       "approxSizeLabel": "~0.9 MB",
       "downloadUrl": "https://heungno.github.io/mapory-patch/packs/cn_admin2.geojson.gz"
+    },
+    {
+      "id": "np_admin2",
+      "iso2": "NP",
+      "iso3": "NPL",
+      "continent": "asia",
+      "flag": "🇳🇵",
+      "titleKo": "네팔 행정구역 상세팩",
+      "titleEn": "Nepal Districts",
+      "subtitleKo": "네팔 전역 약 75개 구역",
+      "subtitleEn": "~75 districts nationwide",
+      "titles": {
+        "ko": "네팔 행정구역 상세팩",
+        "en": "Nepal Districts",
+        "ja": "ネパール 行政区域 詳細パック",
+        "zh": "尼泊尔行政区划详细包",
+        "es": "Nepal · distritos",
+        "fr": "Népal · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "네팔 전역 약 75개 구역",
+        "en": "~75 districts nationwide",
+        "ja": "全国 約75の行政区",
+        "zh": "全国约75个行政区",
+        "es": "Unos 75 distritos en todo el país",
+        "fr": "Environ 75 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/np_admin2.geojson.gz"
+    },
+    {
+      "id": "tl_admin2",
+      "iso2": "TL",
+      "iso3": "TLS",
+      "continent": "asia",
+      "flag": "🇹🇱",
+      "titleKo": "동티모르 행정구역 상세팩",
+      "titleEn": "Timor-Leste Districts",
+      "subtitleKo": "동티모르 전역 약 65개 구역",
+      "subtitleEn": "~65 districts nationwide",
+      "titles": {
+        "ko": "동티모르 행정구역 상세팩",
+        "en": "Timor-Leste Districts",
+        "ja": "東ティモール 行政区域 詳細パック",
+        "zh": "东帝汶行政区划详细包",
+        "es": "Timor Oriental · distritos",
+        "fr": "Timor oriental · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "동티모르 전역 약 65개 구역",
+        "en": "~65 districts nationwide",
+        "ja": "全国 約65の行政区",
+        "zh": "全国约65个行政区",
+        "es": "Unos 65 distritos en todo el país",
+        "fr": "Environ 65 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/tl_admin2.geojson.gz"
+    },
+    {
+      "id": "la_admin2",
+      "iso2": "LA",
+      "iso3": "LAO",
+      "continent": "asia",
+      "flag": "🇱🇦",
+      "titleKo": "라오스 행정구역 상세팩",
+      "titleEn": "Laos Districts",
+      "subtitleKo": "라오스 전역 약 148개 구역",
+      "subtitleEn": "~148 districts nationwide",
+      "titles": {
+        "ko": "라오스 행정구역 상세팩",
+        "en": "Laos Districts",
+        "ja": "ラオス 行政区域 詳細パック",
+        "zh": "老挝行政区划详细包",
+        "es": "Laos · distritos",
+        "fr": "Laos · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "라오스 전역 약 148개 구역",
+        "en": "~148 districts nationwide",
+        "ja": "全国 約148の行政区",
+        "zh": "全国约148个行政区",
+        "es": "Unos 148 distritos en todo el país",
+        "fr": "Environ 148 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/la_admin2.geojson.gz"
+    },
+    {
+      "id": "lb_admin2",
+      "iso2": "LB",
+      "iso3": "LBN",
+      "continent": "asia",
+      "flag": "🇱🇧",
+      "titleKo": "레바논 행정구역 상세팩",
+      "titleEn": "Lebanon Districts",
+      "subtitleKo": "레바논 전역 약 26개 구역",
+      "subtitleEn": "~26 districts nationwide",
+      "titles": {
+        "ko": "레바논 행정구역 상세팩",
+        "en": "Lebanon Districts",
+        "ja": "レバノン 行政区域 詳細パック",
+        "zh": "黎巴嫩行政区划详细包",
+        "es": "Líbano · distritos",
+        "fr": "Liban · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "레바논 전역 약 26개 구역",
+        "en": "~26 districts nationwide",
+        "ja": "全国 約26の行政区",
+        "zh": "全国约26个行政区",
+        "es": "Unos 26 distritos en todo el país",
+        "fr": "Environ 26 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/lb_admin2.geojson.gz"
+    },
+    {
+      "id": "my_admin2",
+      "iso2": "MY",
+      "iso3": "MYS",
+      "continent": "asia",
+      "flag": "🇲🇾",
+      "titleKo": "말레이시아 행정구역 상세팩",
+      "titleEn": "Malaysia Districts",
+      "subtitleKo": "말레이시아 전역 약 159개 구역",
+      "subtitleEn": "~159 districts nationwide",
+      "titles": {
+        "ko": "말레이시아 행정구역 상세팩",
+        "en": "Malaysia Districts",
+        "ja": "マレーシア 行政区域 詳細パック",
+        "zh": "马来西亚行政区划详细包",
+        "es": "Malasia · distritos",
+        "fr": "Malaisie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "말레이시아 전역 약 159개 구역",
+        "en": "~159 districts nationwide",
+        "ja": "全国 約159の行政区",
+        "zh": "全国约159个行政区",
+        "es": "Unos 159 distritos en todo el país",
+        "fr": "Environ 159 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/my_admin2.geojson.gz"
+    },
+    {
+      "id": "mv_admin2",
+      "iso2": "MV",
+      "iso3": "MDV",
+      "continent": "asia",
+      "flag": "🇲🇻",
+      "titleKo": "몰디브 행정구역 상세팩",
+      "titleEn": "Maldives Districts",
+      "subtitleKo": "몰디브 전역 약 21개 구역",
+      "subtitleEn": "~21 districts nationwide",
+      "titles": {
+        "ko": "몰디브 행정구역 상세팩",
+        "en": "Maldives Districts",
+        "ja": "モルディブ 行政区域 詳細パック",
+        "zh": "马尔代夫行政区划详细包",
+        "es": "Maldivas · distritos",
+        "fr": "Maldives · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "몰디브 전역 약 21개 구역",
+        "en": "~21 districts nationwide",
+        "ja": "全国 約21の行政区",
+        "zh": "全国约21个行政区",
+        "es": "Unos 21 distritos en todo el país",
+        "fr": "Environ 21 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/mv_admin2.geojson.gz"
+    },
+    {
+      "id": "mn_admin2",
+      "iso2": "MN",
+      "iso3": "MNG",
+      "continent": "asia",
+      "flag": "🇲🇳",
+      "titleKo": "몽골 행정구역 상세팩",
+      "titleEn": "Mongolia Districts",
+      "subtitleKo": "몽골 전역 약 339개 구역",
+      "subtitleEn": "~339 districts nationwide",
+      "titles": {
+        "ko": "몽골 행정구역 상세팩",
+        "en": "Mongolia Districts",
+        "ja": "モンゴル 行政区域 詳細パック",
+        "zh": "蒙古行政区划详细包",
+        "es": "Mongolia · distritos",
+        "fr": "Mongolie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "몽골 전역 약 339개 구역",
+        "en": "~339 districts nationwide",
+        "ja": "全国 約339の行政区",
+        "zh": "全国约339个行政区",
+        "es": "Unos 339 distritos en todo el país",
+        "fr": "Environ 339 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.2 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/mn_admin2.geojson.gz"
+    },
+    {
+      "id": "mm_admin2",
+      "iso2": "MM",
+      "iso3": "MMR",
+      "continent": "asia",
+      "flag": "🇲🇲",
+      "titleKo": "미얀마 행정구역 상세팩",
+      "titleEn": "Myanmar Districts",
+      "subtitleKo": "미얀마 전역 약 71개 구역",
+      "subtitleEn": "~71 districts nationwide",
+      "titles": {
+        "ko": "미얀마 행정구역 상세팩",
+        "en": "Myanmar Districts",
+        "ja": "ミャンマー 行政区域 詳細パック",
+        "zh": "缅甸行政区划详细包",
+        "es": "Myanmar · distritos",
+        "fr": "Birmanie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "미얀마 전역 약 71개 구역",
+        "en": "~71 districts nationwide",
+        "ja": "全国 約71の行政区",
+        "zh": "全国约71个行政区",
+        "es": "Unos 71 distritos en todo el país",
+        "fr": "Environ 71 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.2 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/mm_admin2.geojson.gz"
+    },
+    {
+      "id": "bh_admin1",
+      "iso2": "BH",
+      "iso3": "BHR",
+      "continent": "asia",
+      "flag": "🇧🇭",
+      "titleKo": "바레인 광역 행정구역 팩",
+      "titleEn": "Bahrain Regions",
+      "subtitleKo": "바레인 전역 약 4개 주·성 등 광역 구역",
+      "subtitleEn": "~4 regions nationwide",
+      "titles": {
+        "ko": "바레인 광역 행정구역 팩",
+        "en": "Bahrain Regions",
+        "ja": "バーレーン 州・県 詳細パック",
+        "zh": "巴林一级行政区详细包",
+        "es": "Bahrein · regiones",
+        "fr": "Bahreïn · régions"
+      },
+      "subtitles": {
+        "ko": "바레인 전역 약 4개 주·성 등 광역 구역",
+        "en": "~4 regions nationwide",
+        "ja": "全国 約4の州・県",
+        "zh": "全国约4个一级行政区",
+        "es": "Unas 4 regiones en todo el país",
+        "fr": "Environ 4 régions dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/bh_admin1.geojson.gz"
+    },
+    {
+      "id": "bd_admin2",
+      "iso2": "BD",
+      "iso3": "BGD",
+      "continent": "asia",
+      "flag": "🇧🇩",
+      "titleKo": "방글라데시 행정구역 상세팩",
+      "titleEn": "Bangladesh Districts",
+      "subtitleKo": "방글라데시 전역 약 64개 구역",
+      "subtitleEn": "~64 districts nationwide",
+      "titles": {
+        "ko": "방글라데시 행정구역 상세팩",
+        "en": "Bangladesh Districts",
+        "ja": "バングラデシュ 行政区域 詳細パック",
+        "zh": "孟加拉国行政区划详细包",
+        "es": "Bangladesh · distritos",
+        "fr": "Bangladesh · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "방글라데시 전역 약 64개 구역",
+        "en": "~64 districts nationwide",
+        "ja": "全国 約64の行政区",
+        "zh": "全国约64个行政区",
+        "es": "Unos 64 distritos en todo el país",
+        "fr": "Environ 64 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/bd_admin2.geojson.gz"
+    },
+    {
+      "id": "bt_admin2",
+      "iso2": "BT",
+      "iso3": "BTN",
+      "continent": "asia",
+      "flag": "🇧🇹",
+      "titleKo": "부탄 행정구역 상세팩",
+      "titleEn": "Bhutan Districts",
+      "subtitleKo": "부탄 전역 약 205개 구역",
+      "subtitleEn": "~205 districts nationwide",
+      "titles": {
+        "ko": "부탄 행정구역 상세팩",
+        "en": "Bhutan Districts",
+        "ja": "ブータン 行政区域 詳細パック",
+        "zh": "不丹行政区划详细包",
+        "es": "Bután · distritos",
+        "fr": "Bhoutan · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "부탄 전역 약 205개 구역",
+        "en": "~205 districts nationwide",
+        "ja": "全国 約205の行政区",
+        "zh": "全国约205个行政区",
+        "es": "Unos 205 distritos en todo el país",
+        "fr": "Environ 205 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/bt_admin2.geojson.gz"
+    },
+    {
+      "id": "kp_admin2",
+      "iso2": "KP",
+      "iso3": "PRK",
+      "continent": "asia",
+      "flag": "🇰🇵",
+      "titleKo": "북한 행정구역 상세팩",
+      "titleEn": "North Korea Districts",
+      "subtitleKo": "북한 전역 약 179개 구역",
+      "subtitleEn": "~179 districts nationwide",
+      "titles": {
+        "ko": "북한 행정구역 상세팩",
+        "en": "North Korea Districts",
+        "ja": "北朝鮮 行政区域 詳細パック",
+        "zh": "朝鲜行政区划详细包",
+        "es": "Corea del Norte · distritos",
+        "fr": "Corée du Nord · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "북한 전역 약 179개 구역",
+        "en": "~179 districts nationwide",
+        "ja": "全国 約179の行政区",
+        "zh": "全国约179个行政区",
+        "es": "Unos 179 distritos en todo el país",
+        "fr": "Environ 179 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/kp_admin2.geojson.gz"
+    },
+    {
+      "id": "bn_admin2",
+      "iso2": "BN",
+      "iso3": "BRN",
+      "continent": "asia",
+      "flag": "🇧🇳",
+      "titleKo": "브루나이 행정구역 상세팩",
+      "titleEn": "Brunei Districts",
+      "subtitleKo": "브루나이 전역 약 38개 구역",
+      "subtitleEn": "~38 districts nationwide",
+      "titles": {
+        "ko": "브루나이 행정구역 상세팩",
+        "en": "Brunei Districts",
+        "ja": "ブルネイ 行政区域 詳細パック",
+        "zh": "文莱行政区划详细包",
+        "es": "Brunei · distritos",
+        "fr": "Brunei · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "브루나이 전역 약 38개 구역",
+        "en": "~38 districts nationwide",
+        "ja": "全国 約38の行政区",
+        "zh": "全国约38个行政区",
+        "es": "Unos 38 distritos en todo el país",
+        "fr": "Environ 38 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/bn_admin2.geojson.gz"
+    },
+    {
+      "id": "sa_admin2",
+      "iso2": "SA",
+      "iso3": "SAU",
+      "continent": "asia",
+      "flag": "🇸🇦",
+      "titleKo": "사우디아라비아 행정구역 상세팩",
+      "titleEn": "Saudi Arabia Districts",
+      "subtitleKo": "사우디아라비아 전역 약 147개 구역",
+      "subtitleEn": "~147 districts nationwide",
+      "titles": {
+        "ko": "사우디아라비아 행정구역 상세팩",
+        "en": "Saudi Arabia Districts",
+        "ja": "サウジアラビア 行政区域 詳細パック",
+        "zh": "沙特阿拉伯行政区划详细包",
+        "es": "Arabia Saudí · distritos",
+        "fr": "Arabie Saoudite · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "사우디아라비아 전역 약 147개 구역",
+        "en": "~147 districts nationwide",
+        "ja": "全国 約147の行政区",
+        "zh": "全国约147个行政区",
+        "es": "Unos 147 distritos en todo el país",
+        "fr": "Environ 147 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.2 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/sa_admin2.geojson.gz"
+    },
+    {
+      "id": "lk_admin2",
+      "iso2": "LK",
+      "iso3": "LKA",
+      "continent": "asia",
+      "flag": "🇱🇰",
+      "titleKo": "스리랑카 행정구역 상세팩",
+      "titleEn": "Sri Lanka Districts",
+      "subtitleKo": "스리랑카 전역 약 25개 구역",
+      "subtitleEn": "~25 districts nationwide",
+      "titles": {
+        "ko": "스리랑카 행정구역 상세팩",
+        "en": "Sri Lanka Districts",
+        "ja": "スリランカ 行政区域 詳細パック",
+        "zh": "斯里兰卡行政区划详细包",
+        "es": "Sri Lanka · distritos",
+        "fr": "Sri Lanka · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "스리랑카 전역 약 25개 구역",
+        "en": "~25 districts nationwide",
+        "ja": "全国 約25の行政区",
+        "zh": "全国约25个行政区",
+        "es": "Unos 25 distritos en todo el país",
+        "fr": "Environ 25 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/lk_admin2.geojson.gz"
+    },
+    {
+      "id": "sy_admin2",
+      "iso2": "SY",
+      "iso3": "SYR",
+      "continent": "asia",
+      "flag": "🇸🇾",
+      "titleKo": "시리아 행정구역 상세팩",
+      "titleEn": "Syria Districts",
+      "subtitleKo": "시리아 전역 약 61개 구역",
+      "subtitleEn": "~61 districts nationwide",
+      "titles": {
+        "ko": "시리아 행정구역 상세팩",
+        "en": "Syria Districts",
+        "ja": "シリア 行政区域 詳細パック",
+        "zh": "叙利亚行政区划详细包",
+        "es": "Siria · distritos",
+        "fr": "Syrie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "시리아 전역 약 61개 구역",
+        "en": "~61 districts nationwide",
+        "ja": "全国 約61の行政区",
+        "zh": "全国约61个行政区",
+        "es": "Unos 61 distritos en todo el país",
+        "fr": "Environ 61 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/sy_admin2.geojson.gz"
+    },
+    {
+      "id": "sg_admin2",
+      "iso2": "SG",
+      "iso3": "SGP",
+      "continent": "asia",
+      "flag": "🇸🇬",
+      "titleKo": "싱가포르 행정구역 상세팩",
+      "titleEn": "Singapore Districts",
+      "subtitleKo": "싱가포르 전역 약 55개 구역",
+      "subtitleEn": "~55 districts nationwide",
+      "titles": {
+        "ko": "싱가포르 행정구역 상세팩",
+        "en": "Singapore Districts",
+        "ja": "シンガポール 行政区域 詳細パック",
+        "zh": "新加坡行政区划详细包",
+        "es": "Singapur · distritos",
+        "fr": "Singapour · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "싱가포르 전역 약 55개 구역",
+        "en": "~55 districts nationwide",
+        "ja": "全国 約55の行政区",
+        "zh": "全国约55个行政区",
+        "es": "Unos 55 distritos en todo el país",
+        "fr": "Environ 55 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/sg_admin2.geojson.gz"
+    },
+    {
+      "id": "ae_admin1",
+      "iso2": "AE",
+      "iso3": "ARE",
+      "continent": "asia",
+      "flag": "🇦🇪",
+      "titleKo": "아랍에미리트 광역 행정구역 팩",
+      "titleEn": "United Arab Emirates Regions",
+      "subtitleKo": "아랍에미리트 전역 약 7개 주·성 등 광역 구역",
+      "subtitleEn": "~7 regions nationwide",
+      "titles": {
+        "ko": "아랍에미리트 광역 행정구역 팩",
+        "en": "United Arab Emirates Regions",
+        "ja": "アラブ首長国連邦 州・県 詳細パック",
+        "zh": "阿拉伯联合酋长国一级行政区详细包",
+        "es": "Emiratos Árabes Unidos · regiones",
+        "fr": "Émirats arabes unis · régions"
+      },
+      "subtitles": {
+        "ko": "아랍에미리트 전역 약 7개 주·성 등 광역 구역",
+        "en": "~7 regions nationwide",
+        "ja": "全国 約7の州・県",
+        "zh": "全国约7个一级行政区",
+        "es": "Unas 7 regiones en todo el país",
+        "fr": "Environ 7 régions dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ae_admin1.geojson.gz"
+    },
+    {
+      "id": "am_admin2",
+      "iso2": "AM",
+      "iso3": "ARM",
+      "continent": "asia",
+      "flag": "🇦🇲",
+      "titleKo": "아르메니아 행정구역 상세팩",
+      "titleEn": "Armenia Districts",
+      "subtitleKo": "아르메니아 전역 약 39개 구역",
+      "subtitleEn": "~39 districts nationwide",
+      "titles": {
+        "ko": "아르메니아 행정구역 상세팩",
+        "en": "Armenia Districts",
+        "ja": "アルメニア 行政区域 詳細パック",
+        "zh": "亚美尼亚行政区划详细包",
+        "es": "Armenia · distritos",
+        "fr": "Arménie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "아르메니아 전역 약 39개 구역",
+        "en": "~39 districts nationwide",
+        "ja": "全国 約39の行政区",
+        "zh": "全国约39个行政区",
+        "es": "Unos 39 distritos en todo el país",
+        "fr": "Environ 39 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/am_admin2.geojson.gz"
+    },
+    {
+      "id": "az_admin2",
+      "iso2": "AZ",
+      "iso3": "AZE",
+      "continent": "asia",
+      "flag": "🇦🇿",
+      "titleKo": "아제르바이잔 행정구역 상세팩",
+      "titleEn": "Azerbaijan Districts",
+      "subtitleKo": "아제르바이잔 전역 약 79개 구역",
+      "subtitleEn": "~79 districts nationwide",
+      "titles": {
+        "ko": "아제르바이잔 행정구역 상세팩",
+        "en": "Azerbaijan Districts",
+        "ja": "アゼルバイジャン 行政区域 詳細パック",
+        "zh": "阿塞拜疆行政区划详细包",
+        "es": "Azerbaiyán · distritos",
+        "fr": "Azerbaïdjan · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "아제르바이잔 전역 약 79개 구역",
+        "en": "~79 districts nationwide",
+        "ja": "全国 約79の行政区",
+        "zh": "全国约79个行政区",
+        "es": "Unos 79 distritos en todo el país",
+        "fr": "Environ 79 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/az_admin2.geojson.gz"
+    },
+    {
+      "id": "af_admin2",
+      "iso2": "AF",
+      "iso3": "AFG",
+      "continent": "asia",
+      "flag": "🇦🇫",
+      "titleKo": "아프가니스탄 행정구역 상세팩",
+      "titleEn": "Afghanistan Districts",
+      "subtitleKo": "아프가니스탄 전역 약 398개 구역",
+      "subtitleEn": "~398 districts nationwide",
+      "titles": {
+        "ko": "아프가니스탄 행정구역 상세팩",
+        "en": "Afghanistan Districts",
+        "ja": "アフガニスタン 行政区域 詳細パック",
+        "zh": "阿富汗行政区划详细包",
+        "es": "Afganistán · distritos",
+        "fr": "Afghanistan · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "아프가니스탄 전역 약 398개 구역",
+        "en": "~398 districts nationwide",
+        "ja": "全国 約398の行政区",
+        "zh": "全国约398个行政区",
+        "es": "Unos 398 distritos en todo el país",
+        "fr": "Environ 398 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.2 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/af_admin2.geojson.gz"
+    },
+    {
+      "id": "ye_admin2",
+      "iso2": "YE",
+      "iso3": "YEM",
+      "continent": "asia",
+      "flag": "🇾🇪",
+      "titleKo": "예멘 행정구역 상세팩",
+      "titleEn": "Yemen Districts",
+      "subtitleKo": "예멘 전역 약 335개 구역",
+      "subtitleEn": "~335 districts nationwide",
+      "titles": {
+        "ko": "예멘 행정구역 상세팩",
+        "en": "Yemen Districts",
+        "ja": "イエメン 行政区域 詳細パック",
+        "zh": "也门行政区划详细包",
+        "es": "Yemen · distritos",
+        "fr": "Yémen · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "예멘 전역 약 335개 구역",
+        "en": "~335 districts nationwide",
+        "ja": "全国 約335の行政区",
+        "zh": "全国约335个行政区",
+        "es": "Unos 335 distritos en todo el país",
+        "fr": "Environ 335 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ye_admin2.geojson.gz"
+    },
+    {
+      "id": "om_admin2",
+      "iso2": "OM",
+      "iso3": "OMN",
+      "continent": "asia",
+      "flag": "🇴🇲",
+      "titleKo": "오만 행정구역 상세팩",
+      "titleEn": "Oman Districts",
+      "subtitleKo": "오만 전역 약 61개 구역",
+      "subtitleEn": "~61 districts nationwide",
+      "titles": {
+        "ko": "오만 행정구역 상세팩",
+        "en": "Oman Districts",
+        "ja": "オマーン 行政区域 詳細パック",
+        "zh": "阿曼行政区划详细包",
+        "es": "Omán · distritos",
+        "fr": "Oman · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "오만 전역 약 61개 구역",
+        "en": "~61 districts nationwide",
+        "ja": "全国 約61の行政区",
+        "zh": "全国约61个行政区",
+        "es": "Unos 61 distritos en todo el país",
+        "fr": "Environ 61 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/om_admin2.geojson.gz"
+    },
+    {
+      "id": "jo_admin2",
+      "iso2": "JO",
+      "iso3": "JOR",
+      "continent": "asia",
+      "flag": "🇯🇴",
+      "titleKo": "요르단 행정구역 상세팩",
+      "titleEn": "Jordan Districts",
+      "subtitleKo": "요르단 전역 약 52개 구역",
+      "subtitleEn": "~52 districts nationwide",
+      "titles": {
+        "ko": "요르단 행정구역 상세팩",
+        "en": "Jordan Districts",
+        "ja": "ヨルダン 行政区域 詳細パック",
+        "zh": "约旦行政区划详细包",
+        "es": "Jordania · distritos",
+        "fr": "Jordanie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "요르단 전역 약 52개 구역",
+        "en": "~52 districts nationwide",
+        "ja": "全国 約52の行政区",
+        "zh": "全国约52个行政区",
+        "es": "Unos 52 distritos en todo el país",
+        "fr": "Environ 52 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/jo_admin2.geojson.gz"
+    },
+    {
+      "id": "uz_admin2",
+      "iso2": "UZ",
+      "iso3": "UZB",
+      "continent": "asia",
+      "flag": "🇺🇿",
+      "titleKo": "우즈베키스탄 행정구역 상세팩",
+      "titleEn": "Uzbekistan Districts",
+      "subtitleKo": "우즈베키스탄 전역 약 193개 구역",
+      "subtitleEn": "~193 districts nationwide",
+      "titles": {
+        "ko": "우즈베키스탄 행정구역 상세팩",
+        "en": "Uzbekistan Districts",
+        "ja": "ウズベキスタン 行政区域 詳細パック",
+        "zh": "乌兹别克斯坦行政区划详细包",
+        "es": "Uzbekistán · distritos",
+        "fr": "Ouzbékistan · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "우즈베키스탄 전역 약 193개 구역",
+        "en": "~193 districts nationwide",
+        "ja": "全国 約193の行政区",
+        "zh": "全国约193个行政区",
+        "es": "Unos 193 distritos en todo el país",
+        "fr": "Environ 193 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/uz_admin2.geojson.gz"
+    },
+    {
+      "id": "iq_admin2",
+      "iso2": "IQ",
+      "iso3": "IRQ",
+      "continent": "asia",
+      "flag": "🇮🇶",
+      "titleKo": "이라크 행정구역 상세팩",
+      "titleEn": "Iraq Districts",
+      "subtitleKo": "이라크 전역 약 101개 구역",
+      "subtitleEn": "~101 districts nationwide",
+      "titles": {
+        "ko": "이라크 행정구역 상세팩",
+        "en": "Iraq Districts",
+        "ja": "イラク 行政区域 詳細パック",
+        "zh": "伊拉克行政区划详细包",
+        "es": "Irak · distritos",
+        "fr": "Irak · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "이라크 전역 약 101개 구역",
+        "en": "~101 districts nationwide",
+        "ja": "全国 約101の行政区",
+        "zh": "全国约101个行政区",
+        "es": "Unos 101 distritos en todo el país",
+        "fr": "Environ 101 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/iq_admin2.geojson.gz"
+    },
+    {
+      "id": "ir_admin2",
+      "iso2": "IR",
+      "iso3": "IRN",
+      "continent": "asia",
+      "flag": "🇮🇷",
+      "titleKo": "이란 행정구역 상세팩",
+      "titleEn": "Iran Districts",
+      "subtitleKo": "이란 전역 약 432개 구역",
+      "subtitleEn": "~432 districts nationwide",
+      "titles": {
+        "ko": "이란 행정구역 상세팩",
+        "en": "Iran Districts",
+        "ja": "イラン 行政区域 詳細パック",
+        "zh": "伊朗行政区划详细包",
+        "es": "Iran · distritos",
+        "fr": "Iran · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "이란 전역 약 432개 구역",
+        "en": "~432 districts nationwide",
+        "ja": "全国 約432の行政区",
+        "zh": "全国约432个行政区",
+        "es": "Unos 432 distritos en todo el país",
+        "fr": "Environ 432 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.3 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ir_admin2.geojson.gz"
+    },
+    {
+      "id": "il_admin2",
+      "iso2": "IL",
+      "iso3": "ISR",
+      "continent": "asia",
+      "flag": "🇮🇱",
+      "titleKo": "이스라엘 행정구역 상세팩",
+      "titleEn": "Israel Districts",
+      "subtitleKo": "이스라엘 전역 약 15개 구역",
+      "subtitleEn": "~15 districts nationwide",
+      "titles": {
+        "ko": "이스라엘 행정구역 상세팩",
+        "en": "Israel Districts",
+        "ja": "イスラエル 行政区域 詳細パック",
+        "zh": "以色列行政区划详细包",
+        "es": "Israel · distritos",
+        "fr": "Israël · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "이스라엘 전역 약 15개 구역",
+        "en": "~15 districts nationwide",
+        "ja": "全国 約15の行政区",
+        "zh": "全国约15个行政区",
+        "es": "Unos 15 distritos en todo el país",
+        "fr": "Environ 15 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/il_admin2.geojson.gz"
+    },
+    {
+      "id": "in_admin2",
+      "iso2": "IN",
+      "iso3": "IND",
+      "continent": "asia",
+      "flag": "🇮🇳",
+      "titleKo": "인도 행정구역 상세팩",
+      "titleEn": "India Districts",
+      "subtitleKo": "인도 전역 약 735개 구역",
+      "subtitleEn": "~735 districts nationwide",
+      "titles": {
+        "ko": "인도 행정구역 상세팩",
+        "en": "India Districts",
+        "ja": "インド 行政区域 詳細パック",
+        "zh": "印度行政区划详细包",
+        "es": "India · distritos",
+        "fr": "Inde · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "인도 전역 약 735개 구역",
+        "en": "~735 districts nationwide",
+        "ja": "全国 約735の行政区",
+        "zh": "全国约735个行政区",
+        "es": "Unos 735 distritos en todo el país",
+        "fr": "Environ 735 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~1.3 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/in_admin2.geojson.gz"
+    },
+    {
+      "id": "id_admin2",
+      "iso2": "ID",
+      "iso3": "IDN",
+      "continent": "asia",
+      "flag": "🇮🇩",
+      "titleKo": "인도네시아 행정구역 상세팩",
+      "titleEn": "Indonesia Districts",
+      "subtitleKo": "인도네시아 전역 약 519개 구역",
+      "subtitleEn": "~519 districts nationwide",
+      "titles": {
+        "ko": "인도네시아 행정구역 상세팩",
+        "en": "Indonesia Districts",
+        "ja": "インドネシア 行政区域 詳細パック",
+        "zh": "印度尼西亚行政区划详细包",
+        "es": "Indonesia · distritos",
+        "fr": "Indonésie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "인도네시아 전역 약 519개 구역",
+        "en": "~519 districts nationwide",
+        "ja": "全国 約519の行政区",
+        "zh": "全国约519个行政区",
+        "es": "Unos 519 distritos en todo el país",
+        "fr": "Environ 519 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.9 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/id_admin2.geojson.gz"
+    },
+    {
+      "id": "ge_admin2",
+      "iso2": "GE",
+      "iso3": "GEO",
+      "continent": "asia",
+      "flag": "🇬🇪",
+      "titleKo": "조지아 행정구역 상세팩",
+      "titleEn": "Georgia Districts",
+      "subtitleKo": "조지아 전역 약 68개 구역",
+      "subtitleEn": "~68 districts nationwide",
+      "titles": {
+        "ko": "조지아 행정구역 상세팩",
+        "en": "Georgia Districts",
+        "ja": "ジョージア 行政区域 詳細パック",
+        "zh": "格鲁吉亚行政区划详细包",
+        "es": "Georgia · distritos",
+        "fr": "Géorgie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "조지아 전역 약 68개 구역",
+        "en": "~68 districts nationwide",
+        "ja": "全国 約68の行政区",
+        "zh": "全国约68个行政区",
+        "es": "Unos 68 distritos en todo el país",
+        "fr": "Environ 68 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ge_admin2.geojson.gz"
+    },
+    {
+      "id": "kz_admin2",
+      "iso2": "KZ",
+      "iso3": "KAZ",
+      "continent": "asia",
+      "flag": "🇰🇿",
+      "titleKo": "카자흐스탄 행정구역 상세팩",
+      "titleEn": "Kazakhstan Districts",
+      "subtitleKo": "카자흐스탄 전역 약 174개 구역",
+      "subtitleEn": "~174 districts nationwide",
+      "titles": {
+        "ko": "카자흐스탄 행정구역 상세팩",
+        "en": "Kazakhstan Districts",
+        "ja": "カザフスタン 行政区域 詳細パック",
+        "zh": "哈萨克斯坦行政区划详细包",
+        "es": "Kazajistán · distritos",
+        "fr": "Kazakhstan · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "카자흐스탄 전역 약 174개 구역",
+        "en": "~174 districts nationwide",
+        "ja": "全国 約174の行政区",
+        "zh": "全国约174个行政区",
+        "es": "Unos 174 distritos en todo el país",
+        "fr": "Environ 174 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/kz_admin2.geojson.gz"
+    },
+    {
+      "id": "qa_admin2",
+      "iso2": "QA",
+      "iso3": "QAT",
+      "continent": "asia",
+      "flag": "🇶🇦",
+      "titleKo": "카타르 행정구역 상세팩",
+      "titleEn": "Qatar Districts",
+      "subtitleKo": "카타르 전역 약 79개 구역",
+      "subtitleEn": "~79 districts nationwide",
+      "titles": {
+        "ko": "카타르 행정구역 상세팩",
+        "en": "Qatar Districts",
+        "ja": "カタール 行政区域 詳細パック",
+        "zh": "卡塔尔行政区划详细包",
+        "es": "Catar · distritos",
+        "fr": "Qatar · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "카타르 전역 약 79개 구역",
+        "en": "~79 districts nationwide",
+        "ja": "全国 約79の行政区",
+        "zh": "全国约79个行政区",
+        "es": "Unos 79 distritos en todo el país",
+        "fr": "Environ 79 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/qa_admin2.geojson.gz"
+    },
+    {
+      "id": "kh_admin2",
+      "iso2": "KH",
+      "iso3": "KHM",
+      "continent": "asia",
+      "flag": "🇰🇭",
+      "titleKo": "캄보디아 행정구역 상세팩",
+      "titleEn": "Cambodia Districts",
+      "subtitleKo": "캄보디아 전역 약 197개 구역",
+      "subtitleEn": "~197 districts nationwide",
+      "titles": {
+        "ko": "캄보디아 행정구역 상세팩",
+        "en": "Cambodia Districts",
+        "ja": "カンボジア 行政区域 詳細パック",
+        "zh": "柬埔寨行政区划详细包",
+        "es": "Camboya · distritos",
+        "fr": "Cambodge · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "캄보디아 전역 약 197개 구역",
+        "en": "~197 districts nationwide",
+        "ja": "全国 約197の行政区",
+        "zh": "全国约197个行政区",
+        "es": "Unos 197 distritos en todo el país",
+        "fr": "Environ 197 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/kh_admin2.geojson.gz"
+    },
+    {
+      "id": "kw_admin2",
+      "iso2": "KW",
+      "iso3": "KWT",
+      "continent": "asia",
+      "flag": "🇰🇼",
+      "titleKo": "쿠웨이트 행정구역 상세팩",
+      "titleEn": "Kuwait Districts",
+      "subtitleKo": "쿠웨이트 전역 약 137개 구역",
+      "subtitleEn": "~137 districts nationwide",
+      "titles": {
+        "ko": "쿠웨이트 행정구역 상세팩",
+        "en": "Kuwait Districts",
+        "ja": "クウェート 行政区域 詳細パック",
+        "zh": "科威特行政区划详细包",
+        "es": "Kuwait · distritos",
+        "fr": "Koweït · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "쿠웨이트 전역 약 137개 구역",
+        "en": "~137 districts nationwide",
+        "ja": "全国 約137の行政区",
+        "zh": "全国约137个行政区",
+        "es": "Unos 137 distritos en todo el país",
+        "fr": "Environ 137 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/kw_admin2.geojson.gz"
+    },
+    {
+      "id": "kg_admin2",
+      "iso2": "KG",
+      "iso3": "KGZ",
+      "continent": "asia",
+      "flag": "🇰🇬",
+      "titleKo": "키르기스스탄 행정구역 상세팩",
+      "titleEn": "Kyrgyzstan Districts",
+      "subtitleKo": "키르기스스탄 전역 약 41개 구역",
+      "subtitleEn": "~41 districts nationwide",
+      "titles": {
+        "ko": "키르기스스탄 행정구역 상세팩",
+        "en": "Kyrgyzstan Districts",
+        "ja": "キルギス 行政区域 詳細パック",
+        "zh": "吉尔吉斯斯坦行政区划详细包",
+        "es": "Kirguizistán · distritos",
+        "fr": "Kirghizistan · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "키르기스스탄 전역 약 41개 구역",
+        "en": "~41 districts nationwide",
+        "ja": "全国 約41の行政区",
+        "zh": "全国约41个行政区",
+        "es": "Unos 41 distritos en todo el país",
+        "fr": "Environ 41 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/kg_admin2.geojson.gz"
+    },
+    {
+      "id": "tj_admin2",
+      "iso2": "TJ",
+      "iso3": "TJK",
+      "continent": "asia",
+      "flag": "🇹🇯",
+      "titleKo": "타지키스탄 행정구역 상세팩",
+      "titleEn": "Tajikistan Districts",
+      "subtitleKo": "타지키스탄 전역 약 58개 구역",
+      "subtitleEn": "~58 districts nationwide",
+      "titles": {
+        "ko": "타지키스탄 행정구역 상세팩",
+        "en": "Tajikistan Districts",
+        "ja": "タジキスタン 行政区域 詳細パック",
+        "zh": "塔吉克斯坦行政区划详细包",
+        "es": "Tayikistán · distritos",
+        "fr": "Tadjikistan · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "타지키스탄 전역 약 58개 구역",
+        "en": "~58 districts nationwide",
+        "ja": "全国 約58の行政区",
+        "zh": "全国约58个行政区",
+        "es": "Unos 58 distritos en todo el país",
+        "fr": "Environ 58 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/tj_admin2.geojson.gz"
+    },
+    {
+      "id": "tm_admin2",
+      "iso2": "TM",
+      "iso3": "TKM",
+      "continent": "asia",
+      "flag": "🇹🇲",
+      "titleKo": "투르크메니스탄 행정구역 상세팩",
+      "titleEn": "Turkmenistan Districts",
+      "subtitleKo": "투르크메니스탄 전역 약 47개 구역",
+      "subtitleEn": "~47 districts nationwide",
+      "titles": {
+        "ko": "투르크메니스탄 행정구역 상세팩",
+        "en": "Turkmenistan Districts",
+        "ja": "トルクメニスタン 行政区域 詳細パック",
+        "zh": "土库曼斯坦行政区划详细包",
+        "es": "Turkmenistán · distritos",
+        "fr": "Turkménistan · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "투르크메니스탄 전역 약 47개 구역",
+        "en": "~47 districts nationwide",
+        "ja": "全国 約47の行政区",
+        "zh": "全国约47个行政区",
+        "es": "Unos 47 distritos en todo el país",
+        "fr": "Environ 47 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/tm_admin2.geojson.gz"
+    },
+    {
+      "id": "pk_admin2",
+      "iso2": "PK",
+      "iso3": "PAK",
+      "continent": "asia",
+      "flag": "🇵🇰",
+      "titleKo": "파키스탄 행정구역 상세팩",
+      "titleEn": "Pakistan Districts",
+      "subtitleKo": "파키스탄 전역 약 126개 구역",
+      "subtitleEn": "~126 districts nationwide",
+      "titles": {
+        "ko": "파키스탄 행정구역 상세팩",
+        "en": "Pakistan Districts",
+        "ja": "パキスタン 行政区域 詳細パック",
+        "zh": "巴基斯坦行政区划详细包",
+        "es": "Pakistán · distritos",
+        "fr": "Pakistan · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "파키스탄 전역 약 126개 구역",
+        "en": "~126 districts nationwide",
+        "ja": "全国 約126の行政区",
+        "zh": "全国约126个行政区",
+        "es": "Unos 126 distritos en todo el país",
+        "fr": "Environ 126 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/pk_admin2.geojson.gz"
+    },
+    {
+      "id": "ps_admin2",
+      "iso2": "PS",
+      "iso3": "PSE",
+      "continent": "asia",
+      "flag": "🇵🇸",
+      "titleKo": "팔레스타인 행정구역 상세팩",
+      "titleEn": "Palestine Districts",
+      "subtitleKo": "팔레스타인 전역 약 16개 구역",
+      "subtitleEn": "~16 districts nationwide",
+      "titles": {
+        "ko": "팔레스타인 행정구역 상세팩",
+        "en": "Palestine Districts",
+        "ja": "パレスチナ 行政区域 詳細パック",
+        "zh": "巴勒斯坦行政区划详细包",
+        "es": "Palestina · distritos",
+        "fr": "Palestine · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "팔레스타인 전역 약 16개 구역",
+        "en": "~16 districts nationwide",
+        "ja": "全国 約16の行政区",
+        "zh": "全国约16个行政区",
+        "es": "Unos 16 distritos en todo el país",
+        "fr": "Environ 16 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ps_admin2.geojson.gz"
+    },
+    {
+      "id": "ph_admin2",
+      "iso2": "PH",
+      "iso3": "PHL",
+      "continent": "asia",
+      "flag": "🇵🇭",
+      "titleKo": "필리핀 행정구역 상세팩",
+      "titleEn": "Philippines Districts",
+      "subtitleKo": "필리핀 전역 약 87개 구역",
+      "subtitleEn": "~87 districts nationwide",
+      "titles": {
+        "ko": "필리핀 행정구역 상세팩",
+        "en": "Philippines Districts",
+        "ja": "フィリピン 行政区域 詳細パック",
+        "zh": "菲律宾行政区划详细包",
+        "es": "Filipinas · distritos",
+        "fr": "Philippines · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "필리핀 전역 약 87개 구역",
+        "en": "~87 districts nationwide",
+        "ja": "全国 約87の行政区",
+        "zh": "全国约87个行政区",
+        "es": "Unos 87 distritos en todo el país",
+        "fr": "Environ 87 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.3 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ph_admin2.geojson.gz"
+    },
+    {
+      "id": "nl_admin2",
+      "iso2": "NL",
+      "iso3": "NLD",
+      "continent": "europe",
+      "flag": "🇳🇱",
+      "titleKo": "네덜란드 행정구역 상세팩",
+      "titleEn": "Netherlands Districts",
+      "subtitleKo": "네덜란드 전역 약 344개 구역",
+      "subtitleEn": "~344 districts nationwide",
+      "titles": {
+        "ko": "네덜란드 행정구역 상세팩",
+        "en": "Netherlands Districts",
+        "ja": "オランダ 行政区域 詳細パック",
+        "zh": "荷兰行政区划详细包",
+        "es": "Países Bajos · distritos",
+        "fr": "Pays-Bas · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "네덜란드 전역 약 344개 구역",
+        "en": "~344 districts nationwide",
+        "ja": "全国 約344の行政区",
+        "zh": "全国约344个行政区",
+        "es": "Unos 344 distritos en todo el país",
+        "fr": "Environ 344 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/nl_admin2.geojson.gz"
+    },
+    {
+      "id": "no_admin2",
+      "iso2": "NO",
+      "iso3": "NOR",
+      "continent": "europe",
+      "flag": "🇳🇴",
+      "titleKo": "노르웨이 행정구역 상세팩",
+      "titleEn": "Norway Districts",
+      "subtitleKo": "노르웨이 전역 약 363개 구역",
+      "subtitleEn": "~363 districts nationwide",
+      "titles": {
+        "ko": "노르웨이 행정구역 상세팩",
+        "en": "Norway Districts",
+        "ja": "ノルウェー 行政区域 詳細パック",
+        "zh": "挪威行政区划详细包",
+        "es": "Noruega · distritos",
+        "fr": "Norvège · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "노르웨이 전역 약 363개 구역",
+        "en": "~363 districts nationwide",
+        "ja": "全国 約363の行政区",
+        "zh": "全国约363个行政区",
+        "es": "Unos 363 distritos en todo el país",
+        "fr": "Environ 363 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.6 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/no_admin2.geojson.gz"
+    },
+    {
+      "id": "dk_admin2",
+      "iso2": "DK",
+      "iso3": "DNK",
+      "continent": "europe",
+      "flag": "🇩🇰",
+      "titleKo": "덴마크 행정구역 상세팩",
+      "titleEn": "Denmark Districts",
+      "subtitleKo": "덴마크 전역 약 98개 구역",
+      "subtitleEn": "~98 districts nationwide",
+      "titles": {
+        "ko": "덴마크 행정구역 상세팩",
+        "en": "Denmark Districts",
+        "ja": "デンマーク 行政区域 詳細パック",
+        "zh": "丹麦行政区划详细包",
+        "es": "Dinamarca · distritos",
+        "fr": "Danemark · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "덴마크 전역 약 98개 구역",
+        "en": "~98 districts nationwide",
+        "ja": "全国 約98の行政区",
+        "zh": "全国约98个行政区",
+        "es": "Unos 98 distritos en todo el país",
+        "fr": "Environ 98 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/dk_admin2.geojson.gz"
+    },
+    {
+      "id": "lv_admin2",
+      "iso2": "LV",
+      "iso3": "LVA",
+      "continent": "europe",
+      "flag": "🇱🇻",
+      "titleKo": "라트비아 행정구역 상세팩",
+      "titleEn": "Latvia Districts",
+      "subtitleKo": "라트비아 전역 약 589개 구역",
+      "subtitleEn": "~589 districts nationwide",
+      "titles": {
+        "ko": "라트비아 행정구역 상세팩",
+        "en": "Latvia Districts",
+        "ja": "ラトビア 行政区域 詳細パック",
+        "zh": "拉脱维亚行政区划详细包",
+        "es": "Letonia · distritos",
+        "fr": "Lettonie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "라트비아 전역 약 589개 구역",
+        "en": "~589 districts nationwide",
+        "ja": "全国 約589の行政区",
+        "zh": "全国约589个行政区",
+        "es": "Unos 589 distritos en todo el país",
+        "fr": "Environ 589 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.3 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/lv_admin2.geojson.gz"
+    },
+    {
+      "id": "ru_admin2",
+      "iso2": "RU",
+      "iso3": "RUS",
+      "continent": "europe",
+      "flag": "🇷🇺",
+      "titleKo": "러시아 행정구역 상세팩",
+      "titleEn": "Russia Districts",
+      "subtitleKo": "러시아 전역 약 2,327개 구역",
+      "subtitleEn": "~2,327 districts nationwide",
+      "titles": {
+        "ko": "러시아 행정구역 상세팩",
+        "en": "Russia Districts",
+        "ja": "ロシア 行政区域 詳細パック",
+        "zh": "俄罗斯行政区划详细包",
+        "es": "Rusia · distritos",
+        "fr": "Russie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "러시아 전역 약 2,327개 구역",
+        "en": "~2,327 districts nationwide",
+        "ja": "全国 約2,327の行政区",
+        "zh": "全国约2,327个行政区",
+        "es": "Unos 2,327 distritos en todo el país",
+        "fr": "Environ 2,327 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~1.0 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ru_admin2.geojson.gz"
+    },
+    {
+      "id": "ro_admin2",
+      "iso2": "RO",
+      "iso3": "ROU",
+      "continent": "europe",
+      "flag": "🇷🇴",
+      "titleKo": "루마니아 행정구역 상세팩",
+      "titleEn": "Romania Districts",
+      "subtitleKo": "루마니아 전역 약 3,235개 구역",
+      "subtitleEn": "~3,235 districts nationwide",
+      "titles": {
+        "ko": "루마니아 행정구역 상세팩",
+        "en": "Romania Districts",
+        "ja": "ルーマニア 行政区域 詳細パック",
+        "zh": "罗马尼亚行政区划详细包",
+        "es": "Rumania · distritos",
+        "fr": "Roumanie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "루마니아 전역 약 3,235개 구역",
+        "en": "~3,235 districts nationwide",
+        "ja": "全国 約3,235の行政区",
+        "zh": "全国约3,235个行政区",
+        "es": "Unos 3,235 distritos en todo el país",
+        "fr": "Environ 3,235 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.9 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ro_admin2.geojson.gz"
+    },
+    {
+      "id": "lu_admin2",
+      "iso2": "LU",
+      "iso3": "LUX",
+      "continent": "europe",
+      "flag": "🇱🇺",
+      "titleKo": "룩셈부르크 행정구역 상세팩",
+      "titleEn": "Luxembourg Districts",
+      "subtitleKo": "룩셈부르크 전역 약 102개 구역",
+      "subtitleEn": "~102 districts nationwide",
+      "titles": {
+        "ko": "룩셈부르크 행정구역 상세팩",
+        "en": "Luxembourg Districts",
+        "ja": "ルクセンブルク 行政区域 詳細パック",
+        "zh": "卢森堡行政区划详细包",
+        "es": "Luxemburgo · distritos",
+        "fr": "Luxembourg · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "룩셈부르크 전역 약 102개 구역",
+        "en": "~102 districts nationwide",
+        "ja": "全国 約102の行政区",
+        "zh": "全国约102个行政区",
+        "es": "Unos 102 distritos en todo el país",
+        "fr": "Environ 102 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/lu_admin2.geojson.gz"
+    },
+    {
+      "id": "lt_admin2",
+      "iso2": "LT",
+      "iso3": "LTU",
+      "continent": "europe",
+      "flag": "🇱🇹",
+      "titleKo": "리투아니아 행정구역 상세팩",
+      "titleEn": "Lithuania Districts",
+      "subtitleKo": "리투아니아 전역 약 60개 구역",
+      "subtitleEn": "~60 districts nationwide",
+      "titles": {
+        "ko": "리투아니아 행정구역 상세팩",
+        "en": "Lithuania Districts",
+        "ja": "リトアニア 行政区域 詳細パック",
+        "zh": "立陶宛行政区划详细包",
+        "es": "Lituania · distritos",
+        "fr": "Lituanie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "리투아니아 전역 약 60개 구역",
+        "en": "~60 districts nationwide",
+        "ja": "全国 約60の行政区",
+        "zh": "全国约60个行政区",
+        "es": "Unos 60 distritos en todo el país",
+        "fr": "Environ 60 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/lt_admin2.geojson.gz"
+    },
+    {
+      "id": "li_admin1",
+      "iso2": "LI",
+      "iso3": "LIE",
+      "continent": "europe",
+      "flag": "🇱🇮",
+      "titleKo": "리히텐슈타인 광역 행정구역 팩",
+      "titleEn": "Liechtenstein Regions",
+      "subtitleKo": "리히텐슈타인 전역 약 11개 주·성 등 광역 구역",
+      "subtitleEn": "~11 regions nationwide",
+      "titles": {
+        "ko": "리히텐슈타인 광역 행정구역 팩",
+        "en": "Liechtenstein Regions",
+        "ja": "リヒテンシュタイン 州・県 詳細パック",
+        "zh": "列支敦士登一级行政区详细包",
+        "es": "Liechtenstein · regiones",
+        "fr": "Liechtenstein · régions"
+      },
+      "subtitles": {
+        "ko": "리히텐슈타인 전역 약 11개 주·성 등 광역 구역",
+        "en": "~11 regions nationwide",
+        "ja": "全国 約11の州・県",
+        "zh": "全国约11个一级行政区",
+        "es": "Unas 11 regiones en todo el país",
+        "fr": "Environ 11 régions dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/li_admin1.geojson.gz"
+    },
+    {
+      "id": "mc_admin2",
+      "iso2": "MC",
+      "iso3": "MCO",
+      "continent": "europe",
+      "flag": "🇲🇨",
+      "titleKo": "모나코 행정구역 상세팩",
+      "titleEn": "Monaco Districts",
+      "subtitleKo": "모나코 전역 약 9개 구역",
+      "subtitleEn": "~9 districts nationwide",
+      "titles": {
+        "ko": "모나코 행정구역 상세팩",
+        "en": "Monaco Districts",
+        "ja": "モナコ 行政区域 詳細パック",
+        "zh": "摩纳哥行政区划详细包",
+        "es": "Mónaco · distritos",
+        "fr": "Monaco · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "모나코 전역 약 9개 구역",
+        "en": "~9 districts nationwide",
+        "ja": "全国 約9の行政区",
+        "zh": "全国约9个行政区",
+        "es": "Unos 9 distritos en todo el país",
+        "fr": "Environ 9 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/mc_admin2.geojson.gz"
+    },
+    {
+      "id": "me_admin1",
+      "iso2": "ME",
+      "iso3": "MNE",
+      "continent": "europe",
+      "flag": "🇲🇪",
+      "titleKo": "몬테네그로 광역 행정구역 팩",
+      "titleEn": "Montenegro Regions",
+      "subtitleKo": "몬테네그로 전역 약 23개 주·성 등 광역 구역",
+      "subtitleEn": "~23 regions nationwide",
+      "titles": {
+        "ko": "몬테네그로 광역 행정구역 팩",
+        "en": "Montenegro Regions",
+        "ja": "モンテネグロ 州・県 詳細パック",
+        "zh": "黑山一级行政区详细包",
+        "es": "Montenegro · regiones",
+        "fr": "Monténégro · régions"
+      },
+      "subtitles": {
+        "ko": "몬테네그로 전역 약 23개 주·성 등 광역 구역",
+        "en": "~23 regions nationwide",
+        "ja": "全国 約23の州・県",
+        "zh": "全国约23个一级行政区",
+        "es": "Unas 23 regiones en todo el país",
+        "fr": "Environ 23 régions dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/me_admin1.geojson.gz"
+    },
+    {
+      "id": "md_admin1",
+      "iso2": "MD",
+      "iso3": "MDA",
+      "continent": "europe",
+      "flag": "🇲🇩",
+      "titleKo": "몰도바 광역 행정구역 팩",
+      "titleEn": "Moldova Regions",
+      "subtitleKo": "몰도바 전역 약 37개 주·성 등 광역 구역",
+      "subtitleEn": "~37 regions nationwide",
+      "titles": {
+        "ko": "몰도바 광역 행정구역 팩",
+        "en": "Moldova Regions",
+        "ja": "モルドバ 州・県 詳細パック",
+        "zh": "摩尔多瓦一级行政区详细包",
+        "es": "Moldavia · regiones",
+        "fr": "Moldavie · régions"
+      },
+      "subtitles": {
+        "ko": "몰도바 전역 약 37개 주·성 등 광역 구역",
+        "en": "~37 regions nationwide",
+        "ja": "全国 約37の州・県",
+        "zh": "全国约37个一级行政区",
+        "es": "Unas 37 regiones en todo el país",
+        "fr": "Environ 37 régions dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/md_admin1.geojson.gz"
+    },
+    {
+      "id": "mt_admin1",
+      "iso2": "MT",
+      "iso3": "MLT",
+      "continent": "europe",
+      "flag": "🇲🇹",
+      "titleKo": "몰타 광역 행정구역 팩",
+      "titleEn": "Malta Regions",
+      "subtitleKo": "몰타 전역 약 68개 주·성 등 광역 구역",
+      "subtitleEn": "~68 regions nationwide",
+      "titles": {
+        "ko": "몰타 광역 행정구역 팩",
+        "en": "Malta Regions",
+        "ja": "マルタ 州・県 詳細パック",
+        "zh": "马耳他一级行政区详细包",
+        "es": "Malta · regiones",
+        "fr": "Malte · régions"
+      },
+      "subtitles": {
+        "ko": "몰타 전역 약 68개 주·성 등 광역 구역",
+        "en": "~68 regions nationwide",
+        "ja": "全国 約68の州・県",
+        "zh": "全国约68个一级行政区",
+        "es": "Unas 68 regiones en todo el país",
+        "fr": "Environ 68 régions dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/mt_admin1.geojson.gz"
+    },
+    {
+      "id": "be_admin2",
+      "iso2": "BE",
+      "iso3": "BEL",
+      "continent": "europe",
+      "flag": "🇧🇪",
+      "titleKo": "벨기에 행정구역 상세팩",
+      "titleEn": "Belgium Districts",
+      "subtitleKo": "벨기에 전역 약 11개 구역",
+      "subtitleEn": "~11 districts nationwide",
+      "titles": {
+        "ko": "벨기에 행정구역 상세팩",
+        "en": "Belgium Districts",
+        "ja": "ベルギー 行政区域 詳細パック",
+        "zh": "比利时行政区划详细包",
+        "es": "Bélgica · distritos",
+        "fr": "Belgique · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "벨기에 전역 약 11개 구역",
+        "en": "~11 districts nationwide",
+        "ja": "全国 約11の行政区",
+        "zh": "全国约11个行政区",
+        "es": "Unos 11 distritos en todo el país",
+        "fr": "Environ 11 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/be_admin2.geojson.gz"
+    },
+    {
+      "id": "by_admin2",
+      "iso2": "BY",
+      "iso3": "BLR",
+      "continent": "europe",
+      "flag": "🇧🇾",
+      "titleKo": "벨라루스 행정구역 상세팩",
+      "titleEn": "Belarus Districts",
+      "subtitleKo": "벨라루스 전역 약 118개 구역",
+      "subtitleEn": "~118 districts nationwide",
+      "titles": {
+        "ko": "벨라루스 행정구역 상세팩",
+        "en": "Belarus Districts",
+        "ja": "ベラルーシ 行政区域 詳細パック",
+        "zh": "白俄罗斯行政区划详细包",
+        "es": "Bielorrusia · distritos",
+        "fr": "Biélorussie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "벨라루스 전역 약 118개 구역",
+        "en": "~118 districts nationwide",
+        "ja": "全国 約118の行政区",
+        "zh": "全国约118个行政区",
+        "es": "Unos 118 distritos en todo el país",
+        "fr": "Environ 118 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/by_admin2.geojson.gz"
+    },
+    {
+      "id": "ba_admin2",
+      "iso2": "BA",
+      "iso3": "BIH",
+      "continent": "europe",
+      "flag": "🇧🇦",
+      "titleKo": "보스니아 헤르체고비나 행정구역 상세팩",
+      "titleEn": "Bosnia and Herzegovina Districts",
+      "subtitleKo": "보스니아 헤르체고비나 전역 약 12개 구역",
+      "subtitleEn": "~12 districts nationwide",
+      "titles": {
+        "ko": "보스니아 헤르체고비나 행정구역 상세팩",
+        "en": "Bosnia and Herzegovina Districts",
+        "ja": "ボスニア・ヘルツェゴビナ 行政区域 詳細パック",
+        "zh": "波斯尼亚和黑塞哥维那行政区划详细包",
+        "es": "Bosnia y Herzegovina · distritos",
+        "fr": "Bosnie-Herzégovine · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "보스니아 헤르체고비나 전역 약 12개 구역",
+        "en": "~12 districts nationwide",
+        "ja": "全国 約12の行政区",
+        "zh": "全国约12个行政区",
+        "es": "Unos 12 distritos en todo el país",
+        "fr": "Environ 12 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ba_admin2.geojson.gz"
+    },
+    {
+      "id": "mk_admin2",
+      "iso2": "MK",
+      "iso3": "MKD",
+      "continent": "europe",
+      "flag": "🇲🇰",
+      "titleKo": "북마케도니아 행정구역 상세팩",
+      "titleEn": "North Macedonia Districts",
+      "subtitleKo": "북마케도니아 전역 약 84개 구역",
+      "subtitleEn": "~84 districts nationwide",
+      "titles": {
+        "ko": "북마케도니아 행정구역 상세팩",
+        "en": "North Macedonia Districts",
+        "ja": "北マケドニア 行政区域 詳細パック",
+        "zh": "北马其顿行政区划详细包",
+        "es": "Macedonia del Norte · distritos",
+        "fr": "Macédoine du Nord · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "북마케도니아 전역 약 84개 구역",
+        "en": "~84 districts nationwide",
+        "ja": "全国 約84の行政区",
+        "zh": "全国约84个行政区",
+        "es": "Unos 84 distritos en todo el país",
+        "fr": "Environ 84 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/mk_admin2.geojson.gz"
+    },
+    {
+      "id": "bg_admin2",
+      "iso2": "BG",
+      "iso3": "BGR",
+      "continent": "europe",
+      "flag": "🇧🇬",
+      "titleKo": "불가리아 행정구역 상세팩",
+      "titleEn": "Bulgaria Districts",
+      "subtitleKo": "불가리아 전역 약 265개 구역",
+      "subtitleEn": "~265 districts nationwide",
+      "titles": {
+        "ko": "불가리아 행정구역 상세팩",
+        "en": "Bulgaria Districts",
+        "ja": "ブルガリア 行政区域 詳細パック",
+        "zh": "保加利亚行政区划详细包",
+        "es": "Bulgaria · distritos",
+        "fr": "Bulgarie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "불가리아 전역 약 265개 구역",
+        "en": "~265 districts nationwide",
+        "ja": "全国 約265の行政区",
+        "zh": "全国约265个行政区",
+        "es": "Unos 265 distritos en todo el país",
+        "fr": "Environ 265 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/bg_admin2.geojson.gz"
+    },
+    {
+      "id": "sm_admin1",
+      "iso2": "SM",
+      "iso3": "SMR",
+      "continent": "europe",
+      "flag": "🇸🇲",
+      "titleKo": "산마리노 광역 행정구역 팩",
+      "titleEn": "San Marino Regions",
+      "subtitleKo": "산마리노 전역 약 9개 주·성 등 광역 구역",
+      "subtitleEn": "~9 regions nationwide",
+      "titles": {
+        "ko": "산마리노 광역 행정구역 팩",
+        "en": "San Marino Regions",
+        "ja": "サンマリノ 州・県 詳細パック",
+        "zh": "圣马力诺一级行政区详细包",
+        "es": "San Marino · regiones",
+        "fr": "Saint-Marin · régions"
+      },
+      "subtitles": {
+        "ko": "산마리노 전역 약 9개 주·성 등 광역 구역",
+        "en": "~9 regions nationwide",
+        "ja": "全国 約9の州・県",
+        "zh": "全国约9个一级行政区",
+        "es": "Unas 9 regiones en todo el país",
+        "fr": "Environ 9 régions dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/sm_admin1.geojson.gz"
+    },
+    {
+      "id": "rs_admin2",
+      "iso2": "RS",
+      "iso3": "SRB",
+      "continent": "europe",
+      "flag": "🇷🇸",
+      "titleKo": "세르비아 행정구역 상세팩",
+      "titleEn": "Serbia Districts",
+      "subtitleKo": "세르비아 전역 약 145개 구역",
+      "subtitleEn": "~145 districts nationwide",
+      "titles": {
+        "ko": "세르비아 행정구역 상세팩",
+        "en": "Serbia Districts",
+        "ja": "セルビア 行政区域 詳細パック",
+        "zh": "塞尔维亚行政区划详细包",
+        "es": "Serbia · distritos",
+        "fr": "Serbie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "세르비아 전역 약 145개 구역",
+        "en": "~145 districts nationwide",
+        "ja": "全国 約145の行政区",
+        "zh": "全国约145个行政区",
+        "es": "Unos 145 distritos en todo el país",
+        "fr": "Environ 145 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/rs_admin2.geojson.gz"
+    },
+    {
+      "id": "se_admin2",
+      "iso2": "SE",
+      "iso3": "SWE",
+      "continent": "europe",
+      "flag": "🇸🇪",
+      "titleKo": "스웨덴 행정구역 상세팩",
+      "titleEn": "Sweden Districts",
+      "subtitleKo": "스웨덴 전역 약 290개 구역",
+      "subtitleEn": "~290 districts nationwide",
+      "titles": {
+        "ko": "스웨덴 행정구역 상세팩",
+        "en": "Sweden Districts",
+        "ja": "スウェーデン 行政区域 詳細パック",
+        "zh": "瑞典行政区划详细包",
+        "es": "Suecia · distritos",
+        "fr": "Suède · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "스웨덴 전역 약 290개 구역",
+        "en": "~290 districts nationwide",
+        "ja": "全国 約290の行政区",
+        "zh": "全国约290个行政区",
+        "es": "Unos 290 distritos en todo el país",
+        "fr": "Environ 290 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/se_admin2.geojson.gz"
+    },
+    {
+      "id": "ch_admin2",
+      "iso2": "CH",
+      "iso3": "CHE",
+      "continent": "europe",
+      "flag": "🇨🇭",
+      "titleKo": "스위스 행정구역 상세팩",
+      "titleEn": "Switzerland Districts",
+      "subtitleKo": "스위스 전역 약 169개 구역",
+      "subtitleEn": "~169 districts nationwide",
+      "titles": {
+        "ko": "스위스 행정구역 상세팩",
+        "en": "Switzerland Districts",
+        "ja": "スイス 行政区域 詳細パック",
+        "zh": "瑞士行政区划详细包",
+        "es": "Suiza · distritos",
+        "fr": "Suisse · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "스위스 전역 약 169개 구역",
+        "en": "~169 districts nationwide",
+        "ja": "全国 約169の行政区",
+        "zh": "全国约169个行政区",
+        "es": "Unos 169 distritos en todo el país",
+        "fr": "Environ 169 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ch_admin2.geojson.gz"
+    },
+    {
+      "id": "sk_admin2",
+      "iso2": "SK",
+      "iso3": "SVK",
+      "continent": "europe",
+      "flag": "🇸🇰",
+      "titleKo": "슬로바키아 행정구역 상세팩",
+      "titleEn": "Slovakia Districts",
+      "subtitleKo": "슬로바키아 전역 약 79개 구역",
+      "subtitleEn": "~79 districts nationwide",
+      "titles": {
+        "ko": "슬로바키아 행정구역 상세팩",
+        "en": "Slovakia Districts",
+        "ja": "スロバキア 行政区域 詳細パック",
+        "zh": "斯洛伐克行政区划详细包",
+        "es": "Eslovaquia · distritos",
+        "fr": "Slovaquie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "슬로바키아 전역 약 79개 구역",
+        "en": "~79 districts nationwide",
+        "ja": "全国 約79の行政区",
+        "zh": "全国约79个行政区",
+        "es": "Unos 79 distritos en todo el país",
+        "fr": "Environ 79 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/sk_admin2.geojson.gz"
+    },
+    {
+      "id": "si_admin2",
+      "iso2": "SI",
+      "iso3": "SVN",
+      "continent": "europe",
+      "flag": "🇸🇮",
+      "titleKo": "슬로베니아 행정구역 상세팩",
+      "titleEn": "Slovenia Districts",
+      "subtitleKo": "슬로베니아 전역 약 213개 구역",
+      "subtitleEn": "~213 districts nationwide",
+      "titles": {
+        "ko": "슬로베니아 행정구역 상세팩",
+        "en": "Slovenia Districts",
+        "ja": "スロベニア 行政区域 詳細パック",
+        "zh": "斯洛文尼亚行政区划详细包",
+        "es": "Eslovenia · distritos",
+        "fr": "Slovénie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "슬로베니아 전역 약 213개 구역",
+        "en": "~213 districts nationwide",
+        "ja": "全国 約213の行政区",
+        "zh": "全国约213个行政区",
+        "es": "Unos 213 distritos en todo el país",
+        "fr": "Environ 213 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/si_admin2.geojson.gz"
+    },
+    {
+      "id": "is_admin2",
+      "iso2": "IS",
+      "iso3": "ISL",
+      "continent": "europe",
+      "flag": "🇮🇸",
+      "titleKo": "아이슬란드 행정구역 상세팩",
+      "titleEn": "Iceland Districts",
+      "subtitleKo": "아이슬란드 전역 약 74개 구역",
+      "subtitleEn": "~74 districts nationwide",
+      "titles": {
+        "ko": "아이슬란드 행정구역 상세팩",
+        "en": "Iceland Districts",
+        "ja": "アイスランド 行政区域 詳細パック",
+        "zh": "冰岛行政区划详细包",
+        "es": "Islandia · distritos",
+        "fr": "Islande · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "아이슬란드 전역 약 74개 구역",
+        "en": "~74 districts nationwide",
+        "ja": "全国 約74の行政区",
+        "zh": "全国约74个行政区",
+        "es": "Unos 74 distritos en todo el país",
+        "fr": "Environ 74 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/is_admin2.geojson.gz"
+    },
+    {
+      "id": "ie_admin2",
+      "iso2": "IE",
+      "iso3": "IRL",
+      "continent": "europe",
+      "flag": "🇮🇪",
+      "titleKo": "아일랜드 행정구역 상세팩",
+      "titleEn": "Ireland Districts",
+      "subtitleKo": "아일랜드 전역 약 106개 구역",
+      "subtitleEn": "~106 districts nationwide",
+      "titles": {
+        "ko": "아일랜드 행정구역 상세팩",
+        "en": "Ireland Districts",
+        "ja": "アイルランド 行政区域 詳細パック",
+        "zh": "爱尔兰行政区划详细包",
+        "es": "Irlanda · distritos",
+        "fr": "Irlande · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "아일랜드 전역 약 106개 구역",
+        "en": "~106 districts nationwide",
+        "ja": "全国 約106の行政区",
+        "zh": "全国约106个行政区",
+        "es": "Unos 106 distritos en todo el país",
+        "fr": "Environ 106 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ie_admin2.geojson.gz"
+    },
+    {
+      "id": "ad_admin1",
+      "iso2": "AD",
+      "iso3": "AND",
+      "continent": "europe",
+      "flag": "🇦🇩",
+      "titleKo": "안도라 광역 행정구역 팩",
+      "titleEn": "Andorra Regions",
+      "subtitleKo": "안도라 전역 약 7개 주·성 등 광역 구역",
+      "subtitleEn": "~7 regions nationwide",
+      "titles": {
+        "ko": "안도라 광역 행정구역 팩",
+        "en": "Andorra Regions",
+        "ja": "アンドラ 州・県 詳細パック",
+        "zh": "安道尔一级行政区详细包",
+        "es": "Andorra · regiones",
+        "fr": "Andorre · régions"
+      },
+      "subtitles": {
+        "ko": "안도라 전역 약 7개 주·성 등 광역 구역",
+        "en": "~7 regions nationwide",
+        "ja": "全国 約7の州・県",
+        "zh": "全国约7个一级行政区",
+        "es": "Unas 7 regiones en todo el país",
+        "fr": "Environ 7 régions dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ad_admin1.geojson.gz"
+    },
+    {
+      "id": "al_admin2",
+      "iso2": "AL",
+      "iso3": "ALB",
+      "continent": "europe",
+      "flag": "🇦🇱",
+      "titleKo": "알바니아 행정구역 상세팩",
+      "titleEn": "Albania Districts",
+      "subtitleKo": "알바니아 전역 약 37개 구역",
+      "subtitleEn": "~37 districts nationwide",
+      "titles": {
+        "ko": "알바니아 행정구역 상세팩",
+        "en": "Albania Districts",
+        "ja": "アルバニア 行政区域 詳細パック",
+        "zh": "阿尔巴尼亚行政区划详细包",
+        "es": "Albania · distritos",
+        "fr": "Albanie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "알바니아 전역 약 37개 구역",
+        "en": "~37 districts nationwide",
+        "ja": "全国 約37の行政区",
+        "zh": "全国约37个行政区",
+        "es": "Unos 37 distritos en todo el país",
+        "fr": "Environ 37 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/al_admin2.geojson.gz"
+    },
+    {
+      "id": "ee_admin2",
+      "iso2": "EE",
+      "iso3": "EST",
+      "continent": "europe",
+      "flag": "🇪🇪",
+      "titleKo": "에스토니아 행정구역 상세팩",
+      "titleEn": "Estonia Districts",
+      "subtitleKo": "에스토니아 전역 약 214개 구역",
+      "subtitleEn": "~214 districts nationwide",
+      "titles": {
+        "ko": "에스토니아 행정구역 상세팩",
+        "en": "Estonia Districts",
+        "ja": "エストニア 行政区域 詳細パック",
+        "zh": "爱沙尼亚行政区划详细包",
+        "es": "Estonia · distritos",
+        "fr": "Estonie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "에스토니아 전역 약 214개 구역",
+        "en": "~214 districts nationwide",
+        "ja": "全国 約214の行政区",
+        "zh": "全国约214个行政区",
+        "es": "Unos 214 distritos en todo el país",
+        "fr": "Environ 214 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ee_admin2.geojson.gz"
+    },
+    {
+      "id": "at_admin2",
+      "iso2": "AT",
+      "iso3": "AUT",
+      "continent": "europe",
+      "flag": "🇦🇹",
+      "titleKo": "오스트리아 행정구역 상세팩",
+      "titleEn": "Austria Districts",
+      "subtitleKo": "오스트리아 전역 약 94개 구역",
+      "subtitleEn": "~94 districts nationwide",
+      "titles": {
+        "ko": "오스트리아 행정구역 상세팩",
+        "en": "Austria Districts",
+        "ja": "オーストリア 行政区域 詳細パック",
+        "zh": "奥地利行政区划详细包",
+        "es": "Austria · distritos",
+        "fr": "Autriche · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "오스트리아 전역 약 94개 구역",
+        "en": "~94 districts nationwide",
+        "ja": "全国 約94の行政区",
+        "zh": "全国约94个行政区",
+        "es": "Unos 94 distritos en todo el país",
+        "fr": "Environ 94 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/at_admin2.geojson.gz"
+    },
+    {
+      "id": "ua_admin2",
+      "iso2": "UA",
+      "iso3": "UKR",
+      "continent": "europe",
+      "flag": "🇺🇦",
+      "titleKo": "우크라이나 행정구역 상세팩",
+      "titleEn": "Ukraine Districts",
+      "subtitleKo": "우크라이나 전역 약 495개 구역",
+      "subtitleEn": "~495 districts nationwide",
+      "titles": {
+        "ko": "우크라이나 행정구역 상세팩",
+        "en": "Ukraine Districts",
+        "ja": "ウクライナ 行政区域 詳細パック",
+        "zh": "乌克兰行政区划详细包",
+        "es": "Ucrania · distritos",
+        "fr": "Ukraine · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "우크라이나 전역 약 495개 구역",
+        "en": "~495 districts nationwide",
+        "ja": "全国 約495の行政区",
+        "zh": "全国约495个行政区",
+        "es": "Unos 495 distritos en todo el país",
+        "fr": "Environ 495 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ua_admin2.geojson.gz"
+    },
+    {
+      "id": "cz_admin2",
+      "iso2": "CZ",
+      "iso3": "CZE",
+      "continent": "europe",
+      "flag": "🇨🇿",
+      "titleKo": "체코 행정구역 상세팩",
+      "titleEn": "Czechia Districts",
+      "subtitleKo": "체코 전역 약 77개 구역",
+      "subtitleEn": "~77 districts nationwide",
+      "titles": {
+        "ko": "체코 행정구역 상세팩",
+        "en": "Czechia Districts",
+        "ja": "チェコ 行政区域 詳細パック",
+        "zh": "捷克行政区划详细包",
+        "es": "Chequia · distritos",
+        "fr": "Tchéquie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "체코 전역 약 77개 구역",
+        "en": "~77 districts nationwide",
+        "ja": "全国 約77の行政区",
+        "zh": "全国约77个行政区",
+        "es": "Unos 77 distritos en todo el país",
+        "fr": "Environ 77 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/cz_admin2.geojson.gz"
+    },
+    {
+      "id": "xk_admin2",
+      "iso2": "XK",
+      "iso3": "XKX",
+      "continent": "europe",
+      "flag": "🇽🇰",
+      "titleKo": "코소보 행정구역 상세팩",
+      "titleEn": "Kosovo Districts",
+      "subtitleKo": "코소보 전역 약 38개 구역",
+      "subtitleEn": "~38 districts nationwide",
+      "titles": {
+        "ko": "코소보 행정구역 상세팩",
+        "en": "Kosovo Districts",
+        "ja": "コソボ 行政区域 詳細パック",
+        "zh": "科索沃行政区划详细包",
+        "es": "Kosovo · distritos",
+        "fr": "Kosovo · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "코소보 전역 약 38개 구역",
+        "en": "~38 districts nationwide",
+        "ja": "全国 約38の行政区",
+        "zh": "全国约38个行政区",
+        "es": "Unos 38 distritos en todo el país",
+        "fr": "Environ 38 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/xk_admin2.geojson.gz"
+    },
+    {
+      "id": "hr_admin2",
+      "iso2": "HR",
+      "iso3": "HRV",
+      "continent": "europe",
+      "flag": "🇭🇷",
+      "titleKo": "크로아티아 행정구역 상세팩",
+      "titleEn": "Croatia Districts",
+      "subtitleKo": "크로아티아 전역 약 560개 구역",
+      "subtitleEn": "~560 districts nationwide",
+      "titles": {
+        "ko": "크로아티아 행정구역 상세팩",
+        "en": "Croatia Districts",
+        "ja": "クロアチア 行政区域 詳細パック",
+        "zh": "克罗地亚行政区划详细包",
+        "es": "Croacia · distritos",
+        "fr": "Croatie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "크로아티아 전역 약 560개 구역",
+        "en": "~560 districts nationwide",
+        "ja": "全国 約560の行政区",
+        "zh": "全国约560个行政区",
+        "es": "Unos 560 distritos en todo el país",
+        "fr": "Environ 560 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.2 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/hr_admin2.geojson.gz"
+    },
+    {
+      "id": "cy_admin2",
+      "iso2": "CY",
+      "iso3": "CYP",
+      "continent": "europe",
+      "flag": "🇨🇾",
+      "titleKo": "키프로스 행정구역 상세팩",
+      "titleEn": "Cyprus Districts",
+      "subtitleKo": "키프로스 전역 약 610개 구역",
+      "subtitleEn": "~610 districts nationwide",
+      "titles": {
+        "ko": "키프로스 행정구역 상세팩",
+        "en": "Cyprus Districts",
+        "ja": "キプロス 行政区域 詳細パック",
+        "zh": "塞浦路斯行政区划详细包",
+        "es": "Chipre · distritos",
+        "fr": "Chypre · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "키프로스 전역 약 610개 구역",
+        "en": "~610 districts nationwide",
+        "ja": "全国 約610の行政区",
+        "zh": "全国约610个行政区",
+        "es": "Unos 610 distritos en todo el país",
+        "fr": "Environ 610 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/cy_admin2.geojson.gz"
+    },
+    {
+      "id": "pt_admin2",
+      "iso2": "PT",
+      "iso3": "PRT",
+      "continent": "europe",
+      "flag": "🇵🇹",
+      "titleKo": "포르투갈 행정구역 상세팩",
+      "titleEn": "Portugal Districts",
+      "subtitleKo": "포르투갈 전역 약 311개 구역",
+      "subtitleEn": "~311 districts nationwide",
+      "titles": {
+        "ko": "포르투갈 행정구역 상세팩",
+        "en": "Portugal Districts",
+        "ja": "ポルトガル 行政区域 詳細パック",
+        "zh": "葡萄牙行政区划详细包",
+        "es": "Portugal · distritos",
+        "fr": "Portugal · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "포르투갈 전역 약 311개 구역",
+        "en": "~311 districts nationwide",
+        "ja": "全国 約311の行政区",
+        "zh": "全国约311个行政区",
+        "es": "Unos 311 distritos en todo el país",
+        "fr": "Environ 311 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/pt_admin2.geojson.gz"
+    },
+    {
+      "id": "pl_admin2",
+      "iso2": "PL",
+      "iso3": "POL",
+      "continent": "europe",
+      "flag": "🇵🇱",
+      "titleKo": "폴란드 행정구역 상세팩",
+      "titleEn": "Poland Districts",
+      "subtitleKo": "폴란드 전역 약 380개 구역",
+      "subtitleEn": "~380 districts nationwide",
+      "titles": {
+        "ko": "폴란드 행정구역 상세팩",
+        "en": "Poland Districts",
+        "ja": "ポーランド 行政区域 詳細パック",
+        "zh": "波兰行政区划详细包",
+        "es": "Polonia · distritos",
+        "fr": "Pologne · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "폴란드 전역 약 380개 구역",
+        "en": "~380 districts nationwide",
+        "ja": "全国 約380の行政区",
+        "zh": "全国约380个行政区",
+        "es": "Unos 380 distritos en todo el país",
+        "fr": "Environ 380 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.5 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/pl_admin2.geojson.gz"
+    },
+    {
+      "id": "fi_admin2",
+      "iso2": "FI",
+      "iso3": "FIN",
+      "continent": "europe",
+      "flag": "🇫🇮",
+      "titleKo": "핀란드 행정구역 상세팩",
+      "titleEn": "Finland Districts",
+      "subtitleKo": "핀란드 전역 약 70개 구역",
+      "subtitleEn": "~70 districts nationwide",
+      "titles": {
+        "ko": "핀란드 행정구역 상세팩",
+        "en": "Finland Districts",
+        "ja": "フィンランド 行政区域 詳細パック",
+        "zh": "芬兰行政区划详细包",
+        "es": "Finlandia · distritos",
+        "fr": "Finlande · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "핀란드 전역 약 70개 구역",
+        "en": "~70 districts nationwide",
+        "ja": "全国 約70の行政区",
+        "zh": "全国约70个行政区",
+        "es": "Unos 70 distritos en todo el país",
+        "fr": "Environ 70 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.2 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/fi_admin2.geojson.gz"
+    },
+    {
+      "id": "hu_admin2",
+      "iso2": "HU",
+      "iso3": "HUN",
+      "continent": "europe",
+      "flag": "🇭🇺",
+      "titleKo": "헝가리 행정구역 상세팩",
+      "titleEn": "Hungary Districts",
+      "subtitleKo": "헝가리 전역 약 198개 구역",
+      "subtitleEn": "~198 districts nationwide",
+      "titles": {
+        "ko": "헝가리 행정구역 상세팩",
+        "en": "Hungary Districts",
+        "ja": "ハンガリー 行政区域 詳細パック",
+        "zh": "匈牙利行政区划详细包",
+        "es": "Hungría · distritos",
+        "fr": "Hongrie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "헝가리 전역 약 198개 구역",
+        "en": "~198 districts nationwide",
+        "ja": "全国 約198の行政区",
+        "zh": "全国约198个行政区",
+        "es": "Unos 198 distritos en todo el país",
+        "fr": "Environ 198 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/hu_admin2.geojson.gz"
+    },
+    {
+      "id": "gy_admin2",
+      "iso2": "GY",
+      "iso3": "GUY",
+      "continent": "americas",
+      "flag": "🇬🇾",
+      "titleKo": "가이아나 행정구역 상세팩",
+      "titleEn": "Guyana Districts",
+      "subtitleKo": "가이아나 전역 약 27개 구역",
+      "subtitleEn": "~27 districts nationwide",
+      "titles": {
+        "ko": "가이아나 행정구역 상세팩",
+        "en": "Guyana Districts",
+        "ja": "ガイアナ 行政区域 詳細パック",
+        "zh": "圭亚那行政区划详细包",
+        "es": "Guyana · distritos",
+        "fr": "Guyana · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "가이아나 전역 약 27개 구역",
+        "en": "~27 districts nationwide",
+        "ja": "全国 約27の行政区",
+        "zh": "全国约27个行政区",
+        "es": "Unos 27 distritos en todo el país",
+        "fr": "Environ 27 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/gy_admin2.geojson.gz"
+    },
+    {
+      "id": "gt_admin2",
+      "iso2": "GT",
+      "iso3": "GTM",
+      "continent": "americas",
+      "flag": "🇬🇹",
+      "titleKo": "과테말라 행정구역 상세팩",
+      "titleEn": "Guatemala Districts",
+      "subtitleKo": "과테말라 전역 약 342개 구역",
+      "subtitleEn": "~342 districts nationwide",
+      "titles": {
+        "ko": "과테말라 행정구역 상세팩",
+        "en": "Guatemala Districts",
+        "ja": "グアテマラ 行政区域 詳細パック",
+        "zh": "危地马拉行政区划详细包",
+        "es": "Guatemala · distritos",
+        "fr": "Guatemala · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "과테말라 전역 약 342개 구역",
+        "en": "~342 districts nationwide",
+        "ja": "全国 約342の行政区",
+        "zh": "全国约342个行政区",
+        "es": "Unos 342 distritos en todo el país",
+        "fr": "Environ 342 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/gt_admin2.geojson.gz"
+    },
+    {
+      "id": "gd_admin1",
+      "iso2": "GD",
+      "iso3": "GRD",
+      "continent": "americas",
+      "flag": "🇬🇩",
+      "titleKo": "그레나다 광역 행정구역 팩",
+      "titleEn": "Grenada Regions",
+      "subtitleKo": "그레나다 전역 약 7개 주·성 등 광역 구역",
+      "subtitleEn": "~7 regions nationwide",
+      "titles": {
+        "ko": "그레나다 광역 행정구역 팩",
+        "en": "Grenada Regions",
+        "ja": "グレナダ 州・県 詳細パック",
+        "zh": "格林纳达一级行政区详细包",
+        "es": "Grenada · regiones",
+        "fr": "Grenade · régions"
+      },
+      "subtitles": {
+        "ko": "그레나다 전역 약 7개 주·성 등 광역 구역",
+        "en": "~7 regions nationwide",
+        "ja": "全国 約7の州・県",
+        "zh": "全国约7个一级行政区",
+        "es": "Unas 7 regiones en todo el país",
+        "fr": "Environ 7 régions dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/gd_admin1.geojson.gz"
+    },
+    {
+      "id": "gl_admin1",
+      "iso2": "GL",
+      "iso3": "GRL",
+      "continent": "americas",
+      "flag": "🇬🇱",
+      "titleKo": "그린란드 광역 행정구역 팩",
+      "titleEn": "Greenland Regions",
+      "subtitleKo": "그린란드 전역 약 6개 주·성 등 광역 구역",
+      "subtitleEn": "~6 regions nationwide",
+      "titles": {
+        "ko": "그린란드 광역 행정구역 팩",
+        "en": "Greenland Regions",
+        "ja": "グリーンランド 州・県 詳細パック",
+        "zh": "格陵兰一级行政区详细包",
+        "es": "Groenlandia · regiones",
+        "fr": "Groenland · régions"
+      },
+      "subtitles": {
+        "ko": "그린란드 전역 약 6개 주·성 등 광역 구역",
+        "en": "~6 regions nationwide",
+        "ja": "全国 約6の州・県",
+        "zh": "全国约6个一级行政区",
+        "es": "Unas 6 regiones en todo el país",
+        "fr": "Environ 6 régions dans tout le pays"
+      },
+      "approxSizeLabel": "~0.2 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/gl_admin1.geojson.gz"
+    },
+    {
+      "id": "ni_admin2",
+      "iso2": "NI",
+      "iso3": "NIC",
+      "continent": "americas",
+      "flag": "🇳🇮",
+      "titleKo": "니카라과 행정구역 상세팩",
+      "titleEn": "Nicaragua Districts",
+      "subtitleKo": "니카라과 전역 약 153개 구역",
+      "subtitleEn": "~153 districts nationwide",
+      "titles": {
+        "ko": "니카라과 행정구역 상세팩",
+        "en": "Nicaragua Districts",
+        "ja": "ニカラグア 行政区域 詳細パック",
+        "zh": "尼加拉瓜行政区划详细包",
+        "es": "Nicaragua · distritos",
+        "fr": "Nicaragua · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "니카라과 전역 약 153개 구역",
+        "en": "~153 districts nationwide",
+        "ja": "全国 約153の行政区",
+        "zh": "全国约153个行政区",
+        "es": "Unos 153 distritos en todo el país",
+        "fr": "Environ 153 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ni_admin2.geojson.gz"
+    },
+    {
+      "id": "do_admin2",
+      "iso2": "DO",
+      "iso3": "DOM",
+      "continent": "americas",
+      "flag": "🇩🇴",
+      "titleKo": "도미니카 공화국 행정구역 상세팩",
+      "titleEn": "Dominican Republic Districts",
+      "subtitleKo": "도미니카 공화국 전역 약 155개 구역",
+      "subtitleEn": "~155 districts nationwide",
+      "titles": {
+        "ko": "도미니카 공화국 행정구역 상세팩",
+        "en": "Dominican Republic Districts",
+        "ja": "ドミニカ共和国 行政区域 詳細パック",
+        "zh": "多米尼加行政区划详细包",
+        "es": "República Dominicana · distritos",
+        "fr": "République dominicaine · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "도미니카 공화국 전역 약 155개 구역",
+        "en": "~155 districts nationwide",
+        "ja": "全国 約155の行政区",
+        "zh": "全国约155个行政区",
+        "es": "Unos 155 distritos en todo el país",
+        "fr": "Environ 155 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/do_admin2.geojson.gz"
+    },
+    {
+      "id": "dm_admin1",
+      "iso2": "DM",
+      "iso3": "DMA",
+      "continent": "americas",
+      "flag": "🇩🇲",
+      "titleKo": "도미니카 연방 광역 행정구역 팩",
+      "titleEn": "Dominica Regions",
+      "subtitleKo": "도미니카 연방 전역 약 10개 주·성 등 광역 구역",
+      "subtitleEn": "~10 regions nationwide",
+      "titles": {
+        "ko": "도미니카 연방 광역 행정구역 팩",
+        "en": "Dominica Regions",
+        "ja": "ドミニカ国 州・県 詳細パック",
+        "zh": "多米尼克一级行政区详细包",
+        "es": "Dominica · regiones",
+        "fr": "Dominique · régions"
+      },
+      "subtitles": {
+        "ko": "도미니카 연방 전역 약 10개 주·성 등 광역 구역",
+        "en": "~10 regions nationwide",
+        "ja": "全国 約10の州・県",
+        "zh": "全国约10个一级行政区",
+        "es": "Unas 10 regiones en todo el país",
+        "fr": "Environ 10 régions dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/dm_admin1.geojson.gz"
+    },
+    {
+      "id": "bb_admin1",
+      "iso2": "BB",
+      "iso3": "BRB",
+      "continent": "americas",
+      "flag": "🇧🇧",
+      "titleKo": "바베이도스 광역 행정구역 팩",
+      "titleEn": "Barbados Regions",
+      "subtitleKo": "바베이도스 전역 약 11개 주·성 등 광역 구역",
+      "subtitleEn": "~11 regions nationwide",
+      "titles": {
+        "ko": "바베이도스 광역 행정구역 팩",
+        "en": "Barbados Regions",
+        "ja": "バルバドス 州・県 詳細パック",
+        "zh": "巴巴多斯一级行政区详细包",
+        "es": "Barbados · regiones",
+        "fr": "Barbade · régions"
+      },
+      "subtitles": {
+        "ko": "바베이도스 전역 약 11개 주·성 등 광역 구역",
+        "en": "~11 regions nationwide",
+        "ja": "全国 約11の州・県",
+        "zh": "全国约11个一级行政区",
+        "es": "Unas 11 regiones en todo el país",
+        "fr": "Environ 11 régions dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/bb_admin1.geojson.gz"
+    },
+    {
+      "id": "bs_admin2",
+      "iso2": "BS",
+      "iso3": "BHS",
+      "continent": "americas",
+      "flag": "🇧🇸",
+      "titleKo": "바하마 행정구역 상세팩",
+      "titleEn": "Bahamas Districts",
+      "subtitleKo": "바하마 전역 약 33개 구역",
+      "subtitleEn": "~33 districts nationwide",
+      "titles": {
+        "ko": "바하마 행정구역 상세팩",
+        "en": "Bahamas Districts",
+        "ja": "バハマ 行政区域 詳細パック",
+        "zh": "巴哈马行政区划详细包",
+        "es": "Bahamas · distritos",
+        "fr": "Bahamas · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "바하마 전역 약 33개 구역",
+        "en": "~33 districts nationwide",
+        "ja": "全国 約33の行政区",
+        "zh": "全国约33个行政区",
+        "es": "Unos 33 distritos en todo el país",
+        "fr": "Environ 33 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/bs_admin2.geojson.gz"
+    },
+    {
+      "id": "ve_admin2",
+      "iso2": "VE",
+      "iso3": "VEN",
+      "continent": "americas",
+      "flag": "🇻🇪",
+      "titleKo": "베네수엘라 행정구역 상세팩",
+      "titleEn": "Venezuela Districts",
+      "subtitleKo": "베네수엘라 전역 약 335개 구역",
+      "subtitleEn": "~335 districts nationwide",
+      "titles": {
+        "ko": "베네수엘라 행정구역 상세팩",
+        "en": "Venezuela Districts",
+        "ja": "ベネズエラ 行政区域 詳細パック",
+        "zh": "委内瑞拉行政区划详细包",
+        "es": "Venezuela · distritos",
+        "fr": "Venezuela · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "베네수엘라 전역 약 335개 구역",
+        "en": "~335 districts nationwide",
+        "ja": "全国 約335の行政区",
+        "zh": "全国约335个行政区",
+        "es": "Unos 335 distritos en todo el país",
+        "fr": "Environ 335 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.3 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ve_admin2.geojson.gz"
+    },
+    {
+      "id": "bz_admin2",
+      "iso2": "BZ",
+      "iso3": "BLZ",
+      "continent": "americas",
+      "flag": "🇧🇿",
+      "titleKo": "벨리즈 행정구역 상세팩",
+      "titleEn": "Belize Districts",
+      "subtitleKo": "벨리즈 전역 약 31개 구역",
+      "subtitleEn": "~31 districts nationwide",
+      "titles": {
+        "ko": "벨리즈 행정구역 상세팩",
+        "en": "Belize Districts",
+        "ja": "ベリーズ 行政区域 詳細パック",
+        "zh": "伯利兹行政区划详细包",
+        "es": "Belice · distritos",
+        "fr": "Belize · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "벨리즈 전역 약 31개 구역",
+        "en": "~31 districts nationwide",
+        "ja": "全国 約31の行政区",
+        "zh": "全国约31个行政区",
+        "es": "Unos 31 distritos en todo el país",
+        "fr": "Environ 31 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/bz_admin2.geojson.gz"
+    },
+    {
+      "id": "bo_admin2",
+      "iso2": "BO",
+      "iso3": "BOL",
+      "continent": "americas",
+      "flag": "🇧🇴",
+      "titleKo": "볼리비아 행정구역 상세팩",
+      "titleEn": "Bolivia Districts",
+      "subtitleKo": "볼리비아 전역 약 110개 구역",
+      "subtitleEn": "~110 districts nationwide",
+      "titles": {
+        "ko": "볼리비아 행정구역 상세팩",
+        "en": "Bolivia Districts",
+        "ja": "ボリビア 行政区域 詳細パック",
+        "zh": "玻利维亚行政区划详细包",
+        "es": "Bolivia · distritos",
+        "fr": "Bolivie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "볼리비아 전역 약 110개 구역",
+        "en": "~110 districts nationwide",
+        "ja": "全国 約110の行政区",
+        "zh": "全国约110个行政区",
+        "es": "Unos 110 distritos en todo el país",
+        "fr": "Environ 110 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.2 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/bo_admin2.geojson.gz"
+    },
+    {
+      "id": "br_admin2",
+      "iso2": "BR",
+      "iso3": "BRA",
+      "continent": "americas",
+      "flag": "🇧🇷",
+      "titleKo": "브라질 행정구역 상세팩",
+      "titleEn": "Brazil Districts",
+      "subtitleKo": "브라질 전역 약 5,570개 구역",
+      "subtitleEn": "~5,570 districts nationwide",
+      "titles": {
+        "ko": "브라질 행정구역 상세팩",
+        "en": "Brazil Districts",
+        "ja": "ブラジル 行政区域 詳細パック",
+        "zh": "巴西行政区划详细包",
+        "es": "Brasil · distritos",
+        "fr": "Brésil · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "브라질 전역 약 5,570개 구역",
+        "en": "~5,570 districts nationwide",
+        "ja": "全国 約5,570の行政区",
+        "zh": "全国约5,570个行政区",
+        "es": "Unos 5,570 distritos en todo el país",
+        "fr": "Environ 5,570 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~1.3 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/br_admin2.geojson.gz"
+    },
+    {
+      "id": "lc_admin2",
+      "iso2": "LC",
+      "iso3": "LCA",
+      "continent": "americas",
+      "flag": "🇱🇨",
+      "titleKo": "세인트루시아 행정구역 상세팩",
+      "titleEn": "Saint Lucia Districts",
+      "subtitleKo": "세인트루시아 전역 약 547개 구역",
+      "subtitleEn": "~547 districts nationwide",
+      "titles": {
+        "ko": "세인트루시아 행정구역 상세팩",
+        "en": "Saint Lucia Districts",
+        "ja": "セントルシア 行政区域 詳細パック",
+        "zh": "圣卢西亚行政区划详细包",
+        "es": "Santa Lucía · distritos",
+        "fr": "Sainte-Lucie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "세인트루시아 전역 약 547개 구역",
+        "en": "~547 districts nationwide",
+        "ja": "全国 約547の行政区",
+        "zh": "全国约547个行政区",
+        "es": "Unos 547 distritos en todo el país",
+        "fr": "Environ 547 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/lc_admin2.geojson.gz"
+    },
+    {
+      "id": "vc_admin1",
+      "iso2": "VC",
+      "iso3": "VCT",
+      "continent": "americas",
+      "flag": "🇻🇨",
+      "titleKo": "세인트빈센트 그레나딘 광역 행정구역 팩",
+      "titleEn": "Saint Vincent and the Grenadines Regions",
+      "subtitleKo": "세인트빈센트 그레나딘 전역 약 6개 주·성 등 광역 구역",
+      "subtitleEn": "~6 regions nationwide",
+      "titles": {
+        "ko": "세인트빈센트 그레나딘 광역 행정구역 팩",
+        "en": "Saint Vincent and the Grenadines Regions",
+        "ja": "セントビンセント・グレナディーン 州・県 詳細パック",
+        "zh": "圣文森特和格林纳丁斯一级行政区详细包",
+        "es": "San Vicente y Granadinas · regiones",
+        "fr": "Saint-Vincent-et-les-Grenadines · régions"
+      },
+      "subtitles": {
+        "ko": "세인트빈센트 그레나딘 전역 약 6개 주·성 등 광역 구역",
+        "en": "~6 regions nationwide",
+        "ja": "全国 約6の州・県",
+        "zh": "全国约6个一级行政区",
+        "es": "Unas 6 regiones en todo el país",
+        "fr": "Environ 6 régions dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/vc_admin1.geojson.gz"
+    },
+    {
+      "id": "kn_admin1",
+      "iso2": "KN",
+      "iso3": "KNA",
+      "continent": "americas",
+      "flag": "🇰🇳",
+      "titleKo": "세인트키츠 네비스 광역 행정구역 팩",
+      "titleEn": "Saint Kitts and Nevis Regions",
+      "subtitleKo": "세인트키츠 네비스 전역 약 14개 주·성 등 광역 구역",
+      "subtitleEn": "~14 regions nationwide",
+      "titles": {
+        "ko": "세인트키츠 네비스 광역 행정구역 팩",
+        "en": "Saint Kitts and Nevis Regions",
+        "ja": "セントキッツ・ネーヴィス連邦 州・県 詳細パック",
+        "zh": "圣基茨和尼维斯一级行政区详细包",
+        "es": "San Cristóbal y Nieves · regiones",
+        "fr": "Saint-Christophe-et-Niévès · régions"
+      },
+      "subtitles": {
+        "ko": "세인트키츠 네비스 전역 약 14개 주·성 등 광역 구역",
+        "en": "~14 regions nationwide",
+        "ja": "全国 約14の州・県",
+        "zh": "全国约14个一级行政区",
+        "es": "Unas 14 regiones en todo el país",
+        "fr": "Environ 14 régions dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/kn_admin1.geojson.gz"
+    },
+    {
+      "id": "sr_admin2",
+      "iso2": "SR",
+      "iso3": "SUR",
+      "continent": "americas",
+      "flag": "🇸🇷",
+      "titleKo": "수리남 행정구역 상세팩",
+      "titleEn": "Suriname Districts",
+      "subtitleKo": "수리남 전역 약 62개 구역",
+      "subtitleEn": "~62 districts nationwide",
+      "titles": {
+        "ko": "수리남 행정구역 상세팩",
+        "en": "Suriname Districts",
+        "ja": "スリナム 行政区域 詳細パック",
+        "zh": "苏里南行政区划详细包",
+        "es": "Surinam · distritos",
+        "fr": "Surinam · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "수리남 전역 약 62개 구역",
+        "en": "~62 districts nationwide",
+        "ja": "全国 約62の行政区",
+        "zh": "全国约62个行政区",
+        "es": "Unos 62 distritos en todo el país",
+        "fr": "Environ 62 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/sr_admin2.geojson.gz"
+    },
+    {
+      "id": "ar_admin2",
+      "iso2": "AR",
+      "iso3": "ARG",
+      "continent": "americas",
+      "flag": "🇦🇷",
+      "titleKo": "아르헨티나 행정구역 상세팩",
+      "titleEn": "Argentina Districts",
+      "subtitleKo": "아르헨티나 전역 약 525개 구역",
+      "subtitleEn": "~525 districts nationwide",
+      "titles": {
+        "ko": "아르헨티나 행정구역 상세팩",
+        "en": "Argentina Districts",
+        "ja": "アルゼンチン 行政区域 詳細パック",
+        "zh": "阿根廷行政区划详细包",
+        "es": "Argentina · distritos",
+        "fr": "Argentine · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "아르헨티나 전역 약 525개 구역",
+        "en": "~525 districts nationwide",
+        "ja": "全国 約525の行政区",
+        "zh": "全国约525个行政区",
+        "es": "Unos 525 distritos en todo el país",
+        "fr": "Environ 525 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.5 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ar_admin2.geojson.gz"
+    },
+    {
+      "id": "ht_admin2",
+      "iso2": "HT",
+      "iso3": "HTI",
+      "continent": "americas",
+      "flag": "🇭🇹",
+      "titleKo": "아이티 행정구역 상세팩",
+      "titleEn": "Haiti Districts",
+      "subtitleKo": "아이티 전역 약 42개 구역",
+      "subtitleEn": "~42 districts nationwide",
+      "titles": {
+        "ko": "아이티 행정구역 상세팩",
+        "en": "Haiti Districts",
+        "ja": "ハイチ 行政区域 詳細パック",
+        "zh": "海地行政区划详细包",
+        "es": "Haití · distritos",
+        "fr": "Haïti · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "아이티 전역 약 42개 구역",
+        "en": "~42 districts nationwide",
+        "ja": "全国 約42の行政区",
+        "zh": "全国约42个行政区",
+        "es": "Unos 42 distritos en todo el país",
+        "fr": "Environ 42 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ht_admin2.geojson.gz"
+    },
+    {
+      "id": "ag_admin1",
+      "iso2": "AG",
+      "iso3": "ATG",
+      "continent": "americas",
+      "flag": "🇦🇬",
+      "titleKo": "앤티가 바부다 광역 행정구역 팩",
+      "titleEn": "Antigua and Barbuda Regions",
+      "subtitleKo": "앤티가 바부다 전역 약 8개 주·성 등 광역 구역",
+      "subtitleEn": "~8 regions nationwide",
+      "titles": {
+        "ko": "앤티가 바부다 광역 행정구역 팩",
+        "en": "Antigua and Barbuda Regions",
+        "ja": "アンティグア・バーブーダ 州・県 詳細パック",
+        "zh": "安提瓜和巴布达一级行政区详细包",
+        "es": "Antigua y Barbuda · regiones",
+        "fr": "Antigua-et-Barbuda · régions"
+      },
+      "subtitles": {
+        "ko": "앤티가 바부다 전역 약 8개 주·성 등 광역 구역",
+        "en": "~8 regions nationwide",
+        "ja": "全国 約8の州・県",
+        "zh": "全国约8个一级行政区",
+        "es": "Unas 8 regiones en todo el país",
+        "fr": "Environ 8 régions dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ag_admin1.geojson.gz"
+    },
+    {
+      "id": "ec_admin2",
+      "iso2": "EC",
+      "iso3": "ECU",
+      "continent": "americas",
+      "flag": "🇪🇨",
+      "titleKo": "에콰도르 행정구역 상세팩",
+      "titleEn": "Ecuador Districts",
+      "subtitleKo": "에콰도르 전역 약 224개 구역",
+      "subtitleEn": "~224 districts nationwide",
+      "titles": {
+        "ko": "에콰도르 행정구역 상세팩",
+        "en": "Ecuador Districts",
+        "ja": "エクアドル 行政区域 詳細パック",
+        "zh": "厄瓜多尔行政区划详细包",
+        "es": "Ecuador · distritos",
+        "fr": "Équateur · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "에콰도르 전역 약 224개 구역",
+        "en": "~224 districts nationwide",
+        "ja": "全国 約224の行政区",
+        "zh": "全国约224个行政区",
+        "es": "Unos 224 distritos en todo el país",
+        "fr": "Environ 224 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.2 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ec_admin2.geojson.gz"
+    },
+    {
+      "id": "sv_admin2",
+      "iso2": "SV",
+      "iso3": "SLV",
+      "continent": "americas",
+      "flag": "🇸🇻",
+      "titleKo": "엘살바도르 행정구역 상세팩",
+      "titleEn": "El Salvador Districts",
+      "subtitleKo": "엘살바도르 전역 약 272개 구역",
+      "subtitleEn": "~272 districts nationwide",
+      "titles": {
+        "ko": "엘살바도르 행정구역 상세팩",
+        "en": "El Salvador Districts",
+        "ja": "エルサルバドル 行政区域 詳細パック",
+        "zh": "萨尔瓦多行政区划详细包",
+        "es": "El Salvador · distritos",
+        "fr": "Salvador · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "엘살바도르 전역 약 272개 구역",
+        "en": "~272 districts nationwide",
+        "ja": "全国 約272の行政区",
+        "zh": "全国约272个行政区",
+        "es": "Unos 272 distritos en todo el país",
+        "fr": "Environ 272 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/sv_admin2.geojson.gz"
+    },
+    {
+      "id": "hn_admin2",
+      "iso2": "HN",
+      "iso3": "HND",
+      "continent": "americas",
+      "flag": "🇭🇳",
+      "titleKo": "온두라스 행정구역 상세팩",
+      "titleEn": "Honduras Districts",
+      "subtitleKo": "온두라스 전역 약 298개 구역",
+      "subtitleEn": "~298 districts nationwide",
+      "titles": {
+        "ko": "온두라스 행정구역 상세팩",
+        "en": "Honduras Districts",
+        "ja": "ホンジュラス 行政区域 詳細パック",
+        "zh": "洪都拉斯行政区划详细包",
+        "es": "Honduras · distritos",
+        "fr": "Honduras · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "온두라스 전역 약 298개 구역",
+        "en": "~298 districts nationwide",
+        "ja": "全国 約298の行政区",
+        "zh": "全国约298个行政区",
+        "es": "Unos 298 distritos en todo el país",
+        "fr": "Environ 298 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/hn_admin2.geojson.gz"
+    },
+    {
+      "id": "uy_admin2",
+      "iso2": "UY",
+      "iso3": "URY",
+      "continent": "americas",
+      "flag": "🇺🇾",
+      "titleKo": "우루과이 행정구역 상세팩",
+      "titleEn": "Uruguay Districts",
+      "subtitleKo": "우루과이 전역 약 124개 구역",
+      "subtitleEn": "~124 districts nationwide",
+      "titles": {
+        "ko": "우루과이 행정구역 상세팩",
+        "en": "Uruguay Districts",
+        "ja": "ウルグアイ 行政区域 詳細パック",
+        "zh": "乌拉圭行政区划详细包",
+        "es": "Uruguay · distritos",
+        "fr": "Uruguay · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "우루과이 전역 약 124개 구역",
+        "en": "~124 districts nationwide",
+        "ja": "全国 約124の行政区",
+        "zh": "全国约124个行政区",
+        "es": "Unos 124 distritos en todo el país",
+        "fr": "Environ 124 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/uy_admin2.geojson.gz"
+    },
+    {
+      "id": "jm_admin2",
+      "iso2": "JM",
+      "iso3": "JAM",
+      "continent": "americas",
+      "flag": "🇯🇲",
+      "titleKo": "자메이카 행정구역 상세팩",
+      "titleEn": "Jamaica Districts",
+      "subtitleKo": "자메이카 전역 약 827개 구역",
+      "subtitleEn": "~827 districts nationwide",
+      "titles": {
+        "ko": "자메이카 행정구역 상세팩",
+        "en": "Jamaica Districts",
+        "ja": "ジャマイカ 行政区域 詳細パック",
+        "zh": "牙买加行政区划详细包",
+        "es": "Jamaica · distritos",
+        "fr": "Jamaïque · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "자메이카 전역 약 827개 구역",
+        "en": "~827 districts nationwide",
+        "ja": "全国 約827の行政区",
+        "zh": "全国约827个行政区",
+        "es": "Unos 827 distritos en todo el país",
+        "fr": "Environ 827 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/jm_admin2.geojson.gz"
+    },
+    {
+      "id": "cl_admin2",
+      "iso2": "CL",
+      "iso3": "CHL",
+      "continent": "americas",
+      "flag": "🇨🇱",
+      "titleKo": "칠레 행정구역 상세팩",
+      "titleEn": "Chile Districts",
+      "subtitleKo": "칠레 전역 약 56개 구역",
+      "subtitleEn": "~56 districts nationwide",
+      "titles": {
+        "ko": "칠레 행정구역 상세팩",
+        "en": "Chile Districts",
+        "ja": "チリ 行政区域 詳細パック",
+        "zh": "智利行政区划详细包",
+        "es": "Chile · distritos",
+        "fr": "Chili · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "칠레 전역 약 56개 구역",
+        "en": "~56 districts nationwide",
+        "ja": "全国 約56の行政区",
+        "zh": "全国约56个行政区",
+        "es": "Unos 56 distritos en todo el país",
+        "fr": "Environ 56 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.6 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/cl_admin2.geojson.gz"
+    },
+    {
+      "id": "ca_admin2",
+      "iso2": "CA",
+      "iso3": "CAN",
+      "continent": "americas",
+      "flag": "🇨🇦",
+      "titleKo": "캐나다 행정구역 상세팩",
+      "titleEn": "Canada Districts",
+      "subtitleKo": "캐나다 전역 약 76개 구역",
+      "subtitleEn": "~76 districts nationwide",
+      "titles": {
+        "ko": "캐나다 행정구역 상세팩",
+        "en": "Canada Districts",
+        "ja": "カナダ 行政区域 詳細パック",
+        "zh": "加拿大行政区划详细包",
+        "es": "Canadá · distritos",
+        "fr": "Canada · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "캐나다 전역 약 76개 구역",
+        "en": "~76 districts nationwide",
+        "ja": "全国 約76の行政区",
+        "zh": "全国约76个行政区",
+        "es": "Unos 76 distritos en todo el país",
+        "fr": "Environ 76 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~1.4 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ca_admin2.geojson.gz"
+    },
+    {
+      "id": "cr_admin2",
+      "iso2": "CR",
+      "iso3": "CRI",
+      "continent": "americas",
+      "flag": "🇨🇷",
+      "titleKo": "코스타리카 행정구역 상세팩",
+      "titleEn": "Costa Rica Districts",
+      "subtitleKo": "코스타리카 전역 약 83개 구역",
+      "subtitleEn": "~83 districts nationwide",
+      "titles": {
+        "ko": "코스타리카 행정구역 상세팩",
+        "en": "Costa Rica Districts",
+        "ja": "コスタリカ 行政区域 詳細パック",
+        "zh": "哥斯达黎加行政区划详细包",
+        "es": "Costa Rica · distritos",
+        "fr": "Costa Rica · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "코스타리카 전역 약 83개 구역",
+        "en": "~83 districts nationwide",
+        "ja": "全国 約83の行政区",
+        "zh": "全国约83个行政区",
+        "es": "Unos 83 distritos en todo el país",
+        "fr": "Environ 83 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/cr_admin2.geojson.gz"
+    },
+    {
+      "id": "co_admin2",
+      "iso2": "CO",
+      "iso3": "COL",
+      "continent": "americas",
+      "flag": "🇨🇴",
+      "titleKo": "콜롬비아 행정구역 상세팩",
+      "titleEn": "Colombia Districts",
+      "subtitleKo": "콜롬비아 전역 약 1,122개 구역",
+      "subtitleEn": "~1,122 districts nationwide",
+      "titles": {
+        "ko": "콜롬비아 행정구역 상세팩",
+        "en": "Colombia Districts",
+        "ja": "コロンビア 行政区域 詳細パック",
+        "zh": "哥伦比亚行政区划详细包",
+        "es": "Colombia · distritos",
+        "fr": "Colombie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "콜롬비아 전역 약 1,122개 구역",
+        "en": "~1,122 districts nationwide",
+        "ja": "全国 約1,122の行政区",
+        "zh": "全国约1,122个行政区",
+        "es": "Unos 1,122 distritos en todo el país",
+        "fr": "Environ 1,122 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.8 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/co_admin2.geojson.gz"
+    },
+    {
+      "id": "cu_admin2",
+      "iso2": "CU",
+      "iso3": "CUB",
+      "continent": "americas",
+      "flag": "🇨🇺",
+      "titleKo": "쿠바 행정구역 상세팩",
+      "titleEn": "Cuba Districts",
+      "subtitleKo": "쿠바 전역 약 168개 구역",
+      "subtitleEn": "~168 districts nationwide",
+      "titles": {
+        "ko": "쿠바 행정구역 상세팩",
+        "en": "Cuba Districts",
+        "ja": "キューバ 行政区域 詳細パック",
+        "zh": "古巴行政区划详细包",
+        "es": "Cuba · distritos",
+        "fr": "Cuba · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "쿠바 전역 약 168개 구역",
+        "en": "~168 districts nationwide",
+        "ja": "全国 約168の行政区",
+        "zh": "全国约168个行政区",
+        "es": "Unos 168 distritos en todo el país",
+        "fr": "Environ 168 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/cu_admin2.geojson.gz"
+    },
+    {
+      "id": "tt_admin1",
+      "iso2": "TT",
+      "iso3": "TTO",
+      "continent": "americas",
+      "flag": "🇹🇹",
+      "titleKo": "트리니다드 토바고 광역 행정구역 팩",
+      "titleEn": "Trinidad and Tobago Regions",
+      "subtitleKo": "트리니다드 토바고 전역 약 14개 주·성 등 광역 구역",
+      "subtitleEn": "~14 regions nationwide",
+      "titles": {
+        "ko": "트리니다드 토바고 광역 행정구역 팩",
+        "en": "Trinidad and Tobago Regions",
+        "ja": "トリニダード・トバゴ 州・県 詳細パック",
+        "zh": "特立尼达和多巴哥一级行政区详细包",
+        "es": "Trinidad y Tobago · regiones",
+        "fr": "Trinité-et-Tobago · régions"
+      },
+      "subtitles": {
+        "ko": "트리니다드 토바고 전역 약 14개 주·성 등 광역 구역",
+        "en": "~14 regions nationwide",
+        "ja": "全国 約14の州・県",
+        "zh": "全国约14个一级行政区",
+        "es": "Unas 14 regiones en todo el país",
+        "fr": "Environ 14 régions dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/tt_admin1.geojson.gz"
+    },
+    {
+      "id": "pa_admin2",
+      "iso2": "PA",
+      "iso3": "PAN",
+      "continent": "americas",
+      "flag": "🇵🇦",
+      "titleKo": "파나마 행정구역 상세팩",
+      "titleEn": "Panama Districts",
+      "subtitleKo": "파나마 전역 약 76개 구역",
+      "subtitleEn": "~76 districts nationwide",
+      "titles": {
+        "ko": "파나마 행정구역 상세팩",
+        "en": "Panama Districts",
+        "ja": "パナマ 行政区域 詳細パック",
+        "zh": "巴拿马行政区划详细包",
+        "es": "Panamá · distritos",
+        "fr": "Panama · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "파나마 전역 약 76개 구역",
+        "en": "~76 districts nationwide",
+        "ja": "全国 約76の行政区",
+        "zh": "全国约76个行政区",
+        "es": "Unos 76 distritos en todo el país",
+        "fr": "Environ 76 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/pa_admin2.geojson.gz"
+    },
+    {
+      "id": "py_admin2",
+      "iso2": "PY",
+      "iso3": "PRY",
+      "continent": "americas",
+      "flag": "🇵🇾",
+      "titleKo": "파라과이 행정구역 상세팩",
+      "titleEn": "Paraguay Districts",
+      "subtitleKo": "파라과이 전역 약 247개 구역",
+      "subtitleEn": "~247 districts nationwide",
+      "titles": {
+        "ko": "파라과이 행정구역 상세팩",
+        "en": "Paraguay Districts",
+        "ja": "パラグアイ 行政区域 詳細パック",
+        "zh": "巴拉圭行政区划详细包",
+        "es": "Paraguay · distritos",
+        "fr": "Paraguay · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "파라과이 전역 약 247개 구역",
+        "en": "~247 districts nationwide",
+        "ja": "全国 約247の行政区",
+        "zh": "全国约247个行政区",
+        "es": "Unos 247 distritos en todo el país",
+        "fr": "Environ 247 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.2 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/py_admin2.geojson.gz"
+    },
+    {
+      "id": "pe_admin2",
+      "iso2": "PE",
+      "iso3": "PER",
+      "continent": "americas",
+      "flag": "🇵🇪",
+      "titleKo": "페루 행정구역 상세팩",
+      "titleEn": "Peru Districts",
+      "subtitleKo": "페루 전역 약 196개 구역",
+      "subtitleEn": "~196 districts nationwide",
+      "titles": {
+        "ko": "페루 행정구역 상세팩",
+        "en": "Peru Districts",
+        "ja": "ペルー 行政区域 詳細パック",
+        "zh": "秘鲁行政区划详细包",
+        "es": "Perú · distritos",
+        "fr": "Pérou · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "페루 전역 약 196개 구역",
+        "en": "~196 districts nationwide",
+        "ja": "全国 約196の行政区",
+        "zh": "全国约196个行政区",
+        "es": "Unos 196 distritos en todo el país",
+        "fr": "Environ 196 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.4 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/pe_admin2.geojson.gz"
+    },
+    {
+      "id": "pr_admin2",
+      "iso2": "PR",
+      "iso3": "PRI",
+      "continent": "americas",
+      "flag": "🇵🇷",
+      "titleKo": "푸에르토리코 행정구역 상세팩",
+      "titleEn": "Puerto Rico Districts",
+      "subtitleKo": "푸에르토리코 전역 약 78개 구역",
+      "subtitleEn": "~78 districts nationwide",
+      "titles": {
+        "ko": "푸에르토리코 행정구역 상세팩",
+        "en": "Puerto Rico Districts",
+        "ja": "プエルトリコ 行政区域 詳細パック",
+        "zh": "波多黎各行政区划详细包",
+        "es": "Puerto Rico · distritos",
+        "fr": "Porto Rico · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "푸에르토리코 전역 약 78개 구역",
+        "en": "~78 districts nationwide",
+        "ja": "全国 約78の行政区",
+        "zh": "全国约78个行政区",
+        "es": "Unos 78 distritos en todo el país",
+        "fr": "Environ 78 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/pr_admin2.geojson.gz"
+    },
+    {
+      "id": "gu_admin2",
+      "iso2": "GU",
+      "iso3": "GUM",
+      "continent": "oceania",
+      "flag": "🇬🇺",
+      "titleKo": "괌 행정구역 상세팩",
+      "titleEn": "Guam Districts",
+      "subtitleKo": "괌 전역 약 19개 구역",
+      "subtitleEn": "~19 districts nationwide",
+      "titles": {
+        "ko": "괌 행정구역 상세팩",
+        "en": "Guam Districts",
+        "ja": "グアム 行政区域 詳細パック",
+        "zh": "关岛行政区划详细包",
+        "es": "Guam · distritos",
+        "fr": "Guam · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "괌 전역 약 19개 구역",
+        "en": "~19 districts nationwide",
+        "ja": "全国 約19の行政区",
+        "zh": "全国约19个行政区",
+        "es": "Unos 19 distritos en todo el país",
+        "fr": "Environ 19 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/gu_admin2.geojson.gz"
+    },
+    {
+      "id": "nr_admin1",
+      "iso2": "NR",
+      "iso3": "NRU",
+      "continent": "oceania",
+      "flag": "🇳🇷",
+      "titleKo": "나우루 광역 행정구역 팩",
+      "titleEn": "Nauru Regions",
+      "subtitleKo": "나우루 전역 약 14개 주·성 등 광역 구역",
+      "subtitleEn": "~14 regions nationwide",
+      "titles": {
+        "ko": "나우루 광역 행정구역 팩",
+        "en": "Nauru Regions",
+        "ja": "ナウル 州・県 詳細パック",
+        "zh": "瑙鲁一级行政区详细包",
+        "es": "Nauru · regiones",
+        "fr": "Nauru · régions"
+      },
+      "subtitles": {
+        "ko": "나우루 전역 약 14개 주·성 등 광역 구역",
+        "en": "~14 regions nationwide",
+        "ja": "全国 約14の州・県",
+        "zh": "全国约14个一级行政区",
+        "es": "Unas 14 regiones en todo el país",
+        "fr": "Environ 14 régions dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/nr_admin1.geojson.gz"
+    },
+    {
+      "id": "nz_admin2",
+      "iso2": "NZ",
+      "iso3": "NZL",
+      "continent": "oceania",
+      "flag": "🇳🇿",
+      "titleKo": "뉴질랜드 행정구역 상세팩",
+      "titleEn": "New Zealand Districts",
+      "subtitleKo": "뉴질랜드 전역 약 88개 구역",
+      "subtitleEn": "~88 districts nationwide",
+      "titles": {
+        "ko": "뉴질랜드 행정구역 상세팩",
+        "en": "New Zealand Districts",
+        "ja": "ニュージーランド 行政区域 詳細パック",
+        "zh": "新西兰行政区划详细包",
+        "es": "Nueva Zelanda · distritos",
+        "fr": "Nouvelle-Zélande · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "뉴질랜드 전역 약 88개 구역",
+        "en": "~88 districts nationwide",
+        "ja": "全国 約88の行政区",
+        "zh": "全国约88个行政区",
+        "es": "Unos 88 distritos en todo el país",
+        "fr": "Environ 88 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.2 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/nz_admin2.geojson.gz"
+    },
+    {
+      "id": "nu_admin1",
+      "iso2": "NU",
+      "iso3": "NIU",
+      "continent": "oceania",
+      "flag": "🇳🇺",
+      "titleKo": "니우에 광역 행정구역 팩",
+      "titleEn": "Niue Regions",
+      "subtitleKo": "니우에 전역 약 14개 주·성 등 광역 구역",
+      "subtitleEn": "~14 regions nationwide",
+      "titles": {
+        "ko": "니우에 광역 행정구역 팩",
+        "en": "Niue Regions",
+        "ja": "ニウエ 州・県 詳細パック",
+        "zh": "纽埃一级行政区详细包",
+        "es": "Niue · regiones",
+        "fr": "Niue · régions"
+      },
+      "subtitles": {
+        "ko": "니우에 전역 약 14개 주·성 등 광역 구역",
+        "en": "~14 regions nationwide",
+        "ja": "全国 約14の州・県",
+        "zh": "全国约14个一级行政区",
+        "es": "Unas 14 regiones en todo el país",
+        "fr": "Environ 14 régions dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/nu_admin1.geojson.gz"
+    },
+    {
+      "id": "mh_admin1",
+      "iso2": "MH",
+      "iso3": "MHL",
+      "continent": "oceania",
+      "flag": "🇲🇭",
+      "titleKo": "마셜 제도 광역 행정구역 팩",
+      "titleEn": "Marshall Islands Regions",
+      "subtitleKo": "마셜 제도 전역 약 24개 주·성 등 광역 구역",
+      "subtitleEn": "~24 regions nationwide",
+      "titles": {
+        "ko": "마셜 제도 광역 행정구역 팩",
+        "en": "Marshall Islands Regions",
+        "ja": "マーシャル諸島 州・県 詳細パック",
+        "zh": "马绍尔群岛一级行政区详细包",
+        "es": "Islas Marshall · regiones",
+        "fr": "Îles Marshall · régions"
+      },
+      "subtitles": {
+        "ko": "마셜 제도 전역 약 24개 주·성 등 광역 구역",
+        "en": "~24 regions nationwide",
+        "ja": "全国 約24の州・県",
+        "zh": "全国约24个一级行政区",
+        "es": "Unas 24 regiones en todo el país",
+        "fr": "Environ 24 régions dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/mh_admin1.geojson.gz"
+    },
+    {
+      "id": "fm_admin2",
+      "iso2": "FM",
+      "iso3": "FSM",
+      "continent": "oceania",
+      "flag": "🇫🇲",
+      "titleKo": "미크로네시아 행정구역 상세팩",
+      "titleEn": "Micronesia Districts",
+      "subtitleKo": "미크로네시아 전역 약 75개 구역",
+      "subtitleEn": "~75 districts nationwide",
+      "titles": {
+        "ko": "미크로네시아 행정구역 상세팩",
+        "en": "Micronesia Districts",
+        "ja": "ミクロネシア 行政区域 詳細パック",
+        "zh": "密克罗尼西亚行政区划详细包",
+        "es": "Micronesia · distritos",
+        "fr": "Micronésie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "미크로네시아 전역 약 75개 구역",
+        "en": "~75 districts nationwide",
+        "ja": "全国 約75の行政区",
+        "zh": "全国约75个行政区",
+        "es": "Unos 75 distritos en todo el país",
+        "fr": "Environ 75 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/fm_admin2.geojson.gz"
+    },
+    {
+      "id": "vu_admin2",
+      "iso2": "VU",
+      "iso3": "VUT",
+      "continent": "oceania",
+      "flag": "🇻🇺",
+      "titleKo": "바누아투 행정구역 상세팩",
+      "titleEn": "Vanuatu Districts",
+      "subtitleKo": "바누아투 전역 약 66개 구역",
+      "subtitleEn": "~66 districts nationwide",
+      "titles": {
+        "ko": "바누아투 행정구역 상세팩",
+        "en": "Vanuatu Districts",
+        "ja": "バヌアツ 行政区域 詳細パック",
+        "zh": "瓦努阿图行政区划详细包",
+        "es": "Vanuatu · distritos",
+        "fr": "Vanuatu · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "바누아투 전역 약 66개 구역",
+        "en": "~66 districts nationwide",
+        "ja": "全国 約66の行政区",
+        "zh": "全国约66个行政区",
+        "es": "Unos 66 distritos en todo el país",
+        "fr": "Environ 66 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/vu_admin2.geojson.gz"
+    },
+    {
+      "id": "mp_admin2",
+      "iso2": "MP",
+      "iso3": "MNP",
+      "continent": "oceania",
+      "flag": "🇲🇵",
+      "titleKo": "북마리아나 제도 행정구역 상세팩",
+      "titleEn": "Northern Mariana Islands Districts",
+      "subtitleKo": "북마리아나 제도 전역 약 4개 구역",
+      "subtitleEn": "~4 districts nationwide",
+      "titles": {
+        "ko": "북마리아나 제도 행정구역 상세팩",
+        "en": "Northern Mariana Islands Districts",
+        "ja": "北マリアナ諸島 行政区域 詳細パック",
+        "zh": "北马里亚纳群岛行政区划详细包",
+        "es": "Islas Marianas del Norte · distritos",
+        "fr": "Îles Mariannes du Nord · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "북마리아나 제도 전역 약 4개 구역",
+        "en": "~4 districts nationwide",
+        "ja": "全国 約4の行政区",
+        "zh": "全国约4个行政区",
+        "es": "Unos 4 distritos en todo el país",
+        "fr": "Environ 4 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/mp_admin2.geojson.gz"
+    },
+    {
+      "id": "ws_admin2",
+      "iso2": "WS",
+      "iso3": "WSM",
+      "continent": "oceania",
+      "flag": "🇼🇸",
+      "titleKo": "사모아 행정구역 상세팩",
+      "titleEn": "Samoa Districts",
+      "subtitleKo": "사모아 전역 약 43개 구역",
+      "subtitleEn": "~43 districts nationwide",
+      "titles": {
+        "ko": "사모아 행정구역 상세팩",
+        "en": "Samoa Districts",
+        "ja": "サモア 行政区域 詳細パック",
+        "zh": "萨摩亚行政区划详细包",
+        "es": "Samoa · distritos",
+        "fr": "Samoa · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "사모아 전역 약 43개 구역",
+        "en": "~43 districts nationwide",
+        "ja": "全国 約43の行政区",
+        "zh": "全国约43个行政区",
+        "es": "Unos 43 distritos en todo el país",
+        "fr": "Environ 43 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ws_admin2.geojson.gz"
+    },
+    {
+      "id": "sb_admin2",
+      "iso2": "SB",
+      "iso3": "SLB",
+      "continent": "oceania",
+      "flag": "🇸🇧",
+      "titleKo": "솔로몬 제도 행정구역 상세팩",
+      "titleEn": "Solomon Islands Districts",
+      "subtitleKo": "솔로몬 제도 전역 약 50개 구역",
+      "subtitleEn": "~50 districts nationwide",
+      "titles": {
+        "ko": "솔로몬 제도 행정구역 상세팩",
+        "en": "Solomon Islands Districts",
+        "ja": "ソロモン諸島 行政区域 詳細パック",
+        "zh": "所罗门群岛行政区划详细包",
+        "es": "Islas Salomón · distritos",
+        "fr": "Îles Salomon · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "솔로몬 제도 전역 약 50개 구역",
+        "en": "~50 districts nationwide",
+        "ja": "全国 約50の行政区",
+        "zh": "全国约50个行政区",
+        "es": "Unos 50 distritos en todo el país",
+        "fr": "Environ 50 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/sb_admin2.geojson.gz"
+    },
+    {
+      "id": "ki_admin2",
+      "iso2": "KI",
+      "iso3": "KIR",
+      "continent": "oceania",
+      "flag": "🇰🇮",
+      "titleKo": "키리바시 행정구역 상세팩",
+      "titleEn": "Kiribati Districts",
+      "subtitleKo": "키리바시 전역 약 24개 구역",
+      "subtitleEn": "~24 districts nationwide",
+      "titles": {
+        "ko": "키리바시 행정구역 상세팩",
+        "en": "Kiribati Districts",
+        "ja": "キリバス 行政区域 詳細パック",
+        "zh": "基里巴斯行政区划详细包",
+        "es": "Kiribati · distritos",
+        "fr": "Kiribati · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "키리바시 전역 약 24개 구역",
+        "en": "~24 districts nationwide",
+        "ja": "全国 約24の行政区",
+        "zh": "全国约24个行政区",
+        "es": "Unos 24 distritos en todo el país",
+        "fr": "Environ 24 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ki_admin2.geojson.gz"
+    },
+    {
+      "id": "to_admin2",
+      "iso2": "TO",
+      "iso3": "TON",
+      "continent": "oceania",
+      "flag": "🇹🇴",
+      "titleKo": "통가 행정구역 상세팩",
+      "titleEn": "Tonga Districts",
+      "subtitleKo": "통가 전역 약 23개 구역",
+      "subtitleEn": "~23 districts nationwide",
+      "titles": {
+        "ko": "통가 행정구역 상세팩",
+        "en": "Tonga Districts",
+        "ja": "トンガ 行政区域 詳細パック",
+        "zh": "汤加行政区划详细包",
+        "es": "Tonga · distritos",
+        "fr": "Tonga · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "통가 전역 약 23개 구역",
+        "en": "~23 districts nationwide",
+        "ja": "全国 約23の行政区",
+        "zh": "全国约23个行政区",
+        "es": "Unos 23 distritos en todo el país",
+        "fr": "Environ 23 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/to_admin2.geojson.gz"
+    },
+    {
+      "id": "tv_admin2",
+      "iso2": "TV",
+      "iso3": "TUV",
+      "continent": "oceania",
+      "flag": "🇹🇻",
+      "titleKo": "투발루 행정구역 상세팩",
+      "titleEn": "Tuvalu Districts",
+      "subtitleKo": "투발루 전역 약 34개 구역",
+      "subtitleEn": "~34 districts nationwide",
+      "titles": {
+        "ko": "투발루 행정구역 상세팩",
+        "en": "Tuvalu Districts",
+        "ja": "ツバル 行政区域 詳細パック",
+        "zh": "图瓦卢行政区划详细包",
+        "es": "Tuvalu · distritos",
+        "fr": "Tuvalu · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "투발루 전역 약 34개 구역",
+        "en": "~34 districts nationwide",
+        "ja": "全国 約34の行政区",
+        "zh": "全国约34个行政区",
+        "es": "Unos 34 distritos en todo el país",
+        "fr": "Environ 34 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/tv_admin2.geojson.gz"
+    },
+    {
+      "id": "pg_admin2",
+      "iso2": "PG",
+      "iso3": "PNG",
+      "continent": "oceania",
+      "flag": "🇵🇬",
+      "titleKo": "파푸아뉴기니 행정구역 상세팩",
+      "titleEn": "Papua New Guinea Districts",
+      "subtitleKo": "파푸아뉴기니 전역 약 87개 구역",
+      "subtitleEn": "~87 districts nationwide",
+      "titles": {
+        "ko": "파푸아뉴기니 행정구역 상세팩",
+        "en": "Papua New Guinea Districts",
+        "ja": "パプアニューギニア 行政区域 詳細パック",
+        "zh": "巴布亚新几内亚行政区划详细包",
+        "es": "Papúa Nueva Guinea · distritos",
+        "fr": "Papouasie-Nouvelle-Guinée · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "파푸아뉴기니 전역 약 87개 구역",
+        "en": "~87 districts nationwide",
+        "ja": "全国 約87の行政区",
+        "zh": "全国约87个行政区",
+        "es": "Unos 87 distritos en todo el país",
+        "fr": "Environ 87 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.2 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/pg_admin2.geojson.gz"
+    },
+    {
+      "id": "pw_admin2",
+      "iso2": "PW",
+      "iso3": "PLW",
+      "continent": "oceania",
+      "flag": "🇵🇼",
+      "titleKo": "팔라우 행정구역 상세팩",
+      "titleEn": "Palau Districts",
+      "subtitleKo": "팔라우 전역 약 77개 구역",
+      "subtitleEn": "~77 districts nationwide",
+      "titles": {
+        "ko": "팔라우 행정구역 상세팩",
+        "en": "Palau Districts",
+        "ja": "パラオ 行政区域 詳細パック",
+        "zh": "帕劳行政区划详细包",
+        "es": "Palau · distritos",
+        "fr": "Palaos · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "팔라우 전역 약 77개 구역",
+        "en": "~77 districts nationwide",
+        "ja": "全国 約77の行政区",
+        "zh": "全国约77个行政区",
+        "es": "Unos 77 distritos en todo el país",
+        "fr": "Environ 77 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/pw_admin2.geojson.gz"
+    },
+    {
+      "id": "fj_admin2",
+      "iso2": "FJ",
+      "iso3": "FJI",
+      "continent": "oceania",
+      "flag": "🇫🇯",
+      "titleKo": "피지 행정구역 상세팩",
+      "titleEn": "Fiji Districts",
+      "subtitleKo": "피지 전역 약 15개 구역",
+      "subtitleEn": "~15 districts nationwide",
+      "titles": {
+        "ko": "피지 행정구역 상세팩",
+        "en": "Fiji Districts",
+        "ja": "フィジー 行政区域 詳細パック",
+        "zh": "斐济行政区划详细包",
+        "es": "Fiyi · distritos",
+        "fr": "Fidji · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "피지 전역 약 15개 구역",
+        "en": "~15 districts nationwide",
+        "ja": "全国 約15の行政区",
+        "zh": "全国约15个行政区",
+        "es": "Unos 15 distritos en todo el país",
+        "fr": "Environ 15 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/fj_admin2.geojson.gz"
+    },
+    {
+      "id": "au_admin2",
+      "iso2": "AU",
+      "iso3": "AUS",
+      "continent": "oceania",
+      "flag": "🇦🇺",
+      "titleKo": "호주 행정구역 상세팩",
+      "titleEn": "Australia Districts",
+      "subtitleKo": "호주 전역 약 547개 구역",
+      "subtitleEn": "~547 districts nationwide",
+      "titles": {
+        "ko": "호주 행정구역 상세팩",
+        "en": "Australia Districts",
+        "ja": "オーストラリア 行政区域 詳細パック",
+        "zh": "澳大利亚行政区划详细包",
+        "es": "Australia · distritos",
+        "fr": "Australie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "호주 전역 약 547개 구역",
+        "en": "~547 districts nationwide",
+        "ja": "全国 約547の行政区",
+        "zh": "全国约547个行政区",
+        "es": "Unos 547 distritos en todo el país",
+        "fr": "Environ 547 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~1.0 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/au_admin2.geojson.gz"
+    },
+    {
+      "id": "gh_admin2",
+      "iso2": "GH",
+      "iso3": "GHA",
+      "continent": "africa",
+      "flag": "🇬🇭",
+      "titleKo": "가나 행정구역 상세팩",
+      "titleEn": "Ghana Districts",
+      "subtitleKo": "가나 전역 약 260개 구역",
+      "subtitleEn": "~260 districts nationwide",
+      "titles": {
+        "ko": "가나 행정구역 상세팩",
+        "en": "Ghana Districts",
+        "ja": "ガーナ 行政区域 詳細パック",
+        "zh": "加纳行政区划详细包",
+        "es": "Ghana · distritos",
+        "fr": "Ghana · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "가나 전역 약 260개 구역",
+        "en": "~260 districts nationwide",
+        "ja": "全国 約260の行政区",
+        "zh": "全国约260个行政区",
+        "es": "Unos 260 distritos en todo el país",
+        "fr": "Environ 260 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.2 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/gh_admin2.geojson.gz"
+    },
+    {
+      "id": "ga_admin2",
+      "iso2": "GA",
+      "iso3": "GAB",
+      "continent": "africa",
+      "flag": "🇬🇦",
+      "titleKo": "가봉 행정구역 상세팩",
+      "titleEn": "Gabon Districts",
+      "subtitleKo": "가봉 전역 약 49개 구역",
+      "subtitleEn": "~49 districts nationwide",
+      "titles": {
+        "ko": "가봉 행정구역 상세팩",
+        "en": "Gabon Districts",
+        "ja": "ガボン 行政区域 詳細パック",
+        "zh": "加蓬行政区划详细包",
+        "es": "Gabón · distritos",
+        "fr": "Gabon · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "가봉 전역 약 49개 구역",
+        "en": "~49 districts nationwide",
+        "ja": "全国 約49の行政区",
+        "zh": "全国约49个行政区",
+        "es": "Unos 49 distritos en todo el país",
+        "fr": "Environ 49 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ga_admin2.geojson.gz"
+    },
+    {
+      "id": "gm_admin2",
+      "iso2": "GM",
+      "iso3": "GMB",
+      "continent": "africa",
+      "flag": "🇬🇲",
+      "titleKo": "감비아 행정구역 상세팩",
+      "titleEn": "Gambia Districts",
+      "subtitleKo": "감비아 전역 약 48개 구역",
+      "subtitleEn": "~48 districts nationwide",
+      "titles": {
+        "ko": "감비아 행정구역 상세팩",
+        "en": "Gambia Districts",
+        "ja": "ガンビア 行政区域 詳細パック",
+        "zh": "冈比亚行政区划详细包",
+        "es": "Gambia · distritos",
+        "fr": "Gambie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "감비아 전역 약 48개 구역",
+        "en": "~48 districts nationwide",
+        "ja": "全国 約48の行政区",
+        "zh": "全国约48个行政区",
+        "es": "Unos 48 distritos en todo el país",
+        "fr": "Environ 48 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/gm_admin2.geojson.gz"
+    },
+    {
+      "id": "gn_admin2",
+      "iso2": "GN",
+      "iso3": "GIN",
+      "continent": "africa",
+      "flag": "🇬🇳",
+      "titleKo": "기니 행정구역 상세팩",
+      "titleEn": "Guinea Districts",
+      "subtitleKo": "기니 전역 약 34개 구역",
+      "subtitleEn": "~34 districts nationwide",
+      "titles": {
+        "ko": "기니 행정구역 상세팩",
+        "en": "Guinea Districts",
+        "ja": "ギニア 行政区域 詳細パック",
+        "zh": "几内亚行政区划详细包",
+        "es": "Guinea · distritos",
+        "fr": "Guinée · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "기니 전역 약 34개 구역",
+        "en": "~34 districts nationwide",
+        "ja": "全国 約34の行政区",
+        "zh": "全国约34个行政区",
+        "es": "Unos 34 distritos en todo el país",
+        "fr": "Environ 34 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/gn_admin2.geojson.gz"
+    },
+    {
+      "id": "gw_admin2",
+      "iso2": "GW",
+      "iso3": "GNB",
+      "continent": "africa",
+      "flag": "🇬🇼",
+      "titleKo": "기니비사우 행정구역 상세팩",
+      "titleEn": "Guinea-Bissau Districts",
+      "subtitleKo": "기니비사우 전역 약 39개 구역",
+      "subtitleEn": "~39 districts nationwide",
+      "titles": {
+        "ko": "기니비사우 행정구역 상세팩",
+        "en": "Guinea-Bissau Districts",
+        "ja": "ギニアビサウ 行政区域 詳細パック",
+        "zh": "几内亚比绍行政区划详细包",
+        "es": "Guinea-Bisáu · distritos",
+        "fr": "Guinée-Bissau · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "기니비사우 전역 약 39개 구역",
+        "en": "~39 districts nationwide",
+        "ja": "全国 約39の行政区",
+        "zh": "全国约39个行政区",
+        "es": "Unos 39 distritos en todo el país",
+        "fr": "Environ 39 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/gw_admin2.geojson.gz"
+    },
+    {
+      "id": "na_admin2",
+      "iso2": "NA",
+      "iso3": "NAM",
+      "continent": "africa",
+      "flag": "🇳🇦",
+      "titleKo": "나미비아 행정구역 상세팩",
+      "titleEn": "Namibia Districts",
+      "subtitleKo": "나미비아 전역 약 109개 구역",
+      "subtitleEn": "~109 districts nationwide",
+      "titles": {
+        "ko": "나미비아 행정구역 상세팩",
+        "en": "Namibia Districts",
+        "ja": "ナミビア 行政区域 詳細パック",
+        "zh": "纳米比亚行政区划详细包",
+        "es": "Namibia · distritos",
+        "fr": "Namibie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "나미비아 전역 약 109개 구역",
+        "en": "~109 districts nationwide",
+        "ja": "全国 約109の行政区",
+        "zh": "全国约109个行政区",
+        "es": "Unos 109 distritos en todo el país",
+        "fr": "Environ 109 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/na_admin2.geojson.gz"
+    },
+    {
+      "id": "ng_admin2",
+      "iso2": "NG",
+      "iso3": "NGA",
+      "continent": "africa",
+      "flag": "🇳🇬",
+      "titleKo": "나이지리아 행정구역 상세팩",
+      "titleEn": "Nigeria Districts",
+      "subtitleKo": "나이지리아 전역 약 774개 구역",
+      "subtitleEn": "~774 districts nationwide",
+      "titles": {
+        "ko": "나이지리아 행정구역 상세팩",
+        "en": "Nigeria Districts",
+        "ja": "ナイジェリア 行政区域 詳細パック",
+        "zh": "尼日利亚行政区划详细包",
+        "es": "Nigeria · distritos",
+        "fr": "Nigéria · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "나이지리아 전역 약 774개 구역",
+        "en": "~774 districts nationwide",
+        "ja": "全国 約774の行政区",
+        "zh": "全国约774个行政区",
+        "es": "Unos 774 distritos en todo el país",
+        "fr": "Environ 774 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.4 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ng_admin2.geojson.gz"
+    },
+    {
+      "id": "ss_admin2",
+      "iso2": "SS",
+      "iso3": "SSD",
+      "continent": "africa",
+      "flag": "🇸🇸",
+      "titleKo": "남수단 행정구역 상세팩",
+      "titleEn": "South Sudan Districts",
+      "subtitleKo": "남수단 전역 약 78개 구역",
+      "subtitleEn": "~78 districts nationwide",
+      "titles": {
+        "ko": "남수단 행정구역 상세팩",
+        "en": "South Sudan Districts",
+        "ja": "南スーダン 行政区域 詳細パック",
+        "zh": "南苏丹行政区划详细包",
+        "es": "Sudán del Sur · distritos",
+        "fr": "Soudan du Sud · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "남수단 전역 약 78개 구역",
+        "en": "~78 districts nationwide",
+        "ja": "全国 約78の行政区",
+        "zh": "全国约78个行政区",
+        "es": "Unos 78 distritos en todo el país",
+        "fr": "Environ 78 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ss_admin2.geojson.gz"
+    },
+    {
+      "id": "za_admin2",
+      "iso2": "ZA",
+      "iso3": "ZAF",
+      "continent": "africa",
+      "flag": "🇿🇦",
+      "titleKo": "남아프리카 공화국 행정구역 상세팩",
+      "titleEn": "South Africa Districts",
+      "subtitleKo": "남아프리카 공화국 전역 약 52개 구역",
+      "subtitleEn": "~52 districts nationwide",
+      "titles": {
+        "ko": "남아프리카 공화국 행정구역 상세팩",
+        "en": "South Africa Districts",
+        "ja": "南アフリカ 行政区域 詳細パック",
+        "zh": "南非行政区划详细包",
+        "es": "Sudáfrica · distritos",
+        "fr": "Afrique du Sud · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "남아프리카 공화국 전역 약 52개 구역",
+        "en": "~52 districts nationwide",
+        "ja": "全国 約52の行政区",
+        "zh": "全国约52个行政区",
+        "es": "Unos 52 distritos en todo el país",
+        "fr": "Environ 52 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.2 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/za_admin2.geojson.gz"
+    },
+    {
+      "id": "ne_admin2",
+      "iso2": "NE",
+      "iso3": "NER",
+      "continent": "africa",
+      "flag": "🇳🇪",
+      "titleKo": "니제르 행정구역 상세팩",
+      "titleEn": "Niger Districts",
+      "subtitleKo": "니제르 전역 약 67개 구역",
+      "subtitleEn": "~67 districts nationwide",
+      "titles": {
+        "ko": "니제르 행정구역 상세팩",
+        "en": "Niger Districts",
+        "ja": "ニジェール 行政区域 詳細パック",
+        "zh": "尼日尔行政区划详细包",
+        "es": "Níger · distritos",
+        "fr": "Niger · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "니제르 전역 약 67개 구역",
+        "en": "~67 districts nationwide",
+        "ja": "全国 約67の行政区",
+        "zh": "全国约67个行政区",
+        "es": "Unos 67 distritos en todo el país",
+        "fr": "Environ 67 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ne_admin2.geojson.gz"
+    },
+    {
+      "id": "lr_admin2",
+      "iso2": "LR",
+      "iso3": "LBR",
+      "continent": "africa",
+      "flag": "🇱🇷",
+      "titleKo": "라이베리아 행정구역 상세팩",
+      "titleEn": "Liberia Districts",
+      "subtitleKo": "라이베리아 전역 약 136개 구역",
+      "subtitleEn": "~136 districts nationwide",
+      "titles": {
+        "ko": "라이베리아 행정구역 상세팩",
+        "en": "Liberia Districts",
+        "ja": "リベリア 行政区域 詳細パック",
+        "zh": "利比里亚行政区划详细包",
+        "es": "Liberia · distritos",
+        "fr": "Liberia · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "라이베리아 전역 약 136개 구역",
+        "en": "~136 districts nationwide",
+        "ja": "全国 約136の行政区",
+        "zh": "全国约136个行政区",
+        "es": "Unos 136 distritos en todo el país",
+        "fr": "Environ 136 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/lr_admin2.geojson.gz"
+    },
+    {
+      "id": "ls_admin2",
+      "iso2": "LS",
+      "iso3": "LSO",
+      "continent": "africa",
+      "flag": "🇱🇸",
+      "titleKo": "레소토 행정구역 상세팩",
+      "titleEn": "Lesotho Districts",
+      "subtitleKo": "레소토 전역 약 80개 구역",
+      "subtitleEn": "~80 districts nationwide",
+      "titles": {
+        "ko": "레소토 행정구역 상세팩",
+        "en": "Lesotho Districts",
+        "ja": "レソト 行政区域 詳細パック",
+        "zh": "莱索托行政区划详细包",
+        "es": "Lesotho · distritos",
+        "fr": "Lesotho · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "레소토 전역 약 80개 구역",
+        "en": "~80 districts nationwide",
+        "ja": "全国 約80の行政区",
+        "zh": "全国约80个行政区",
+        "es": "Unos 80 distritos en todo el país",
+        "fr": "Environ 80 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ls_admin2.geojson.gz"
+    },
+    {
+      "id": "rw_admin2",
+      "iso2": "RW",
+      "iso3": "RWA",
+      "continent": "africa",
+      "flag": "🇷🇼",
+      "titleKo": "르완다 행정구역 상세팩",
+      "titleEn": "Rwanda Districts",
+      "subtitleKo": "르완다 전역 약 30개 구역",
+      "subtitleEn": "~30 districts nationwide",
+      "titles": {
+        "ko": "르완다 행정구역 상세팩",
+        "en": "Rwanda Districts",
+        "ja": "ルワンダ 行政区域 詳細パック",
+        "zh": "卢旺达行政区划详细包",
+        "es": "Ruanda · distritos",
+        "fr": "Rwanda · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "르완다 전역 약 30개 구역",
+        "en": "~30 districts nationwide",
+        "ja": "全国 約30の行政区",
+        "zh": "全国约30个行政区",
+        "es": "Unos 30 distritos en todo el país",
+        "fr": "Environ 30 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/rw_admin2.geojson.gz"
+    },
+    {
+      "id": "ly_admin1",
+      "iso2": "LY",
+      "iso3": "LBY",
+      "continent": "africa",
+      "flag": "🇱🇾",
+      "titleKo": "리비아 광역 행정구역 팩",
+      "titleEn": "Libya Regions",
+      "subtitleKo": "리비아 전역 약 22개 주·성 등 광역 구역",
+      "subtitleEn": "~22 regions nationwide",
+      "titles": {
+        "ko": "리비아 광역 행정구역 팩",
+        "en": "Libya Regions",
+        "ja": "リビア 州・県 詳細パック",
+        "zh": "利比亚一级行政区详细包",
+        "es": "Libia · regiones",
+        "fr": "Libye · régions"
+      },
+      "subtitles": {
+        "ko": "리비아 전역 약 22개 주·성 등 광역 구역",
+        "en": "~22 regions nationwide",
+        "ja": "全国 約22の州・県",
+        "zh": "全国约22个一级行政区",
+        "es": "Unas 22 regiones en todo el país",
+        "fr": "Environ 22 régions dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ly_admin1.geojson.gz"
+    },
+    {
+      "id": "mg_admin2",
+      "iso2": "MG",
+      "iso3": "MDG",
+      "continent": "africa",
+      "flag": "🇲🇬",
+      "titleKo": "마다가스카르 행정구역 상세팩",
+      "titleEn": "Madagascar Districts",
+      "subtitleKo": "마다가스카르 전역 약 119개 구역",
+      "subtitleEn": "~119 districts nationwide",
+      "titles": {
+        "ko": "마다가스카르 행정구역 상세팩",
+        "en": "Madagascar Districts",
+        "ja": "マダガスカル 行政区域 詳細パック",
+        "zh": "马达加斯加行政区划详细包",
+        "es": "Madagascar · distritos",
+        "fr": "Madagascar · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "마다가스카르 전역 약 119개 구역",
+        "en": "~119 districts nationwide",
+        "ja": "全国 約119の行政区",
+        "zh": "全国约119个行政区",
+        "es": "Unos 119 distritos en todo el país",
+        "fr": "Environ 119 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.2 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/mg_admin2.geojson.gz"
+    },
+    {
+      "id": "mw_admin2",
+      "iso2": "MW",
+      "iso3": "MWI",
+      "continent": "africa",
+      "flag": "🇲🇼",
+      "titleKo": "말라위 행정구역 상세팩",
+      "titleEn": "Malawi Districts",
+      "subtitleKo": "말라위 전역 약 16개 구역",
+      "subtitleEn": "~16 districts nationwide",
+      "titles": {
+        "ko": "말라위 행정구역 상세팩",
+        "en": "Malawi Districts",
+        "ja": "マラウイ 行政区域 詳細パック",
+        "zh": "马拉维行政区划详细包",
+        "es": "Malawi · distritos",
+        "fr": "Malawi · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "말라위 전역 약 16개 구역",
+        "en": "~16 districts nationwide",
+        "ja": "全国 約16の行政区",
+        "zh": "全国约16个行政区",
+        "es": "Unos 16 distritos en todo el país",
+        "fr": "Environ 16 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/mw_admin2.geojson.gz"
+    },
+    {
+      "id": "ml_admin2",
+      "iso2": "ML",
+      "iso3": "MLI",
+      "continent": "africa",
+      "flag": "🇲🇱",
+      "titleKo": "말리 행정구역 상세팩",
+      "titleEn": "Mali Districts",
+      "subtitleKo": "말리 전역 약 50개 구역",
+      "subtitleEn": "~50 districts nationwide",
+      "titles": {
+        "ko": "말리 행정구역 상세팩",
+        "en": "Mali Districts",
+        "ja": "マリ 行政区域 詳細パック",
+        "zh": "马里行政区划详细包",
+        "es": "Mali · distritos",
+        "fr": "Mali · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "말리 전역 약 50개 구역",
+        "en": "~50 districts nationwide",
+        "ja": "全国 約50の行政区",
+        "zh": "全国约50个行政区",
+        "es": "Unos 50 distritos en todo el país",
+        "fr": "Environ 50 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ml_admin2.geojson.gz"
+    },
+    {
+      "id": "ma_admin2",
+      "iso2": "MA",
+      "iso3": "MAR",
+      "continent": "africa",
+      "flag": "🇲🇦",
+      "titleKo": "모로코 행정구역 상세팩",
+      "titleEn": "Morocco Districts",
+      "subtitleKo": "모로코 전역 약 75개 구역",
+      "subtitleEn": "~75 districts nationwide",
+      "titles": {
+        "ko": "모로코 행정구역 상세팩",
+        "en": "Morocco Districts",
+        "ja": "モロッコ 行政区域 詳細パック",
+        "zh": "摩洛哥行政区划详细包",
+        "es": "Marruecos · distritos",
+        "fr": "Maroc · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "모로코 전역 약 75개 구역",
+        "en": "~75 districts nationwide",
+        "ja": "全国 約75の行政区",
+        "zh": "全国约75个行政区",
+        "es": "Unos 75 distritos en todo el país",
+        "fr": "Environ 75 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ma_admin2.geojson.gz"
+    },
+    {
+      "id": "mu_admin1",
+      "iso2": "MU",
+      "iso3": "MUS",
+      "continent": "africa",
+      "flag": "🇲🇺",
+      "titleKo": "모리셔스 광역 행정구역 팩",
+      "titleEn": "Mauritius Regions",
+      "subtitleKo": "모리셔스 전역 약 12개 주·성 등 광역 구역",
+      "subtitleEn": "~12 regions nationwide",
+      "titles": {
+        "ko": "모리셔스 광역 행정구역 팩",
+        "en": "Mauritius Regions",
+        "ja": "モーリシャス 州・県 詳細パック",
+        "zh": "毛里求斯一级行政区详细包",
+        "es": "Mauricio · regiones",
+        "fr": "Île Maurice · régions"
+      },
+      "subtitles": {
+        "ko": "모리셔스 전역 약 12개 주·성 등 광역 구역",
+        "en": "~12 regions nationwide",
+        "ja": "全国 約12の州・県",
+        "zh": "全国约12个一级行政区",
+        "es": "Unas 12 regiones en todo el país",
+        "fr": "Environ 12 régions dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/mu_admin1.geojson.gz"
+    },
+    {
+      "id": "mr_admin2",
+      "iso2": "MR",
+      "iso3": "MRT",
+      "continent": "africa",
+      "flag": "🇲🇷",
+      "titleKo": "모리타니 행정구역 상세팩",
+      "titleEn": "Mauritania Districts",
+      "subtitleKo": "모리타니 전역 약 57개 구역",
+      "subtitleEn": "~57 districts nationwide",
+      "titles": {
+        "ko": "모리타니 행정구역 상세팩",
+        "en": "Mauritania Districts",
+        "ja": "モーリタニア 行政区域 詳細パック",
+        "zh": "毛里塔尼亚行政区划详细包",
+        "es": "Mauritania · distritos",
+        "fr": "Mauritanie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "모리타니 전역 약 57개 구역",
+        "en": "~57 districts nationwide",
+        "ja": "全国 約57の行政区",
+        "zh": "全国约57个行政区",
+        "es": "Unos 57 distritos en todo el país",
+        "fr": "Environ 57 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/mr_admin2.geojson.gz"
+    },
+    {
+      "id": "mz_admin2",
+      "iso2": "MZ",
+      "iso3": "MOZ",
+      "continent": "africa",
+      "flag": "🇲🇿",
+      "titleKo": "모잠비크 행정구역 상세팩",
+      "titleEn": "Mozambique Districts",
+      "subtitleKo": "모잠비크 전역 약 159개 구역",
+      "subtitleEn": "~159 districts nationwide",
+      "titles": {
+        "ko": "모잠비크 행정구역 상세팩",
+        "en": "Mozambique Districts",
+        "ja": "モザンビーク 行政区域 詳細パック",
+        "zh": "莫桑比克行政区划详细包",
+        "es": "Mozambique · distritos",
+        "fr": "Mozambique · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "모잠비크 전역 약 159개 구역",
+        "en": "~159 districts nationwide",
+        "ja": "全国 約159の行政区",
+        "zh": "全国约159个行政区",
+        "es": "Unos 159 distritos en todo el país",
+        "fr": "Environ 159 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.2 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/mz_admin2.geojson.gz"
+    },
+    {
+      "id": "bj_admin2",
+      "iso2": "BJ",
+      "iso3": "BEN",
+      "continent": "africa",
+      "flag": "🇧🇯",
+      "titleKo": "베냉 행정구역 상세팩",
+      "titleEn": "Benin Districts",
+      "subtitleKo": "베냉 전역 약 77개 구역",
+      "subtitleEn": "~77 districts nationwide",
+      "titles": {
+        "ko": "베냉 행정구역 상세팩",
+        "en": "Benin Districts",
+        "ja": "ベナン 行政区域 詳細パック",
+        "zh": "贝宁行政区划详细包",
+        "es": "Benín · distritos",
+        "fr": "Bénin · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "베냉 전역 약 77개 구역",
+        "en": "~77 districts nationwide",
+        "ja": "全国 約77の行政区",
+        "zh": "全国约77个行政区",
+        "es": "Unos 77 distritos en todo el país",
+        "fr": "Environ 77 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/bj_admin2.geojson.gz"
+    },
+    {
+      "id": "bw_admin2",
+      "iso2": "BW",
+      "iso3": "BWA",
+      "continent": "africa",
+      "flag": "🇧🇼",
+      "titleKo": "보츠와나 행정구역 상세팩",
+      "titleEn": "Botswana Districts",
+      "subtitleKo": "보츠와나 전역 약 25개 구역",
+      "subtitleEn": "~25 districts nationwide",
+      "titles": {
+        "ko": "보츠와나 행정구역 상세팩",
+        "en": "Botswana Districts",
+        "ja": "ボツワナ 行政区域 詳細パック",
+        "zh": "博茨瓦纳行政区划详细包",
+        "es": "Botswana · distritos",
+        "fr": "Botswana · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "보츠와나 전역 약 25개 구역",
+        "en": "~25 districts nationwide",
+        "ja": "全国 約25の行政区",
+        "zh": "全国约25个行政区",
+        "es": "Unos 25 distritos en todo el país",
+        "fr": "Environ 25 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/bw_admin2.geojson.gz"
+    },
+    {
+      "id": "bi_admin2",
+      "iso2": "BI",
+      "iso3": "BDI",
+      "continent": "africa",
+      "flag": "🇧🇮",
+      "titleKo": "부룬디 행정구역 상세팩",
+      "titleEn": "Burundi Districts",
+      "subtitleKo": "부룬디 전역 약 119개 구역",
+      "subtitleEn": "~119 districts nationwide",
+      "titles": {
+        "ko": "부룬디 행정구역 상세팩",
+        "en": "Burundi Districts",
+        "ja": "ブルンジ 行政区域 詳細パック",
+        "zh": "布隆迪行政区划详细包",
+        "es": "Burundi · distritos",
+        "fr": "Burundi · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "부룬디 전역 약 119개 구역",
+        "en": "~119 districts nationwide",
+        "ja": "全国 約119の行政区",
+        "zh": "全国约119个行政区",
+        "es": "Unos 119 distritos en todo el país",
+        "fr": "Environ 119 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/bi_admin2.geojson.gz"
+    },
+    {
+      "id": "bf_admin2",
+      "iso2": "BF",
+      "iso3": "BFA",
+      "continent": "africa",
+      "flag": "🇧🇫",
+      "titleKo": "부르키나파소 행정구역 상세팩",
+      "titleEn": "Burkina Faso Districts",
+      "subtitleKo": "부르키나파소 전역 약 45개 구역",
+      "subtitleEn": "~45 districts nationwide",
+      "titles": {
+        "ko": "부르키나파소 행정구역 상세팩",
+        "en": "Burkina Faso Districts",
+        "ja": "ブルキナファソ 行政区域 詳細パック",
+        "zh": "布基纳法索行政区划详细包",
+        "es": "Burkina Faso · distritos",
+        "fr": "Burkina Faso · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "부르키나파소 전역 약 45개 구역",
+        "en": "~45 districts nationwide",
+        "ja": "全国 約45の行政区",
+        "zh": "全国约45个行政区",
+        "es": "Unos 45 distritos en todo el país",
+        "fr": "Environ 45 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/bf_admin2.geojson.gz"
+    },
+    {
+      "id": "st_admin2",
+      "iso2": "ST",
+      "iso3": "STP",
+      "continent": "africa",
+      "flag": "🇸🇹",
+      "titleKo": "상투메 프린시페 행정구역 상세팩",
+      "titleEn": "São Tomé and Príncipe Districts",
+      "subtitleKo": "상투메 프린시페 전역 약 7개 구역",
+      "subtitleEn": "~7 districts nationwide",
+      "titles": {
+        "ko": "상투메 프린시페 행정구역 상세팩",
+        "en": "São Tomé and Príncipe Districts",
+        "ja": "サントメ・プリンシペ 行政区域 詳細パック",
+        "zh": "圣多美和普林西比行政区划详细包",
+        "es": "Santo Tomé y Príncipe · distritos",
+        "fr": "São Tomé et Príncipe · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "상투메 프린시페 전역 약 7개 구역",
+        "en": "~7 districts nationwide",
+        "ja": "全国 約7の行政区",
+        "zh": "全国约7个行政区",
+        "es": "Unos 7 distritos en todo el país",
+        "fr": "Environ 7 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/st_admin2.geojson.gz"
+    },
+    {
+      "id": "sn_admin2",
+      "iso2": "SN",
+      "iso3": "SEN",
+      "continent": "africa",
+      "flag": "🇸🇳",
+      "titleKo": "세네갈 행정구역 상세팩",
+      "titleEn": "Senegal Districts",
+      "subtitleKo": "세네갈 전역 약 45개 구역",
+      "subtitleEn": "~45 districts nationwide",
+      "titles": {
+        "ko": "세네갈 행정구역 상세팩",
+        "en": "Senegal Districts",
+        "ja": "セネガル 行政区域 詳細パック",
+        "zh": "塞内加尔行政区划详细包",
+        "es": "Senegal · distritos",
+        "fr": "Sénégal · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "세네갈 전역 약 45개 구역",
+        "en": "~45 districts nationwide",
+        "ja": "全国 約45の行政区",
+        "zh": "全国约45个行政区",
+        "es": "Unos 45 distritos en todo el país",
+        "fr": "Environ 45 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/sn_admin2.geojson.gz"
+    },
+    {
+      "id": "sc_admin2",
+      "iso2": "SC",
+      "iso3": "SYC",
+      "continent": "africa",
+      "flag": "🇸🇨",
+      "titleKo": "세이셸 행정구역 상세팩",
+      "titleEn": "Seychelles Districts",
+      "subtitleKo": "세이셸 전역 약 8개 구역",
+      "subtitleEn": "~8 districts nationwide",
+      "titles": {
+        "ko": "세이셸 행정구역 상세팩",
+        "en": "Seychelles Districts",
+        "ja": "セーシェル 行政区域 詳細パック",
+        "zh": "塞舌尔行政区划详细包",
+        "es": "Seychelles · distritos",
+        "fr": "Seychelles · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "세이셸 전역 약 8개 구역",
+        "en": "~8 districts nationwide",
+        "ja": "全国 約8の行政区",
+        "zh": "全国约8个行政区",
+        "es": "Unos 8 distritos en todo el país",
+        "fr": "Environ 8 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/sc_admin2.geojson.gz"
+    },
+    {
+      "id": "so_admin2",
+      "iso2": "SO",
+      "iso3": "SOM",
+      "continent": "africa",
+      "flag": "🇸🇴",
+      "titleKo": "소말리아 행정구역 상세팩",
+      "titleEn": "Somalia Districts",
+      "subtitleKo": "소말리아 전역 약 118개 구역",
+      "subtitleEn": "~118 districts nationwide",
+      "titles": {
+        "ko": "소말리아 행정구역 상세팩",
+        "en": "Somalia Districts",
+        "ja": "ソマリア 行政区域 詳細パック",
+        "zh": "索马里行政区划详细包",
+        "es": "Somalia · distritos",
+        "fr": "Somalie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "소말리아 전역 약 118개 구역",
+        "en": "~118 districts nationwide",
+        "ja": "全国 約118の行政区",
+        "zh": "全国约118个行政区",
+        "es": "Unos 118 distritos en todo el país",
+        "fr": "Environ 118 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/so_admin2.geojson.gz"
+    },
+    {
+      "id": "sd_admin2",
+      "iso2": "SD",
+      "iso3": "SDN",
+      "continent": "africa",
+      "flag": "🇸🇩",
+      "titleKo": "수단 행정구역 상세팩",
+      "titleEn": "Sudan Districts",
+      "subtitleKo": "수단 전역 약 189개 구역",
+      "subtitleEn": "~189 districts nationwide",
+      "titles": {
+        "ko": "수단 행정구역 상세팩",
+        "en": "Sudan Districts",
+        "ja": "スーダン 行政区域 詳細パック",
+        "zh": "苏丹行政区划详细包",
+        "es": "Sudán · distritos",
+        "fr": "Soudan · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "수단 전역 약 189개 구역",
+        "en": "~189 districts nationwide",
+        "ja": "全国 約189の行政区",
+        "zh": "全国约189个行政区",
+        "es": "Unos 189 distritos en todo el país",
+        "fr": "Environ 189 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/sd_admin2.geojson.gz"
+    },
+    {
+      "id": "sl_admin2",
+      "iso2": "SL",
+      "iso3": "SLE",
+      "continent": "africa",
+      "flag": "🇸🇱",
+      "titleKo": "시에라리온 행정구역 상세팩",
+      "titleEn": "Sierra Leone Districts",
+      "subtitleKo": "시에라리온 전역 약 14개 구역",
+      "subtitleEn": "~14 districts nationwide",
+      "titles": {
+        "ko": "시에라리온 행정구역 상세팩",
+        "en": "Sierra Leone Districts",
+        "ja": "シエラレオネ 行政区域 詳細パック",
+        "zh": "塞拉利昂行政区划详细包",
+        "es": "Sierra Leone · distritos",
+        "fr": "Sierra Leone · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "시에라리온 전역 약 14개 구역",
+        "en": "~14 districts nationwide",
+        "ja": "全国 約14の行政区",
+        "zh": "全国约14个行政区",
+        "es": "Unos 14 distritos en todo el país",
+        "fr": "Environ 14 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/sl_admin2.geojson.gz"
+    },
+    {
+      "id": "dz_admin2",
+      "iso2": "DZ",
+      "iso3": "DZA",
+      "continent": "africa",
+      "flag": "🇩🇿",
+      "titleKo": "알제리 행정구역 상세팩",
+      "titleEn": "Algeria Districts",
+      "subtitleKo": "알제리 전역 약 48개 구역",
+      "subtitleEn": "~48 districts nationwide",
+      "titles": {
+        "ko": "알제리 행정구역 상세팩",
+        "en": "Algeria Districts",
+        "ja": "アルジェリア 行政区域 詳細パック",
+        "zh": "阿尔及利亚行政区划详细包",
+        "es": "Argelia · distritos",
+        "fr": "Algérie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "알제리 전역 약 48개 구역",
+        "en": "~48 districts nationwide",
+        "ja": "全国 約48の行政区",
+        "zh": "全国约48个行政区",
+        "es": "Unos 48 distritos en todo el país",
+        "fr": "Environ 48 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/dz_admin2.geojson.gz"
+    },
+    {
+      "id": "ao_admin2",
+      "iso2": "AO",
+      "iso3": "AGO",
+      "continent": "africa",
+      "flag": "🇦🇴",
+      "titleKo": "앙골라 행정구역 상세팩",
+      "titleEn": "Angola Districts",
+      "subtitleKo": "앙골라 전역 약 157개 구역",
+      "subtitleEn": "~157 districts nationwide",
+      "titles": {
+        "ko": "앙골라 행정구역 상세팩",
+        "en": "Angola Districts",
+        "ja": "アンゴラ 行政区域 詳細パック",
+        "zh": "安哥拉行政区划详细包",
+        "es": "Angola · distritos",
+        "fr": "Angola · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "앙골라 전역 약 157개 구역",
+        "en": "~157 districts nationwide",
+        "ja": "全国 約157の行政区",
+        "zh": "全国约157个行政区",
+        "es": "Unos 157 distritos en todo el país",
+        "fr": "Environ 157 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.2 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ao_admin2.geojson.gz"
+    },
+    {
+      "id": "er_admin2",
+      "iso2": "ER",
+      "iso3": "ERI",
+      "continent": "africa",
+      "flag": "🇪🇷",
+      "titleKo": "에리트레아 행정구역 상세팩",
+      "titleEn": "Eritrea Districts",
+      "subtitleKo": "에리트레아 전역 약 58개 구역",
+      "subtitleEn": "~58 districts nationwide",
+      "titles": {
+        "ko": "에리트레아 행정구역 상세팩",
+        "en": "Eritrea Districts",
+        "ja": "エリトリア 行政区域 詳細パック",
+        "zh": "厄立特里亚行政区划详细包",
+        "es": "Eritrea · distritos",
+        "fr": "Érythrée · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "에리트레아 전역 약 58개 구역",
+        "en": "~58 districts nationwide",
+        "ja": "全国 約58の行政区",
+        "zh": "全国约58个行政区",
+        "es": "Unos 58 distritos en todo el país",
+        "fr": "Environ 58 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/er_admin2.geojson.gz"
+    },
+    {
+      "id": "sz_admin2",
+      "iso2": "SZ",
+      "iso3": "SWZ",
+      "continent": "africa",
+      "flag": "🇸🇿",
+      "titleKo": "에스와티니 행정구역 상세팩",
+      "titleEn": "Eswatini Districts",
+      "subtitleKo": "에스와티니 전역 약 53개 구역",
+      "subtitleEn": "~53 districts nationwide",
+      "titles": {
+        "ko": "에스와티니 행정구역 상세팩",
+        "en": "Eswatini Districts",
+        "ja": "エスワティニ 行政区域 詳細パック",
+        "zh": "斯威士兰行政区划详细包",
+        "es": "Esuatini · distritos",
+        "fr": "Eswatini · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "에스와티니 전역 약 53개 구역",
+        "en": "~53 districts nationwide",
+        "ja": "全国 約53の行政区",
+        "zh": "全国约53个行政区",
+        "es": "Unos 53 distritos en todo el país",
+        "fr": "Environ 53 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/sz_admin2.geojson.gz"
+    },
+    {
+      "id": "et_admin2",
+      "iso2": "ET",
+      "iso3": "ETH",
+      "continent": "africa",
+      "flag": "🇪🇹",
+      "titleKo": "에티오피아 행정구역 상세팩",
+      "titleEn": "Ethiopia Districts",
+      "subtitleKo": "에티오피아 전역 약 64개 구역",
+      "subtitleEn": "~64 districts nationwide",
+      "titles": {
+        "ko": "에티오피아 행정구역 상세팩",
+        "en": "Ethiopia Districts",
+        "ja": "エチオピア 行政区域 詳細パック",
+        "zh": "埃塞俄比亚行政区划详细包",
+        "es": "Etiopía · distritos",
+        "fr": "Éthiopie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "에티오피아 전역 약 64개 구역",
+        "en": "~64 districts nationwide",
+        "ja": "全国 約64の行政区",
+        "zh": "全国约64个行政区",
+        "es": "Unos 64 distritos en todo el país",
+        "fr": "Environ 64 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/et_admin2.geojson.gz"
+    },
+    {
+      "id": "ug_admin2",
+      "iso2": "UG",
+      "iso3": "UGA",
+      "continent": "africa",
+      "flag": "🇺🇬",
+      "titleKo": "우간다 행정구역 상세팩",
+      "titleEn": "Uganda Districts",
+      "subtitleKo": "우간다 전역 약 151개 구역",
+      "subtitleEn": "~151 districts nationwide",
+      "titles": {
+        "ko": "우간다 행정구역 상세팩",
+        "en": "Uganda Districts",
+        "ja": "ウガンダ 行政区域 詳細パック",
+        "zh": "乌干达行政区划详细包",
+        "es": "Uganda · distritos",
+        "fr": "Ouganda · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "우간다 전역 약 151개 구역",
+        "en": "~151 districts nationwide",
+        "ja": "全国 約151の行政区",
+        "zh": "全国约151个行政区",
+        "es": "Unos 151 distritos en todo el país",
+        "fr": "Environ 151 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ug_admin2.geojson.gz"
+    },
+    {
+      "id": "eg_admin2",
+      "iso2": "EG",
+      "iso3": "EGY",
+      "continent": "africa",
+      "flag": "🇪🇬",
+      "titleKo": "이집트 행정구역 상세팩",
+      "titleEn": "Egypt Districts",
+      "subtitleKo": "이집트 전역 약 365개 구역",
+      "subtitleEn": "~365 districts nationwide",
+      "titles": {
+        "ko": "이집트 행정구역 상세팩",
+        "en": "Egypt Districts",
+        "ja": "エジプト 行政区域 詳細パック",
+        "zh": "埃及行政区划详细包",
+        "es": "Egipto · distritos",
+        "fr": "Égypte · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "이집트 전역 약 365개 구역",
+        "en": "~365 districts nationwide",
+        "ja": "全国 約365の行政区",
+        "zh": "全国约365个行政区",
+        "es": "Unos 365 distritos en todo el país",
+        "fr": "Environ 365 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/eg_admin2.geojson.gz"
+    },
+    {
+      "id": "zm_admin2",
+      "iso2": "ZM",
+      "iso3": "ZMB",
+      "continent": "africa",
+      "flag": "🇿🇲",
+      "titleKo": "잠비아 행정구역 상세팩",
+      "titleEn": "Zambia Districts",
+      "subtitleKo": "잠비아 전역 약 116개 구역",
+      "subtitleEn": "~116 districts nationwide",
+      "titles": {
+        "ko": "잠비아 행정구역 상세팩",
+        "en": "Zambia Districts",
+        "ja": "ザンビア 行政区域 詳細パック",
+        "zh": "赞比亚行政区划详细包",
+        "es": "Zambia · distritos",
+        "fr": "Zambie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "잠비아 전역 약 116개 구역",
+        "en": "~116 districts nationwide",
+        "ja": "全国 約116の行政区",
+        "zh": "全国约116个行政区",
+        "es": "Unos 116 distritos en todo el país",
+        "fr": "Environ 116 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.2 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/zm_admin2.geojson.gz"
+    },
+    {
+      "id": "gq_admin2",
+      "iso2": "GQ",
+      "iso3": "GNQ",
+      "continent": "africa",
+      "flag": "🇬🇶",
+      "titleKo": "적도 기니 행정구역 상세팩",
+      "titleEn": "Equatorial Guinea Districts",
+      "subtitleKo": "적도 기니 전역 약 28개 구역",
+      "subtitleEn": "~28 districts nationwide",
+      "titles": {
+        "ko": "적도 기니 행정구역 상세팩",
+        "en": "Equatorial Guinea Districts",
+        "ja": "赤道ギニア 行政区域 詳細パック",
+        "zh": "赤道几内亚行政区划详细包",
+        "es": "Guinea Ecuatorial · distritos",
+        "fr": "Guinée équatoriale · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "적도 기니 전역 약 28개 구역",
+        "en": "~28 districts nationwide",
+        "ja": "全国 約28の行政区",
+        "zh": "全国约28个行政区",
+        "es": "Unos 28 distritos en todo el país",
+        "fr": "Environ 28 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/gq_admin2.geojson.gz"
+    },
+    {
+      "id": "cf_admin2",
+      "iso2": "CF",
+      "iso3": "CAF",
+      "continent": "africa",
+      "flag": "🇨🇫",
+      "titleKo": "중앙아프리카 공화국 행정구역 상세팩",
+      "titleEn": "Central African Republic Districts",
+      "subtitleKo": "중앙아프리카 공화국 전역 약 72개 구역",
+      "subtitleEn": "~72 districts nationwide",
+      "titles": {
+        "ko": "중앙아프리카 공화국 행정구역 상세팩",
+        "en": "Central African Republic Districts",
+        "ja": "中央アフリカ 行政区域 詳細パック",
+        "zh": "中非共和国行政区划详细包",
+        "es": "República Centroafricana · distritos",
+        "fr": "République centrafricaine · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "중앙아프리카 공화국 전역 약 72개 구역",
+        "en": "~72 districts nationwide",
+        "ja": "全国 約72の行政区",
+        "zh": "全国约72个行政区",
+        "es": "Unos 72 distritos en todo el país",
+        "fr": "Environ 72 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/cf_admin2.geojson.gz"
+    },
+    {
+      "id": "dj_admin2",
+      "iso2": "DJ",
+      "iso3": "DJI",
+      "continent": "africa",
+      "flag": "🇩🇯",
+      "titleKo": "지부티 행정구역 상세팩",
+      "titleEn": "Djibouti Districts",
+      "subtitleKo": "지부티 전역 약 11개 구역",
+      "subtitleEn": "~11 districts nationwide",
+      "titles": {
+        "ko": "지부티 행정구역 상세팩",
+        "en": "Djibouti Districts",
+        "ja": "ジブチ 行政区域 詳細パック",
+        "zh": "吉布提行政区划详细包",
+        "es": "Djibouti · distritos",
+        "fr": "Djibouti · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "지부티 전역 약 11개 구역",
+        "en": "~11 districts nationwide",
+        "ja": "全国 約11の行政区",
+        "zh": "全国约11个行政区",
+        "es": "Unos 11 distritos en todo el país",
+        "fr": "Environ 11 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/dj_admin2.geojson.gz"
+    },
+    {
+      "id": "zw_admin2",
+      "iso2": "ZW",
+      "iso3": "ZWE",
+      "continent": "africa",
+      "flag": "🇿🇼",
+      "titleKo": "짐바브웨 행정구역 상세팩",
+      "titleEn": "Zimbabwe Districts",
+      "subtitleKo": "짐바브웨 전역 약 91개 구역",
+      "subtitleEn": "~91 districts nationwide",
+      "titles": {
+        "ko": "짐바브웨 행정구역 상세팩",
+        "en": "Zimbabwe Districts",
+        "ja": "ジンバブエ 行政区域 詳細パック",
+        "zh": "津巴布韦行政区划详细包",
+        "es": "Zimbabue · distritos",
+        "fr": "Zimbabwe · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "짐바브웨 전역 약 91개 구역",
+        "en": "~91 districts nationwide",
+        "ja": "全国 約91の行政区",
+        "zh": "全国约91个行政区",
+        "es": "Unos 91 distritos en todo el país",
+        "fr": "Environ 91 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/zw_admin2.geojson.gz"
+    },
+    {
+      "id": "td_admin2",
+      "iso2": "TD",
+      "iso3": "TCD",
+      "continent": "africa",
+      "flag": "🇹🇩",
+      "titleKo": "차드 행정구역 상세팩",
+      "titleEn": "Chad Districts",
+      "subtitleKo": "차드 전역 약 70개 구역",
+      "subtitleEn": "~70 districts nationwide",
+      "titles": {
+        "ko": "차드 행정구역 상세팩",
+        "en": "Chad Districts",
+        "ja": "チャド 行政区域 詳細パック",
+        "zh": "乍得行政区划详细包",
+        "es": "Chad · distritos",
+        "fr": "Tchad · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "차드 전역 약 70개 구역",
+        "en": "~70 districts nationwide",
+        "ja": "全国 約70の行政区",
+        "zh": "全国约70个行政区",
+        "es": "Unos 70 distritos en todo el país",
+        "fr": "Environ 70 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/td_admin2.geojson.gz"
+    },
+    {
+      "id": "cm_admin2",
+      "iso2": "CM",
+      "iso3": "CMR",
+      "continent": "africa",
+      "flag": "🇨🇲",
+      "titleKo": "카메룬 행정구역 상세팩",
+      "titleEn": "Cameroon Districts",
+      "subtitleKo": "카메룬 전역 약 60개 구역",
+      "subtitleEn": "~60 districts nationwide",
+      "titles": {
+        "ko": "카메룬 행정구역 상세팩",
+        "en": "Cameroon Districts",
+        "ja": "カメルーン 行政区域 詳細パック",
+        "zh": "喀麦隆行政区划详细包",
+        "es": "Camerún · distritos",
+        "fr": "Cameroun · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "카메룬 전역 약 60개 구역",
+        "en": "~60 districts nationwide",
+        "ja": "全国 約60の行政区",
+        "zh": "全国约60个行政区",
+        "es": "Unos 60 distritos en todo el país",
+        "fr": "Environ 60 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/cm_admin2.geojson.gz"
+    },
+    {
+      "id": "cv_admin2",
+      "iso2": "CV",
+      "iso3": "CPV",
+      "continent": "africa",
+      "flag": "🇨🇻",
+      "titleKo": "카보베르데 행정구역 상세팩",
+      "titleEn": "Cabo Verde Districts",
+      "subtitleKo": "카보베르데 전역 약 32개 구역",
+      "subtitleEn": "~32 districts nationwide",
+      "titles": {
+        "ko": "카보베르데 행정구역 상세팩",
+        "en": "Cabo Verde Districts",
+        "ja": "カーボベルデ 行政区域 詳細パック",
+        "zh": "佛得角行政区划详细包",
+        "es": "Cabo Verde · distritos",
+        "fr": "Cap-Vert · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "카보베르데 전역 약 32개 구역",
+        "en": "~32 districts nationwide",
+        "ja": "全国 約32の行政区",
+        "zh": "全国约32个行政区",
+        "es": "Unos 32 distritos en todo el país",
+        "fr": "Environ 32 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/cv_admin2.geojson.gz"
+    },
+    {
+      "id": "ke_admin2",
+      "iso2": "KE",
+      "iso3": "KEN",
+      "continent": "africa",
+      "flag": "🇰🇪",
+      "titleKo": "케냐 행정구역 상세팩",
+      "titleEn": "Kenya Districts",
+      "subtitleKo": "케냐 전역 약 290개 구역",
+      "subtitleEn": "~290 districts nationwide",
+      "titles": {
+        "ko": "케냐 행정구역 상세팩",
+        "en": "Kenya Districts",
+        "ja": "ケニア 行政区域 詳細パック",
+        "zh": "肯尼亚行政区划详细包",
+        "es": "Kenia · distritos",
+        "fr": "Kenya · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "케냐 전역 약 290개 구역",
+        "en": "~290 districts nationwide",
+        "ja": "全国 約290の行政区",
+        "zh": "全国约290个行政区",
+        "es": "Unos 290 distritos en todo el país",
+        "fr": "Environ 290 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.2 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ke_admin2.geojson.gz"
+    },
+    {
+      "id": "km_admin2",
+      "iso2": "KM",
+      "iso3": "COM",
+      "continent": "africa",
+      "flag": "🇰🇲",
+      "titleKo": "코모로 행정구역 상세팩",
+      "titleEn": "Comoros Districts",
+      "subtitleKo": "코모로 전역 약 17개 구역",
+      "subtitleEn": "~17 districts nationwide",
+      "titles": {
+        "ko": "코모로 행정구역 상세팩",
+        "en": "Comoros Districts",
+        "ja": "コモロ 行政区域 詳細パック",
+        "zh": "科摩罗行政区划详细包",
+        "es": "Comoras · distritos",
+        "fr": "Comores · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "코모로 전역 약 17개 구역",
+        "en": "~17 districts nationwide",
+        "ja": "全国 約17の行政区",
+        "zh": "全国约17个行政区",
+        "es": "Unos 17 distritos en todo el país",
+        "fr": "Environ 17 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/km_admin2.geojson.gz"
+    },
+    {
+      "id": "ci_admin2",
+      "iso2": "CI",
+      "iso3": "CIV",
+      "continent": "africa",
+      "flag": "🇨🇮",
+      "titleKo": "코트디부아르 행정구역 상세팩",
+      "titleEn": "Côte d'Ivoire Districts",
+      "subtitleKo": "코트디부아르 전역 약 33개 구역",
+      "subtitleEn": "~33 districts nationwide",
+      "titles": {
+        "ko": "코트디부아르 행정구역 상세팩",
+        "en": "Côte d'Ivoire Districts",
+        "ja": "コートジボワール 行政区域 詳細パック",
+        "zh": "科特迪瓦行政区划详细包",
+        "es": "Costa de Marfil · distritos",
+        "fr": "Côte d'Ivoire · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "코트디부아르 전역 약 33개 구역",
+        "en": "~33 districts nationwide",
+        "ja": "全国 約33の行政区",
+        "zh": "全国约33个行政区",
+        "es": "Unos 33 distritos en todo el país",
+        "fr": "Environ 33 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/ci_admin2.geojson.gz"
+    },
+    {
+      "id": "cg_admin2",
+      "iso2": "CG",
+      "iso3": "COG",
+      "continent": "africa",
+      "flag": "🇨🇬",
+      "titleKo": "콩고 공화국 행정구역 상세팩",
+      "titleEn": "Congo Districts",
+      "subtitleKo": "콩고 공화국 전역 약 46개 구역",
+      "subtitleEn": "~46 districts nationwide",
+      "titles": {
+        "ko": "콩고 공화국 행정구역 상세팩",
+        "en": "Congo Districts",
+        "ja": "コンゴ共和国 行政区域 詳細パック",
+        "zh": "刚果共和国行政区划详细包",
+        "es": "Congo · distritos",
+        "fr": "Congo · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "콩고 공화국 전역 약 46개 구역",
+        "en": "~46 districts nationwide",
+        "ja": "全国 約46の行政区",
+        "zh": "全国约46个行政区",
+        "es": "Unos 46 distritos en todo el país",
+        "fr": "Environ 46 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/cg_admin2.geojson.gz"
+    },
+    {
+      "id": "cd_admin2",
+      "iso2": "CD",
+      "iso3": "COD",
+      "continent": "africa",
+      "flag": "🇨🇩",
+      "titleKo": "콩고 민주 공화국 행정구역 상세팩",
+      "titleEn": "DR Congo Districts",
+      "subtitleKo": "콩고 민주 공화국 전역 약 189개 구역",
+      "subtitleEn": "~189 districts nationwide",
+      "titles": {
+        "ko": "콩고 민주 공화국 행정구역 상세팩",
+        "en": "DR Congo Districts",
+        "ja": "コンゴ民主共和国 行政区域 詳細パック",
+        "zh": "刚果民主共和国行政区划详细包",
+        "es": "República Democrática del Congo · distritos",
+        "fr": "République démocratique du Congo · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "콩고 민주 공화국 전역 약 189개 구역",
+        "en": "~189 districts nationwide",
+        "ja": "全国 約189の行政区",
+        "zh": "全国约189个行政区",
+        "es": "Unos 189 distritos en todo el país",
+        "fr": "Environ 189 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.3 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/cd_admin2.geojson.gz"
+    },
+    {
+      "id": "tz_admin2",
+      "iso2": "TZ",
+      "iso3": "TZA",
+      "continent": "africa",
+      "flag": "🇹🇿",
+      "titleKo": "탄자니아 행정구역 상세팩",
+      "titleEn": "Tanzania Districts",
+      "subtitleKo": "탄자니아 전역 약 170개 구역",
+      "subtitleEn": "~170 districts nationwide",
+      "titles": {
+        "ko": "탄자니아 행정구역 상세팩",
+        "en": "Tanzania Districts",
+        "ja": "タンザニア 行政区域 詳細パック",
+        "zh": "坦桑尼亚行政区划详细包",
+        "es": "Tanzania · distritos",
+        "fr": "Tanzanie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "탄자니아 전역 약 170개 구역",
+        "en": "~170 districts nationwide",
+        "ja": "全国 約170の行政区",
+        "zh": "全国约170个行政区",
+        "es": "Unos 170 distritos en todo el país",
+        "fr": "Environ 170 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.2 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/tz_admin2.geojson.gz"
+    },
+    {
+      "id": "tg_admin2",
+      "iso2": "TG",
+      "iso3": "TGO",
+      "continent": "africa",
+      "flag": "🇹🇬",
+      "titleKo": "토고 행정구역 상세팩",
+      "titleEn": "Togo Districts",
+      "subtitleKo": "토고 전역 약 37개 구역",
+      "subtitleEn": "~37 districts nationwide",
+      "titles": {
+        "ko": "토고 행정구역 상세팩",
+        "en": "Togo Districts",
+        "ja": "トーゴ 行政区域 詳細パック",
+        "zh": "多哥行政区划详细包",
+        "es": "Togo · distritos",
+        "fr": "Togo · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "토고 전역 약 37개 구역",
+        "en": "~37 districts nationwide",
+        "ja": "全国 約37の行政区",
+        "zh": "全国约37个行政区",
+        "es": "Unos 37 distritos en todo el país",
+        "fr": "Environ 37 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/tg_admin2.geojson.gz"
+    },
+    {
+      "id": "tn_admin2",
+      "iso2": "TN",
+      "iso3": "TUN",
+      "continent": "africa",
+      "flag": "🇹🇳",
+      "titleKo": "튀니지 행정구역 상세팩",
+      "titleEn": "Tunisia Districts",
+      "subtitleKo": "튀니지 전역 약 264개 구역",
+      "subtitleEn": "~264 districts nationwide",
+      "titles": {
+        "ko": "튀니지 행정구역 상세팩",
+        "en": "Tunisia Districts",
+        "ja": "チュニジア 行政区域 詳細パック",
+        "zh": "突尼斯行政区划详细包",
+        "es": "Túnez · distritos",
+        "fr": "Tunisie · divisions administratives"
+      },
+      "subtitles": {
+        "ko": "튀니지 전역 약 264개 구역",
+        "en": "~264 districts nationwide",
+        "ja": "全国 約264の行政区",
+        "zh": "全国约264个行政区",
+        "es": "Unos 264 distritos en todo el país",
+        "fr": "Environ 264 divisions administratives dans tout le pays"
+      },
+      "approxSizeLabel": "~0.1 MB",
+      "downloadUrl": "https://heungno.github.io/mapory-patch/packs/tn_admin2.geojson.gz"
     }
   ]
 }
